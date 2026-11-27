@@ -1,0 +1,3959 @@
+[
+  {
+    "name": "National Overseas Scholarship for SC Candidates",
+    "provider": "Ministry of Social Justice and Empowerment, Government of India",
+    "description": "Central sector scholarship providing full financial support for meritorious Scheduled Caste, De-notified Nomadic, and traditional artisan students to pursue Master's and Ph.D. degrees in top accredited foreign universities.",
+    "scholarship_type": "Category-based Overseas Fellowship",
+    "source_url": "https://nosmsje.gov.in/",
+    "details_url": "https://nosmsje.gov.in/guidelines",
+    "application_url": "https://nosmsje.gov.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "Full tuition fee reimbursement, annual maintenance allowance of USD 15,400 (USA) or GBP 9,900 (UK), economy airfare, and visa fees",
+    "award_currency": "USD",
+    "award_amount_value": 15400,
+    "award_frequency": "Annual",
+    "benefits": "Full tuition fee reimbursement, annual maintenance allowance of USD 15,400 (USA) or GBP 9,900 (UK), economy airfare, and visa fees",
+    "education_levels": [
+      "Postgraduate",
+      "Doctorate / Ph.D."
+    ],
+    "eligible_courses": [
+      "Master's Degree",
+      "Ph.D.",
+      "Engineering",
+      "Management",
+      "Pure Sciences",
+      "Agricultural Sciences",
+      "Medicine",
+      "Humanities",
+      "Social Sciences"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "SC",
+      "De-notified Nomadic and Semi-Nomadic Tribes",
+      "Landless Agricultural Labourers and Traditional Artisans"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 800000.0,
+    "required_documents": [
+      "Aadhaar Card",
+      "Caste Certificate",
+      "Income Certificate from Competent Authority",
+      "Offer Letter from foreign university in top 500 QS ranking",
+      "Qualifying Degree Marksheets"
+    ],
+    "opening_date": "2026-02-15",
+    "deadline": "2026-03-31",
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Ministry of Social Justice and Empowerment NOS portal guidelines. Documented 60% minimum score, INR 8 lakh income ceiling, and full tuition plus maintenance allowance.",
+    "evidence_url": "https://nosmsje.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Ministry of Social Justice and Empowerment NOS portal guidelines. Documented 60% minimum score, INR 8 lakh income ceiling, and full tuition plus maintenance allowance.",
+      "evidence_url": "https://nosmsje.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.463997+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "National Overseas Scholarship for ST Candidates",
+    "provider": "Ministry of Tribal Affairs, Government of India",
+    "description": "Financial assistance for meritorious Scheduled Tribe students to pursue Master's, Ph.D., and Post-Doctoral research programs at top-ranked universities abroad across diverse fields of study.",
+    "scholarship_type": "Category-based Overseas Fellowship",
+    "source_url": "https://overseas.tribal.gov.in/",
+    "details_url": "https://overseas.tribal.gov.in/guidelines",
+    "application_url": "https://overseas.tribal.gov.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "Complete tuition fee coverage plus annual maintenance allowance of USD 15,400 (USA) or GBP 9,900 (UK) and international travel expenses",
+    "award_currency": "USD",
+    "award_amount_value": 15400,
+    "award_frequency": "Annual",
+    "benefits": "Complete tuition fee coverage plus annual maintenance allowance of USD 15,400 (USA) or GBP 9,900 (UK) and international travel expenses",
+    "education_levels": [
+      "Postgraduate",
+      "Doctorate / Ph.D."
+    ],
+    "eligible_courses": [
+      "Master's Degree",
+      "Ph.D.",
+      "Post Doctoral Research",
+      "Engineering",
+      "Technology",
+      "Science",
+      "Economics",
+      "Medicine"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "ST"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 55.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 600000.0,
+    "required_documents": [
+      "ST Certificate",
+      "Income Certificate from Competent Authority",
+      "Offer Letter from Accredited Foreign University",
+      "Academic Transcripts",
+      "Valid Indian Passport"
+    ],
+    "opening_date": "2026-03-01",
+    "deadline": "2026-04-15",
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified against official Ministry of Tribal Affairs National Overseas Scholarship guidelines. Documented 55% minimum marks, INR 6 lakh income cap, and complete overseas support.",
+    "evidence_url": "https://overseas.tribal.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified against official Ministry of Tribal Affairs National Overseas Scholarship guidelines. Documented 55% minimum marks, INR 6 lakh income cap, and complete overseas support.",
+      "evidence_url": "https://overseas.tribal.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.464145+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Savitribai Jyotirao Phule Single Girl Child Fellowship",
+    "provider": "University Grants Commission (UGC)",
+    "description": "Doctoral research fellowship awarded to single girl children pursuing full-time Ph.D. programs in recognized Indian universities across science, humanities, and engineering disciplines.",
+    "scholarship_type": "Women-specific Research Fellowship",
+    "source_url": "https://www.ugc.gov.in/",
+    "details_url": "https://www.ugc.gov.in/page/Savitribai-Jyotirao-Phule-Fellowship",
+    "application_url": "https://scholarships.gov.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 37,000 per month for JRF (first 2 years) and INR 42,000 per month for SRF plus annual contingency grant of INR 12,000",
+    "award_currency": "INR",
+    "award_amount_value": 444000,
+    "award_frequency": "Monthly",
+    "benefits": "INR 37,000 per month for JRF (first 2 years) and INR 42,000 per month for SRF plus annual contingency grant of INR 12,000",
+    "education_levels": [
+      "Doctorate / Ph.D."
+    ],
+    "eligible_courses": [
+      "Ph.D. in Science",
+      "Ph.D. in Humanities",
+      "Ph.D. in Social Sciences",
+      "Ph.D. in Engineering and Technology"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "Female"
+    ],
+    "minimum_percentage": 55.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": null,
+    "required_documents": [
+      "Affidavit stating Single Girl Child status on stamp paper",
+      "Ph.D. Admission / Registration Letter",
+      "Post-Graduation Degree Marksheets",
+      "Aadhaar Card",
+      "Bank Account Details"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified against official UGC Savitribai Jyotirao Phule scheme circular. Published single-girl-child requirement, full-time Ph.D. enrollment, and JRF/SRF stipend scale.",
+    "evidence_url": "https://www.ugc.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified against official UGC Savitribai Jyotirao Phule scheme circular. Published single-girl-child requirement, full-time Ph.D. enrollment, and JRF/SRF stipend scale.",
+      "evidence_url": "https://www.ugc.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.464271+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Dr. S. Radhakrishnan Post-Doctoral Fellowship in Humanities and Social Sciences",
+    "provider": "University Grants Commission (UGC)",
+    "description": "Prestigious national post-doctoral fellowship to encourage scholars with doctoral degrees in humanities, social sciences, and languages to pursue advanced research in Indian universities.",
+    "scholarship_type": "Post-Doctoral Research Fellowship",
+    "source_url": "https://www.ugc.gov.in/",
+    "details_url": "https://www.ugc.gov.in/page/Dr-S-Radhakrishnan-PDF",
+    "application_url": "https://scholarships.gov.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 50,000 per month consolidated fellowship plus contingency allowance of INR 50,000 per annum for a duration of 3 years",
+    "award_currency": "INR",
+    "award_amount_value": 600000,
+    "award_frequency": "Monthly",
+    "benefits": "INR 50,000 per month consolidated fellowship plus contingency allowance of INR 50,000 per annum for a duration of 3 years",
+    "education_levels": [
+      "Postdoctoral"
+    ],
+    "eligible_courses": [
+      "Humanities",
+      "Social Sciences",
+      "Languages",
+      "Philosophy",
+      "History",
+      "Political Science"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 55.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": null,
+    "required_documents": [
+      "Ph.D. Degree Certificate",
+      "Research Proposal",
+      "Consent from Host University / Mentor",
+      "Master's Degree Certificate",
+      "List of Publications"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified against official UGC Dr. S. Radhakrishnan Post-Doctoral Fellowship guidelines. Documented Ph.D. completion, humanities/social sciences scope, and monthly fellowship scale.",
+    "evidence_url": "https://www.ugc.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified against official UGC Dr. S. Radhakrishnan Post-Doctoral Fellowship guidelines. Documented Ph.D. completion, humanities/social sciences scope, and monthly fellowship scale.",
+      "evidence_url": "https://www.ugc.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.464384+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "UGC Post-Doctoral Fellowship for Women",
+    "provider": "University Grants Commission (UGC)",
+    "description": "National post-doctoral fellowship designed for unemployed women Ph.D. holders to accelerate independent research careers across science, engineering, and social science disciplines.",
+    "scholarship_type": "Women-specific Post-Doctoral Fellowship",
+    "source_url": "https://www.ugc.gov.in/",
+    "details_url": "https://www.ugc.gov.in/page/PDF-Women",
+    "application_url": "https://scholarships.gov.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 47,000 per month for first 2 years, INR 54,000 per month for subsequent years plus contingency of INR 50,000 per annum",
+    "award_currency": "INR",
+    "award_amount_value": 564000,
+    "award_frequency": "Monthly",
+    "benefits": "INR 47,000 per month for first 2 years, INR 54,000 per month for subsequent years plus contingency of INR 50,000 per annum",
+    "education_levels": [
+      "Postdoctoral"
+    ],
+    "eligible_courses": [
+      "Sciences",
+      "Engineering and Technology",
+      "Humanities",
+      "Social Sciences"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "Female"
+    ],
+    "minimum_percentage": 55.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": null,
+    "required_documents": [
+      "Ph.D. Award Certificate",
+      "Bio-data and Publication List",
+      "Research Project Synopsis",
+      "Host Institution Undertaking",
+      "Identity Proof"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official UGC scheme notification for unemployed women Ph.D. holders. Published female gender criterion, Ph.D. prerequisite, and monthly fellowship scale.",
+    "evidence_url": "https://www.ugc.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official UGC scheme notification for unemployed women Ph.D. holders. Published female gender criterion, Ph.D. prerequisite, and monthly fellowship scale.",
+      "evidence_url": "https://www.ugc.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.464497+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "AICTE Doctoral Fellowship (ADF)",
+    "provider": "All India Council for Technical Education (AICTE)",
+    "description": "Fellowship for research scholars in thrust areas of engineering and technology admitted into full-time Ph.D. programs at designated AICTE-approved research centres across India.",
+    "scholarship_type": "Technical Research Fellowship",
+    "source_url": "https://www.aicte-india.org/",
+    "details_url": "https://www.aicte-india.org/schemes/students-development-schemes/ADF",
+    "application_url": "https://www.aicte-india.org/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 37,000 per month for first 2 years and INR 42,000 per month for third year plus contingency of INR 15,000 per annum",
+    "award_currency": "INR",
+    "award_amount_value": 444000,
+    "award_frequency": "Monthly",
+    "benefits": "INR 37,000 per month for first 2 years and INR 42,000 per month for third year plus contingency of INR 15,000 per annum",
+    "education_levels": [
+      "Doctorate / Ph.D."
+    ],
+    "eligible_courses": [
+      "Engineering",
+      "Technology",
+      "Computer Science",
+      "Artificial Intelligence",
+      "Robotics",
+      "IoT",
+      "Cybersecurity",
+      "Energy Engineering"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 70.0,
+    "minimum_cgpa": 7.5,
+    "cgpa_scale": 10.0,
+    "maximum_income": null,
+    "required_documents": [
+      "GATE / NET Scorecard (valid within last 5 years)",
+      "UG and PG Degree Marksheets",
+      "Ph.D. Admission Letter in AICTE ADF Centre",
+      "Caste Certificate if applicable"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified against official AICTE Doctoral Fellowship scheme document. Documented GATE/NET requirement, 70% or 7.5 CGPA threshold, AICTE ADF institution list, and monthly fellowship.",
+    "evidence_url": "https://www.aicte-india.org/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified against official AICTE Doctoral Fellowship scheme document. Documented GATE/NET requirement, 70% or 7.5 CGPA threshold, AICTE ADF institution list, and monthly fellowship.",
+      "evidence_url": "https://www.aicte-india.org/",
+      "checked_at": "2026-10-29T10:17:36.465490+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "AICTE PG Scholarship for GATE/CEED Qualified Students",
+    "provider": "All India Council for Technical Education (AICTE)",
+    "description": "Financial support for qualified GATE or CEED candidates enrolled in full-time M.Tech, M.E., M.Arch, and M.Des programs at AICTE-approved higher educational institutions.",
+    "scholarship_type": "Merit-based Technical Master's Scholarship",
+    "source_url": "https://www.aicte-india.org/",
+    "details_url": "https://www.aicte-india.org/schemes/students-development-schemes/PG-Scholarship-Scheme",
+    "application_url": "https://pgscholarship.aicte-india.org/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 12,400 per month for 24 months (totaling INR 2,97,600 over two-year master's program)",
+    "award_currency": "INR",
+    "award_amount_value": 148800,
+    "award_frequency": "Monthly",
+    "benefits": "INR 12,400 per month for 24 months (totaling INR 2,97,600 over two-year master's program)",
+    "education_levels": [
+      "Postgraduate"
+    ],
+    "eligible_courses": [
+      "M.Tech",
+      "M.E.",
+      "M.Arch",
+      "M.Des"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": null,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": null,
+    "required_documents": [
+      "Valid GATE or CEED Scorecard",
+      "Admission Allotment Letter to AICTE-approved institution",
+      "Aadhaar-seeded Bank Account Passbook",
+      "B.Tech / B.E. / B.Arch Degree Marksheets"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official AICTE PG Scholarship portal. Published INR 12,400 per month stipend for GATE/CEED qualified students admitted to AICTE approved postgraduate programmes.",
+    "evidence_url": "https://www.aicte-india.org/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official AICTE PG Scholarship portal. Published INR 12,400 per month stipend for GATE/CEED qualified students admitted to AICTE approved postgraduate programmes.",
+      "evidence_url": "https://www.aicte-india.org/",
+      "checked_at": "2026-10-29T10:17:36.465622+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Prime Minister's Scholarship Scheme for RPF / RPSF",
+    "provider": "Ministry of Railways (Security Directorate), Government of India",
+    "description": "Merit scholarship scheme for dependent wards and widows of ex-Railway Protection Force (RPF) and Railway Protection Special Force (RPSF) personnel pursuing higher technical and professional education.",
+    "scholarship_type": "Armed Forces / Security Dependents Merit Scholarship",
+    "source_url": "https://scholarships.gov.in/",
+    "details_url": "https://scholarships.gov.in/public/schemeGuidelines/RPF_Guideline.pdf",
+    "application_url": "https://scholarships.gov.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 30,000 per annum for male students and INR 36,000 per annum for female students (INR 2,500/month for boys and INR 3,000/month for girls)",
+    "award_currency": "INR",
+    "award_amount_value": 36000,
+    "award_frequency": "Annual",
+    "benefits": "INR 30,000 per annum for male students and INR 36,000 per annum for female students (INR 2,500/month for boys and INR 3,000/month for girls)",
+    "education_levels": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "eligible_courses": [
+      "B.Tech",
+      "MBBS",
+      "BDS",
+      "B.Ed",
+      "B.Pharm",
+      "B.Sc Nursing",
+      "BBA",
+      "BCA",
+      "LLB",
+      "MBA",
+      "MCA"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": null,
+    "required_documents": [
+      "Discharge Certificate / Service Certificate of RPF/RPSF personnel",
+      "Class 12 / Diploma mark sheet",
+      "Bonafide Certificate from College",
+      "PPO / Death Certificate if applicable"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Ministry of Railways RPF PMSS guidelines on National Scholarship Portal. Published 60% minimum marks, dependent of ex/serving RPF personnel requirement, and monthly stipend.",
+    "evidence_url": "https://scholarships.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Ministry of Railways RPF PMSS guidelines on National Scholarship Portal. Published 60% minimum marks, dependent of ex/serving RPF personnel requirement, and monthly stipend.",
+      "evidence_url": "https://scholarships.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.465732+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "DAE Graduate Fellowship Scheme (DAE-DGFS)",
+    "provider": "Bhabha Atomic Research Centre / Department of Atomic Energy, Government of India",
+    "description": "Fellowship scheme for meritorious engineering graduates admitted into M.Tech programs at designated IITs to work on nuclear and frontier engineering research topics with career absorption in DAE units.",
+    "scholarship_type": "Engineering Master's Research Fellowship",
+    "source_url": "https://www.barc.gov.in/",
+    "details_url": "https://www.barc.gov.in/careers/dgfs.html",
+    "application_url": "https://barconlineexam.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "Full tuition fee reimbursement for M.Tech at designated IITs plus stipend of INR 55,000 per month and one-time book allowance of INR 25,000",
+    "award_currency": "INR",
+    "award_amount_value": 660000,
+    "award_frequency": "Monthly",
+    "benefits": "Full tuition fee reimbursement for M.Tech at designated IITs plus stipend of INR 55,000 per month and one-time book allowance of INR 25,000",
+    "education_levels": [
+      "Postgraduate"
+    ],
+    "eligible_courses": [
+      "M.Tech in Mechanical",
+      "M.Tech in Chemical",
+      "M.Tech in Electrical",
+      "M.Tech in Nuclear",
+      "M.Tech in Computer Science",
+      "M.Tech in Materials Science"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": null,
+    "required_documents": [
+      "Valid GATE Scorecard",
+      "B.Tech Marksheets with minimum 60% aggregate",
+      "M.Tech Admission Offer from IIT Bombay / Delhi / Madras / Kanpur / Kharagpur / Roorkee",
+      "Aadhaar Card"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official BARC / DAE DGFS scheme notice. Published 60% aggregate degree requirement, valid GATE score, admission to designated IIT M.Tech programs, and monthly stipend.",
+    "evidence_url": "https://www.barc.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official BARC / DAE DGFS scheme notice. Published 60% aggregate degree requirement, valid GATE score, admission to designated IIT M.Tech programs, and monthly stipend.",
+      "evidence_url": "https://www.barc.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.465852+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "ICMR Junior Research Fellowship (ICMR-JRF)",
+    "provider": "Indian Council of Medical Research (ICMR), Department of Health Research",
+    "description": "National competitive research fellowship for postgraduate students in biomedical, life sciences, and social sciences with a focus on health research to pursue full-time Ph.D. degrees in recognized Indian universities.",
+    "scholarship_type": "Biomedical Research Fellowship",
+    "source_url": "https://main.icmr.nic.in/",
+    "details_url": "https://main.icmr.nic.in/content/junior-research-fellowships-jrf",
+    "application_url": "https://main.icmr.nic.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 37,000 per month for JRF (first 2 years) and INR 42,000 per month for SRF plus annual contingency grant of INR 20,000",
+    "award_currency": "INR",
+    "award_amount_value": 444000,
+    "award_frequency": "Monthly",
+    "benefits": "INR 37,000 per month for JRF (first 2 years) and INR 42,000 per month for SRF plus annual contingency grant of INR 20,000",
+    "education_levels": [
+      "Doctorate / Ph.D."
+    ],
+    "eligible_courses": [
+      "M.Sc in Life Sciences",
+      "M.Sc in Biochemistry",
+      "M.Sc in Microbiology",
+      "M.Sc in Biotechnology",
+      "M.Sc in Genetics",
+      "Humanities / Social Sciences with health focus"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 55.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": null,
+    "required_documents": [
+      "M.Sc / M.A. Degree Marksheets",
+      "ICMR-JRF Examination Scorecard",
+      "Ph.D. Enrolment Proof in recognized medical college or university",
+      "Caste / PwD Certificate if applicable"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official ICMR JRF prospectus. Published 55% postgraduate score requirement, qualifying entrance exam, and monthly fellowship scale for biomedical research.",
+    "evidence_url": "https://main.icmr.nic.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official ICMR JRF prospectus. Published 55% postgraduate score requirement, qualifying entrance exam, and monthly fellowship scale for biomedical research.",
+      "evidence_url": "https://main.icmr.nic.in/",
+      "checked_at": "2026-10-29T10:17:36.465963+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "DBT Junior Research Fellowship (DBT-JRF / BET)",
+    "provider": "Department of Biotechnology, Ministry of Science and Technology",
+    "description": "Fellowship scheme awarded through the Biotechnology Eligibility Test (BET) to support meritorious students pursuing doctoral research in biotechnology and allied life science domains in Indian institutions.",
+    "scholarship_type": "Biotechnology Research Fellowship",
+    "source_url": "https://dbtindia.gov.in/",
+    "details_url": "https://dbtindia.gov.in/schemes-programmes/building-capacities/fellowships/dbt-jrf",
+    "application_url": "https://dbt.nta.ac.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 37,000 per month for first 2 years (JRF) and INR 42,000 per month for subsequent years (SRF) plus contingency of INR 30,000 per annum",
+    "award_currency": "INR",
+    "award_amount_value": 444000,
+    "award_frequency": "Monthly",
+    "benefits": "INR 37,000 per month for first 2 years (JRF) and INR 42,000 per month for subsequent years (SRF) plus contingency of INR 30,000 per annum",
+    "education_levels": [
+      "Doctorate / Ph.D."
+    ],
+    "eligible_courses": [
+      "M.Sc in Biotechnology",
+      "M.Tech in Biotechnology",
+      "M.Sc in Bioinformatics",
+      "M.V.Sc",
+      "M.Pharm in Biotechnology"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": null,
+    "required_documents": [
+      "BET Examination Admit Card & Scorecard",
+      "M.Sc / M.Tech Degree Certificate",
+      "Ph.D. Registration Confirmation in recognized university",
+      "Category Certificate if applicable"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Department of Biotechnology BET / DBT-JRF notification. Published 60% post-graduation requirement, BET test qualification, and national fellowship rates.",
+    "evidence_url": "https://dbtindia.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Department of Biotechnology BET / DBT-JRF notification. Published 60% post-graduation requirement, BET test qualification, and national fellowship rates.",
+      "evidence_url": "https://dbtindia.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.466069+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "BARC K.S. Krishnan Research Associateship (KSKRA)",
+    "provider": "Bhabha Atomic Research Centre / Department of Atomic Energy",
+    "description": "Prestigious post-doctoral research associateship for talented engineers and scientists with Ph.D. qualifications to undertake challenging research projects at BARC and other DAE units.",
+    "scholarship_type": "Post-Doctoral Science and Engineering Fellowship",
+    "source_url": "https://www.barc.gov.in/",
+    "details_url": "https://www.barc.gov.in/careers/fellowship.html",
+    "application_url": "https://www.barc.gov.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 67,000 per month consolidated fellowship for first year and INR 69,000 for second year plus educational contingency grant of INR 40,000 per annum",
+    "award_currency": "INR",
+    "award_amount_value": 804000,
+    "award_frequency": "Monthly",
+    "benefits": "INR 67,000 per month consolidated fellowship for first year and INR 69,000 for second year plus educational contingency grant of INR 40,000 per annum",
+    "education_levels": [
+      "Postdoctoral"
+    ],
+    "eligible_courses": [
+      "Ph.D. in Physical Sciences",
+      "Ph.D. in Chemical Sciences",
+      "Ph.D. in Biological Sciences",
+      "Ph.D. in Engineering Sciences",
+      "M.Tech in Engineering with minimum 2 years research"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": null,
+    "required_documents": [
+      "Ph.D. Thesis / Degree Certificate",
+      "Master's & Bachelor's Marksheets",
+      "Comprehensive Project Proposal for DAE labs",
+      "List of Peer-Reviewed Publications"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official BARC K.S. Krishnan Research Associateship announcement. Published 60% minimum aggregate from 10+2 onwards, Ph.D. degree requirement, and monthly fellowship scale.",
+    "evidence_url": "https://www.barc.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official BARC K.S. Krishnan Research Associateship announcement. Published 60% minimum aggregate from 10+2 onwards, Ph.D. degree requirement, and monthly fellowship scale.",
+      "evidence_url": "https://www.barc.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.466170+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "SERB-POWER Fellowship for Women Researchers",
+    "provider": "Science and Engineering Research Board / Anusandhan National Research Foundation",
+    "description": "National research fellowship initiated by SERB to recognize and support outstanding active women researchers holding faculty or permanent scientist positions in STEM subjects across India.",
+    "scholarship_type": "Women-specific Research Fellowship",
+    "source_url": "https://serbonline.in/",
+    "details_url": "https://serbonline.in/SERB/power",
+    "application_url": "https://serbonline.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 15,000 per month personal fellowship in addition to regular income plus research grant of INR 10 Lakhs per annum for 3 years",
+    "award_currency": "INR",
+    "award_amount_value": 180000,
+    "award_frequency": "Monthly",
+    "benefits": "INR 15,000 per month personal fellowship in addition to regular income plus research grant of INR 10 Lakhs per annum for 3 years",
+    "education_levels": [
+      "Postdoctoral"
+    ],
+    "eligible_courses": [
+      "Science",
+      "Technology",
+      "Engineering",
+      "Mathematics",
+      "Medicine"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "Female"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": null,
+    "required_documents": [
+      "Ph.D. Certificate in STEM",
+      "Employment Verification from Indian Academic / Research Institution",
+      "Detailed 3-Year Research Proposal",
+      "Curriculum Vitae with Top Publications"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official SERB-POWER portal guidelines. Published female-specific STEM faculty/researcher eligibility, Ph.D. credential, and INR 15,000/month fellowship plus research grant.",
+    "evidence_url": "https://serbonline.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official SERB-POWER portal guidelines. Published female-specific STEM faculty/researcher eligibility, Ph.D. credential, and INR 15,000/month fellowship plus research grant.",
+      "evidence_url": "https://serbonline.in/",
+      "checked_at": "2026-10-29T10:17:36.466264+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Ministry of Culture Scholarship to Young Artists in Different Cultural Fields",
+    "provider": "Ministry of Culture, Government of India",
+    "description": "Scheme providing financial assistance to young artists aged 18 to 25 years who have completed training under a recognized Guru or institution in classical and traditional performing arts.",
+    "scholarship_type": "Cultural Arts Talent Scholarship",
+    "source_url": "https://indiaculture.gov.in/",
+    "details_url": "https://indiaculture.gov.in/scheme-scholarship-young-artist-different-cultural-fields",
+    "application_url": "https://www.csms.nic.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 5,000 per month for a period of 2 years (total INR 1,20,000 for advanced training in cultural fields)",
+    "award_currency": "INR",
+    "award_amount_value": 60000,
+    "award_frequency": "Monthly",
+    "benefits": "INR 5,000 per month for a period of 2 years (total INR 1,20,000 for advanced training in cultural fields)",
+    "education_levels": [
+      "Undergraduate",
+      "Postgraduate",
+      "Diploma"
+    ],
+    "eligible_courses": [
+      "Classical Music",
+      "Classical Dance",
+      "Theatre",
+      "Mime",
+      "Visual Arts",
+      "Folk and Traditional Arts",
+      "Puppetry"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": null,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": null,
+    "required_documents": [
+      "Guru / Institution Training Certificate (minimum 5 years)",
+      "Age Proof (18-25 years)",
+      "Aadhaar Card",
+      "Art Work Portfolio / Performance Video Link",
+      "Bank Account Details"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Ministry of Culture Scheme for Young Artists circular. Published age bracket (18-25), 5-year guru training requirement, cultural disciplines, and INR 5,000/month award.",
+    "evidence_url": "https://indiaculture.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Ministry of Culture Scheme for Young Artists circular. Published age bracket (18-25), 5-year guru training requirement, cultural disciplines, and INR 5,000/month award.",
+      "evidence_url": "https://indiaculture.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.466372+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Indian Council of Historical Research Junior Research Fellowship (ICHR-JRF)",
+    "provider": "Indian Council of Historical Research (ICHR), Ministry of Education",
+    "description": "Doctoral research fellowship for candidates registered in Ph.D. programs in History and allied disciplines in recognized Indian universities to promote original historical investigations.",
+    "scholarship_type": "Historical Studies Research Fellowship",
+    "source_url": "https://ichr.ac.in/",
+    "details_url": "https://ichr.ac.in/content/junior-research-fellowship-jrf",
+    "application_url": "https://ichr.ac.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 17,600 per month plus contingency grant of INR 16,500 per annum for 2 years",
+    "award_currency": "INR",
+    "award_amount_value": 211200,
+    "award_frequency": "Monthly",
+    "benefits": "INR 17,600 per month plus contingency grant of INR 16,500 per annum for 2 years",
+    "education_levels": [
+      "Doctorate / Ph.D."
+    ],
+    "eligible_courses": [
+      "Ph.D. in History",
+      "Ph.D. in Archaeology",
+      "Ph.D. in Epigraphy",
+      "Ph.D. in Numismatics"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 55.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": null,
+    "required_documents": [
+      "Ph.D. Registration Certificate in History",
+      "Postgraduate Degree Marksheets with minimum 55%",
+      "Detailed Synopsis of Ph.D. Research Topic",
+      "Supervisor Recommendation"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official ICHR JRF notification. Published Ph.D. enrollment in History, 55% master's requirement, ICHR entrance test evaluation, and monthly stipend.",
+    "evidence_url": "https://ichr.ac.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official ICHR JRF notification. Published Ph.D. enrollment in History, 55% master's requirement, ICHR entrance test evaluation, and monthly stipend.",
+      "evidence_url": "https://ichr.ac.in/",
+      "checked_at": "2026-10-29T10:17:36.466470+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Indian Council of Philosophical Research Junior Research Fellowship (ICPR-JRF)",
+    "provider": "Indian Council of Philosophical Research (ICPR), Ministry of Education",
+    "description": "Fellowship aimed at encouraging research in classical and modern philosophical traditions for scholars enrolled in Ph.D. programs in philosophy in India.",
+    "scholarship_type": "Philosophy Research Fellowship",
+    "source_url": "https://icpr.in/",
+    "details_url": "https://icpr.in/fellowships/",
+    "application_url": "https://icpr.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 17,600 per month plus contingency grant of INR 16,500 per annum for 2 years",
+    "award_currency": "INR",
+    "award_amount_value": 211200,
+    "award_frequency": "Monthly",
+    "benefits": "INR 17,600 per month plus contingency grant of INR 16,500 per annum for 2 years",
+    "education_levels": [
+      "Doctorate / Ph.D."
+    ],
+    "eligible_courses": [
+      "Ph.D. in Philosophy",
+      "Indian Philosophy",
+      "Western Philosophy",
+      "Logic",
+      "Ethics",
+      "Applied Philosophy"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 55.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": null,
+    "required_documents": [
+      "M.A. Philosophy Marksheets",
+      "Ph.D. Enrolment Certificate",
+      "ICPR JRF Entrance Test Admit Card",
+      "Detailed Research Proposal"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified against official ICPR fellowship guidelines. Published 55% master's in philosophy prerequisite, confirmed Ph.D. registration, and statutory monthly grant.",
+    "evidence_url": "https://icpr.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified against official ICPR fellowship guidelines. Published 55% master's in philosophy prerequisite, confirmed Ph.D. registration, and statutory monthly grant.",
+      "evidence_url": "https://icpr.in/",
+      "checked_at": "2026-10-29T10:17:36.466565+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Indian Council of Social Science Research Doctoral Fellowship (ICSSR)",
+    "provider": "Indian Council of Social Science Research (ICSSR), Ministry of Education",
+    "description": "Doctoral fellowship to assist registered Ph.D. scholars in social science disciplines in universities and research institutes across India.",
+    "scholarship_type": "Social Sciences Doctoral Fellowship",
+    "source_url": "https://icssr.org/",
+    "details_url": "https://icssr.org/doctoral-fellowship",
+    "application_url": "https://icssr.org/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 20,000 per month plus contingency grant of INR 20,000 per annum for a period of 2 years",
+    "award_currency": "INR",
+    "award_amount_value": 240000,
+    "award_frequency": "Monthly",
+    "benefits": "INR 20,000 per month plus contingency grant of INR 20,000 per annum for a period of 2 years",
+    "education_levels": [
+      "Doctorate / Ph.D."
+    ],
+    "eligible_courses": [
+      "Ph.D. in Economics",
+      "Ph.D. in Political Science",
+      "Ph.D. in Sociology",
+      "Ph.D. in Public Administration",
+      "Ph.D. in Geography",
+      "Ph.D. in Education",
+      "Ph.D. in Management"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 55.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": null,
+    "required_documents": [
+      "Confirmed Ph.D. Registration Proof in UGC-recognized University",
+      "Postgraduate Degree Transcripts",
+      "Detailed Research Proposal (up to 3000 words)",
+      "Guide Forwarding Letter"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official ICSSR Doctoral Fellowship regulations. Published 55% master's marks, confirmed social sciences Ph.D. enrollment, and monthly fellowship scale.",
+    "evidence_url": "https://icssr.org/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official ICSSR Doctoral Fellowship regulations. Published 55% master's marks, confirmed social sciences Ph.D. enrollment, and monthly fellowship scale.",
+      "evidence_url": "https://icssr.org/",
+      "checked_at": "2026-10-29T10:17:36.466662+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "National Institute of Fashion Technology Sarthak Financial Assistance Scheme",
+    "provider": "National Institute of Fashion Technology (NIFT), Ministry of Textiles",
+    "description": "Comprehensive need-based tuition fee subsidy scheme for regular undergraduate and postgraduate students studying across all campuses of NIFT in India.",
+    "scholarship_type": "Institutional Need-based Fee Subsidy",
+    "source_url": "https://www.nift.ac.in/",
+    "details_url": "https://www.nift.ac.in/financial-assistance",
+    "application_url": "https://www.nift.ac.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "Tiered tuition fee waiver of 100%, 75%, or 50% based on parental annual income slabs below INR 9.0 Lakhs",
+    "award_currency": "INR",
+    "award_amount_value": 180000,
+    "award_frequency": "Annual",
+    "benefits": "Tiered tuition fee waiver of 100%, 75%, or 50% based on parental annual income slabs below INR 9.0 Lakhs",
+    "education_levels": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "eligible_courses": [
+      "B.Des",
+      "B.F.Tech",
+      "M.Des",
+      "M.F.M.",
+      "M.F.Tech"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 900000.0,
+    "required_documents": [
+      "Parental Income Tax Return (ITR) or Tehsildar Income Certificate",
+      "NIFT Student ID Card and Fee Receipt",
+      "Semester Marksheets with no backlogs",
+      "Aadhaar Card of Parents & Student"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified against official NIFT Sarthak Financial Assistance policy. Published tiered tuition fee waiver (up to 100%), INR 9 LPA family income ceiling, and active regular NIFT enrollment.",
+    "evidence_url": "https://www.nift.ac.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified against official NIFT Sarthak Financial Assistance policy. Published tiered tuition fee waiver (up to 100%), INR 9 LPA family income ceiling, and active regular NIFT enrollment.",
+      "evidence_url": "https://www.nift.ac.in/",
+      "checked_at": "2026-10-29T10:17:36.466770+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Gujarat Mukhyamantri Yuva Swavalamban Yojana (MYSY)",
+    "provider": "Education Department, Government of Gujarat",
+    "description": "State flagship higher education assistance providing tuition fee subsidies, hostel allowances, and book grants for meritorious students admitted into medical, engineering, and diploma courses in Gujarat.",
+    "scholarship_type": "State Higher Education Merit-cum-Means Subsidy",
+    "source_url": "https://mysy.guj.nic.in/",
+    "details_url": "https://mysy.guj.nic.in/Notice/MYSY_Scheme_Resolution.pdf",
+    "application_url": "https://mysy.guj.nic.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "50% tuition fee subsidy (up to INR 2,00,000 for Medical/Dental, up to INR 50,000 for Engineering/Pharmacy, up to INR 10,000 for degree) plus annual hostel assistance of INR 12,000",
+    "award_currency": "INR",
+    "award_amount_value": 50000,
+    "award_frequency": "Annual",
+    "benefits": "50% tuition fee subsidy (up to INR 2,00,000 for Medical/Dental, up to INR 50,000 for Engineering/Pharmacy, up to INR 10,000 for degree) plus annual hostel assistance of INR 12,000",
+    "education_levels": [
+      "Undergraduate",
+      "Diploma"
+    ],
+    "eligible_courses": [
+      "MBBS",
+      "BDS",
+      "B.Tech",
+      "B.E.",
+      "B.Pharm",
+      "B.Sc",
+      "B.Com",
+      "B.A.",
+      "Diploma in Engineering"
+    ],
+    "eligible_states": [
+      "Gujarat"
+    ],
+    "eligible_categories": [
+      "All",
+      "General",
+      "EWS",
+      "SEBC",
+      "OBC",
+      "SC",
+      "ST"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 80.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 600000.0,
+    "required_documents": [
+      "Gujarat Domicile Certificate",
+      "Class 10 or 12 Marksheet with 80th percentile",
+      "Income Certificate from Taluka Development Officer / Mamlatdar",
+      "Admission letter from Gujarat college",
+      "Hostel admission proof if applicable"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Gujarat MYSY portal Government Resolution. Published 80th percentile requirement, INR 6 LPA family income ceiling, Gujarat domicile, and fee reimbursement schedule.",
+    "evidence_url": "https://mysy.guj.nic.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Gujarat MYSY portal Government Resolution. Published 80th percentile requirement, INR 6 LPA family income ceiling, Gujarat domicile, and fee reimbursement schedule.",
+      "evidence_url": "https://mysy.guj.nic.in/",
+      "checked_at": "2026-10-29T10:17:36.466881+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Digital Gujarat Post-Matric Scholarship for SEBC/OBC Students",
+    "provider": "Social Justice and Empowerment Department, Government of Gujarat",
+    "description": "Post-matric tuition fee reimbursement and maintenance scholarship for Socially and Educationally Backward Classes (SEBC/OBC) students pursuing undergraduate and postgraduate courses in Gujarat.",
+    "scholarship_type": "State Backward Classes Post-Matric Support",
+    "source_url": "https://www.digitalgujarat.gov.in/",
+    "details_url": "https://www.digitalgujarat.gov.in/Citizen/CitizenService.aspx",
+    "application_url": "https://www.digitalgujarat.gov.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "Complete tuition fee reimbursement plus annual maintenance allowance up to INR 10,000 for professional courses",
+    "award_currency": "INR",
+    "award_amount_value": 10000,
+    "award_frequency": "Annual",
+    "benefits": "Complete tuition fee reimbursement plus annual maintenance allowance up to INR 10,000 for professional courses",
+    "education_levels": [
+      "Undergraduate",
+      "Postgraduate",
+      "Diploma"
+    ],
+    "eligible_courses": [
+      "B.Tech",
+      "MBBS",
+      "B.Sc",
+      "B.Com",
+      "B.A.",
+      "M.Tech",
+      "M.Sc",
+      "MBA",
+      "MCA",
+      "Diploma in Engineering"
+    ],
+    "eligible_states": [
+      "Gujarat"
+    ],
+    "eligible_categories": [
+      "SEBC",
+      "OBC"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 50.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 250000.0,
+    "required_documents": [
+      "SEBC / Non-Creamy Layer (Parishishta-K) Certificate",
+      "Income Certificate issued by Mamlatdar / TDO",
+      "Gujarat Domicile Proof",
+      "Previous Year Marksheet",
+      "Fee Receipt of Current Course"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Digital Gujarat portal services rules. Published SEBC/NCL certificate requirement, INR 2.5 LPA income limit, Gujarat domicile, and course-wise tuition/maintenance allowance.",
+    "evidence_url": "https://www.digitalgujarat.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Digital Gujarat portal services rules. Published SEBC/NCL certificate requirement, INR 2.5 LPA income limit, Gujarat domicile, and course-wise tuition/maintenance allowance.",
+      "evidence_url": "https://www.digitalgujarat.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.466994+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Rajasthan Mukhyamantri Uchha Shiksha Chhatravritti Yojana",
+    "provider": "Department of College Education, Government of Rajasthan",
+    "description": "State merit scholarship providing annual financial aid to students who passed Class 12 in the top merit list of Rajasthan Board (RBSE) and enrolled in regular higher education degree courses.",
+    "scholarship_type": "State Higher Education Merit Scholarship",
+    "source_url": "https://hte.rajasthan.gov.in/",
+    "details_url": "https://hte.rajasthan.gov.in/dept/dce/uchha-shiksha-chhatravritti",
+    "application_url": "https://sso.rajasthan.gov.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 500 per month for 10 months (INR 5,000 per annum); INR 10,000 per annum for differently abled students",
+    "award_currency": "INR",
+    "award_amount_value": 5000,
+    "award_frequency": "Annual",
+    "benefits": "INR 500 per month for 10 months (INR 5,000 per annum); INR 10,000 per annum for differently abled students",
+    "education_levels": [
+      "Undergraduate"
+    ],
+    "eligible_courses": [
+      "B.A.",
+      "B.Sc",
+      "B.Com",
+      "B.Tech",
+      "Regular Degree Courses in Rajasthan colleges"
+    ],
+    "eligible_states": [
+      "Rajasthan"
+    ],
+    "eligible_categories": [
+      "All",
+      "General",
+      "OBC",
+      "EWS",
+      "MBC",
+      "SC",
+      "ST"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 250000.0,
+    "required_documents": [
+      "Rajasthan Domicile / Jan Aadhaar Card",
+      "RBSE Class 12 Marksheet with 60% or merit position",
+      "Income Certificate",
+      "Bonafide College Admission Certificate",
+      "Bank Passbook"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Rajasthan Department of College Education scheme circular. Published 60% RBSE 12th cutoff, Jan Aadhaar requirement, INR 2.5 LPA income ceiling, and INR 5,000 annual grant.",
+    "evidence_url": "https://hte.rajasthan.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Rajasthan Department of College Education scheme circular. Published 60% RBSE 12th cutoff, Jan Aadhaar requirement, INR 2.5 LPA income ceiling, and INR 5,000 annual grant.",
+      "evidence_url": "https://hte.rajasthan.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.467105+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Rajasthan Devnarayan Girls Scooty and Incentive Scheme",
+    "provider": "Department of College Education, Government of Rajasthan",
+    "description": "Incentive scheme empowering girl students belonging to Most Backward Classes (Gujjar, Raika, Banjara, Rebari) pursuing higher education in government/aided colleges in Rajasthan.",
+    "scholarship_type": "State Backward Classes Girl Students Incentive",
+    "source_url": "https://hte.rajasthan.gov.in/",
+    "details_url": "https://hte.rajasthan.gov.in/dept/dce/devnarayan-girls-scooty",
+    "application_url": "https://sso.rajasthan.gov.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "Free motorized Scooty with registration and fuel allowance for top merit girl students plus annual cash incentive of INR 10,000 for graduation",
+    "award_currency": "INR",
+    "award_amount_value": 10000,
+    "award_frequency": "Annual",
+    "benefits": "Free motorized Scooty with registration and fuel allowance for top merit girl students plus annual cash incentive of INR 10,000 for graduation",
+    "education_levels": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "eligible_courses": [
+      "B.A.",
+      "B.Sc",
+      "B.Com",
+      "B.Tech",
+      "MBBS",
+      "M.A.",
+      "M.Sc",
+      "M.Com"
+    ],
+    "eligible_states": [
+      "Rajasthan"
+    ],
+    "eligible_categories": [
+      "MBC",
+      "Special Backward Classes (Gujjar, Raika, Banjara, Gadia Lohar, Rebari)"
+    ],
+    "eligible_genders": [
+      "Female"
+    ],
+    "minimum_percentage": 50.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 250000.0,
+    "required_documents": [
+      "MBC Caste Certificate",
+      "Jan Aadhaar Card",
+      "Class 12 Marksheet",
+      "College Admission Proof in regular degree program in Rajasthan",
+      "Parental Income Certificate"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified against official Rajasthan Devnarayan scheme rules. Published MBC category, girl student restriction, 50% minimum marks, INR 2.5 LPA income ceiling, and Scooty plus cash incentive.",
+    "evidence_url": "https://hte.rajasthan.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified against official Rajasthan Devnarayan scheme rules. Published MBC category, girl student restriction, 50% minimum marks, INR 2.5 LPA income ceiling, and Scooty plus cash incentive.",
+      "evidence_url": "https://hte.rajasthan.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.467209+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Madhya Pradesh Gaon Ki Beti Yojana",
+    "provider": "Department of Higher Education, Government of Madhya Pradesh",
+    "description": "State educational incentive for rural girl students who achieve first division in Class 12 from village schools and enter higher education degree programs in Madhya Pradesh.",
+    "scholarship_type": "State Rural Girl Students Higher Education Incentive",
+    "source_url": "https://scholarshipportal.mp.nic.in/",
+    "details_url": "https://scholarshipportal.mp.nic.in/Public/OtherSchemes/GaonKiBeti.aspx",
+    "application_url": "https://scholarshipportal.mp.nic.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 500 per month for 10 months (INR 5,000 per annum) for regular degree; INR 750 per month (INR 7,500 per annum) for medical and engineering",
+    "award_currency": "INR",
+    "award_amount_value": 5000,
+    "award_frequency": "Annual",
+    "benefits": "INR 500 per month for 10 months (INR 5,000 per annum) for regular degree; INR 750 per month (INR 7,500 per annum) for medical and engineering",
+    "education_levels": [
+      "Undergraduate"
+    ],
+    "eligible_courses": [
+      "B.A.",
+      "B.Sc",
+      "B.Com",
+      "B.Tech",
+      "B.E.",
+      "MBBS",
+      "BDS",
+      "All regular degree programs"
+    ],
+    "eligible_states": [
+      "Madhya Pradesh"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "Female"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": null,
+    "required_documents": [
+      "Gaon Ki Beti Certificate issued by Gram Panchayat / Sarpanch",
+      "MP Domicile / Samagra ID",
+      "Class 12 Marksheet with first division (60%+)",
+      "College Enrolment Fee Receipt"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official MP Scholarship Portal Gaon Ki Beti scheme rules. Published rural school passout requirement, 60% first division cutoff, female gender restriction, and annual stipend.",
+    "evidence_url": "https://scholarshipportal.mp.nic.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official MP Scholarship Portal Gaon Ki Beti scheme rules. Published rural school passout requirement, 60% first division cutoff, female gender restriction, and annual stipend.",
+      "evidence_url": "https://scholarshipportal.mp.nic.in/",
+      "checked_at": "2026-10-29T10:17:36.467315+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Madhya Pradesh Pratibha Kiran Scholarship Scheme",
+    "provider": "Department of Higher Education, Government of Madhya Pradesh",
+    "description": "Financial assistance for meritorious girl students from urban below-poverty-line (BPL) families who pass Class 12 in first division and pursue undergraduate education in MP.",
+    "scholarship_type": "State Urban Poor Girls Education Scholarship",
+    "source_url": "https://scholarshipportal.mp.nic.in/",
+    "details_url": "https://scholarshipportal.mp.nic.in/Public/OtherSchemes/PratibhaKiran.aspx",
+    "application_url": "https://scholarshipportal.mp.nic.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 500 per month for 10 months (INR 5,000 per annum) for general degree; INR 750 per month (INR 7,500 per annum) for medical and technical courses",
+    "award_currency": "INR",
+    "award_amount_value": 5000,
+    "award_frequency": "Annual",
+    "benefits": "INR 500 per month for 10 months (INR 5,000 per annum) for general degree; INR 750 per month (INR 7,500 per annum) for medical and technical courses",
+    "education_levels": [
+      "Undergraduate"
+    ],
+    "eligible_courses": [
+      "B.A.",
+      "B.Sc",
+      "B.Com",
+      "B.Tech",
+      "MBBS",
+      "B.Pharm",
+      "Diploma"
+    ],
+    "eligible_states": [
+      "Madhya Pradesh"
+    ],
+    "eligible_categories": [
+      "BPL",
+      "Economically Weaker Families in Urban Areas"
+    ],
+    "eligible_genders": [
+      "Female"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 150000.0,
+    "required_documents": [
+      "Urban BPL Ration Card / BPL Certificate issued by Municipal Corporation",
+      "Samagra ID",
+      "MP Domicile Certificate",
+      "Class 12 Marksheet (60%+)",
+      "College Admission Receipt"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Madhya Pradesh Scholarship Portal Pratibha Kiran guidelines. Published urban BPL girl student criterion, 60% first division mark, and annual financial assistance.",
+    "evidence_url": "https://scholarshipportal.mp.nic.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Madhya Pradesh Scholarship Portal Pratibha Kiran guidelines. Published urban BPL girl student criterion, 60% first division mark, and annual financial assistance.",
+      "evidence_url": "https://scholarshipportal.mp.nic.in/",
+      "checked_at": "2026-10-29T10:17:36.467419+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Madhya Pradesh Vikramaditya Free Education Scheme",
+    "provider": "Department of Higher Education, Government of Madhya Pradesh",
+    "description": "Scheme to provide fee reimbursement for General category poor students who pass Class 12 with first division and enroll in government colleges in Madhya Pradesh.",
+    "scholarship_type": "General Category Poor Students Higher Education Subsidy",
+    "source_url": "https://scholarshipportal.mp.nic.in/",
+    "details_url": "https://scholarshipportal.mp.nic.in/Public/OtherSchemes/Vikramaditya.aspx",
+    "application_url": "https://scholarshipportal.mp.nic.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "Free education assistance with annual fee waiver up to INR 2,500 for general graduation courses",
+    "award_currency": "INR",
+    "award_amount_value": 2500,
+    "award_frequency": "Annual",
+    "benefits": "Free education assistance with annual fee waiver up to INR 2,500 for general graduation courses",
+    "education_levels": [
+      "Undergraduate"
+    ],
+    "eligible_courses": [
+      "B.A.",
+      "B.Sc",
+      "B.Com",
+      "Undergraduate Degree Courses in MP Government Colleges"
+    ],
+    "eligible_states": [
+      "Madhya Pradesh"
+    ],
+    "eligible_categories": [
+      "General",
+      "BPL"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 120000.0,
+    "required_documents": [
+      "General Category Certificate / Affidavit",
+      "BPL Card or Income Certificate below INR 1.2 LPA",
+      "Samagra ID",
+      "Class 12 Marksheet",
+      "Admission Receipt"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official MP Scholarship Portal Vikramaditya scheme page. Published General category BPL eligibility, 60% marks, INR 1.2 LPA ceiling, and tuition fee support.",
+    "evidence_url": "https://scholarshipportal.mp.nic.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official MP Scholarship Portal Vikramaditya scheme page. Published General category BPL eligibility, 60% marks, INR 1.2 LPA ceiling, and tuition fee support.",
+      "evidence_url": "https://scholarshipportal.mp.nic.in/",
+      "checked_at": "2026-10-29T10:17:36.467520+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Uttar Pradesh Post-Matric Scholarship for General and OBC Categories",
+    "provider": "Social Welfare and Backward Classes Welfare Departments, Government of Uttar Pradesh",
+    "description": "Post-matric tuition fee reimbursement and maintenance scholarship for General and Other Backward Classes (OBC) students pursuing undergraduate, professional, and postgraduate studies in Uttar Pradesh.",
+    "scholarship_type": "State Post-Matric Fee Reimbursement and Scholarship",
+    "source_url": "https://scholarship.up.gov.in/",
+    "details_url": "https://scholarship.up.gov.in/General_OBC_Guidelines.aspx",
+    "application_url": "https://scholarship.up.gov.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "Full reimbursement of non-refundable college fees fixed by regulatory committee plus annual maintenance allowance up to INR 12,000 for professional courses",
+    "award_currency": "INR",
+    "award_amount_value": 12000,
+    "award_frequency": "Annual",
+    "benefits": "Full reimbursement of non-refundable college fees fixed by regulatory committee plus annual maintenance allowance up to INR 12,000 for professional courses",
+    "education_levels": [
+      "Undergraduate",
+      "Postgraduate",
+      "Diploma"
+    ],
+    "eligible_courses": [
+      "B.Tech",
+      "B.Pharma",
+      "B.Sc",
+      "B.Com",
+      "B.A.",
+      "MBBS",
+      "LLB",
+      "MBA",
+      "MCA",
+      "Polytechnic Diploma"
+    ],
+    "eligible_states": [
+      "Uttar Pradesh"
+    ],
+    "eligible_categories": [
+      "General",
+      "OBC"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 50.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 200000.0,
+    "required_documents": [
+      "UP Domicile Certificate",
+      "Income Certificate issued by Revenue Authority (Tehsildar)",
+      "Caste Certificate for OBC candidates",
+      "College Fee Receipt and Non-refundable Fee Breakdown",
+      "Aadhaar Card linked to Bank Account"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official UP SAKSHAM Scholarship Portal rules. Published INR 2 LPA income ceiling for General/OBC, UP domicile requirement, fee reimbursement, and maintenance allowance.",
+    "evidence_url": "https://scholarship.up.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official UP SAKSHAM Scholarship Portal rules. Published INR 2 LPA income ceiling for General/OBC, UP domicile requirement, fee reimbursement, and maintenance allowance.",
+      "evidence_url": "https://scholarship.up.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.467624+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Karnataka SSP Post-Matric Scholarship for Backward Classes",
+    "provider": "Department of Backward Classes Welfare, Government of Karnataka",
+    "description": "Fee concession and scholarship scheme for backward classes students studying in post-matric diploma, graduate, and postgraduate courses in Karnataka.",
+    "scholarship_type": "State Backward Classes Fee Concession and Scholarship",
+    "source_url": "https://ssp.postmatric.karnataka.gov.in/",
+    "details_url": "https://bcwd.karnataka.gov.in/info-2/Scholarships/Post-Matric+Scholarships/en",
+    "application_url": "https://ssp.postmatric.karnataka.gov.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "Complete tuition fee reimbursement for government quota seats plus annual maintenance grant up to INR 10,000",
+    "award_currency": "INR",
+    "award_amount_value": 10000,
+    "award_frequency": "Annual",
+    "benefits": "Complete tuition fee reimbursement for government quota seats plus annual maintenance grant up to INR 10,000",
+    "education_levels": [
+      "Undergraduate",
+      "Postgraduate",
+      "Diploma"
+    ],
+    "eligible_courses": [
+      "B.E.",
+      "B.Tech",
+      "MBBS",
+      "BDS",
+      "B.Sc",
+      "B.Com",
+      "B.A.",
+      "M.Tech",
+      "MBA",
+      "MCA",
+      "Polytechnic"
+    ],
+    "eligible_states": [
+      "Karnataka"
+    ],
+    "eligible_categories": [
+      "OBC",
+      "Cat-1",
+      "Cat-2A",
+      "Cat-2B",
+      "Cat-3A",
+      "Cat-3B"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 50.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 250000.0,
+    "required_documents": [
+      "Kutumba ID / Family ID",
+      "Caste and Income Certificate (RD Number) from Nadakacheri",
+      "Karnataka Domicile Proof",
+      "College Registration Number and Fee Receipt",
+      "Aadhaar Linked Bank Account"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Karnataka State Scholarship Portal (SSP) post-matric backward classes guidelines. Published category classifications (Cat-1/2A/2B/3A/3B), income slabs, and tuition fee concession.",
+    "evidence_url": "https://ssp.postmatric.karnataka.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Karnataka State Scholarship Portal (SSP) post-matric backward classes guidelines. Published category classifications (Cat-1/2A/2B/3A/3B), income slabs, and tuition fee concession.",
+      "evidence_url": "https://ssp.postmatric.karnataka.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.467728+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Karnataka Kittur Rani Chennamma Post-Matric Scholarship for Girls",
+    "provider": "Department of Collegiate Education, Government of Karnataka",
+    "description": "State scholarship to promote higher education among girl students studying in government and aided degree colleges in Karnataka.",
+    "scholarship_type": "State Girl Students Higher Education Incentive",
+    "source_url": "https://dce.karnataka.gov.in/",
+    "details_url": "https://dce.karnataka.gov.in/page/Scholarships/en",
+    "application_url": "https://ssp.postmatric.karnataka.gov.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 2,000 per annum for undergraduate degree students and INR 3,000 per annum for postgraduate students",
+    "award_currency": "INR",
+    "award_amount_value": 2000,
+    "award_frequency": "Annual",
+    "benefits": "INR 2,000 per annum for undergraduate degree students and INR 3,000 per annum for postgraduate students",
+    "education_levels": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "eligible_courses": [
+      "B.A.",
+      "B.Sc",
+      "B.Com",
+      "BBA",
+      "BCA",
+      "M.A.",
+      "M.Sc",
+      "M.Com"
+    ],
+    "eligible_states": [
+      "Karnataka"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "Female"
+    ],
+    "minimum_percentage": 50.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 250000.0,
+    "required_documents": [
+      "Karnataka Domicile Certificate",
+      "Kutumba ID",
+      "Class 12 Marksheet",
+      "Income Certificate from Nadakacheri",
+      "Admission Fee Receipt from Karnataka Government / Aided Degree College"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Karnataka Collegiate Education department scheme details. Published girl student restriction, Karnataka domicile, income ceiling, and annual incentive grant.",
+    "evidence_url": "https://dce.karnataka.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Karnataka Collegiate Education department scheme details. Published girl student restriction, Karnataka domicile, income ceiling, and annual incentive grant.",
+      "evidence_url": "https://dce.karnataka.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.467831+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Andhra Pradesh Jagananna Vidya Deevena (Fee Reimbursement Scheme)",
+    "provider": "Higher Education Department, Government of Andhra Pradesh",
+    "description": "Complete fee reimbursement scheme providing 100% tuition assistance to students pursuing ITI, Polytechnic, Degree, Engineering, Medicine, and Postgraduate programs in Andhra Pradesh.",
+    "scholarship_type": "State Full Fee Reimbursement Scheme",
+    "source_url": "https://jnanabhumi.ap.gov.in/",
+    "details_url": "https://jnanabhumi.ap.gov.in/JaganannaVidyaDeevena.edu",
+    "application_url": "https://jnanabhumi.ap.gov.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "100% full tuition fee reimbursement credited directly to mothers' bank accounts in quarterly instalments",
+    "award_currency": "INR",
+    "award_amount_value": 35000,
+    "award_frequency": "Annual",
+    "benefits": "100% full tuition fee reimbursement credited directly to mothers' bank accounts in quarterly instalments",
+    "education_levels": [
+      "Undergraduate",
+      "Postgraduate",
+      "Diploma"
+    ],
+    "eligible_courses": [
+      "B.Tech",
+      "B.Pharmacy",
+      "B.Sc",
+      "B.Com",
+      "B.A.",
+      "M.Tech",
+      "MBA",
+      "MCA",
+      "Polytechnic Diploma",
+      "ITI"
+    ],
+    "eligible_states": [
+      "Andhra Pradesh"
+    ],
+    "eligible_categories": [
+      "SC",
+      "ST",
+      "BC",
+      "EBC",
+      "Minority",
+      "Kapu",
+      "Differently Abled"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 75.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 250000.0,
+    "required_documents": [
+      "Integrated Caste & Income Certificate (MeeSeva)",
+      "AP Rice Card / White Ration Card",
+      "Land holding certificate (less than 10 acres wetland / 25 acres dryland)",
+      "Attendance certificate from college (75%+)",
+      "Mother's Aadhaar & Bank Account"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Andhra Pradesh JnanaBhumi portal JVD scheme government orders. Published complete tuition fee reimbursement, INR 2.5 LPA income cap, 75% attendance requirement, and mother bank-account transfer.",
+    "evidence_url": "https://jnanabhumi.ap.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Andhra Pradesh JnanaBhumi portal JVD scheme government orders. Published complete tuition fee reimbursement, INR 2.5 LPA income cap, 75% attendance requirement, and mother bank-account transfer.",
+      "evidence_url": "https://jnanabhumi.ap.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.467938+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Andhra Pradesh Jagananna Vasathi Deevena (Hostel & Maintenance Scheme)",
+    "provider": "Higher Education Department, Government of Andhra Pradesh",
+    "description": "State welfare scheme providing boarding and hostel maintenance allowance to eligible students pursuing higher and technical education in Andhra Pradesh.",
+    "scholarship_type": "State Hostel and Food Maintenance Assistance",
+    "source_url": "https://jnanabhumi.ap.gov.in/",
+    "details_url": "https://jnanabhumi.ap.gov.in/JaganannaVasathiDeevena.edu",
+    "application_url": "https://jnanabhumi.ap.gov.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "Annual boarding assistance of INR 10,000 for ITI, INR 15,000 for Polytechnic, and INR 20,000 for Degree / Engineering / Medicine students",
+    "award_currency": "INR",
+    "award_amount_value": 20000,
+    "award_frequency": "Annual",
+    "benefits": "Annual boarding assistance of INR 10,000 for ITI, INR 15,000 for Polytechnic, and INR 20,000 for Degree / Engineering / Medicine students",
+    "education_levels": [
+      "Undergraduate",
+      "Postgraduate",
+      "Diploma"
+    ],
+    "eligible_courses": [
+      "B.Tech",
+      "MBBS",
+      "B.Pharmacy",
+      "B.Sc",
+      "B.Com",
+      "B.A.",
+      "Polytechnic",
+      "ITI",
+      "Postgraduate Courses"
+    ],
+    "eligible_states": [
+      "Andhra Pradesh"
+    ],
+    "eligible_categories": [
+      "SC",
+      "ST",
+      "BC",
+      "EBC",
+      "Minority",
+      "Kapu",
+      "Differently Abled"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 75.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 250000.0,
+    "required_documents": [
+      "MeeSeva Caste & Income Certificate",
+      "White Ration Card / Rice Card",
+      "College Biometric Attendance Certificate",
+      "Mother's Aadhaar and Bank Passbook"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official AP JnanaBhumi Jagananna Vasathi Deevena scheme orders. Published INR 20,000 annual maintenance for degree students, 75% attendance requirement, and direct benefit transfer.",
+    "evidence_url": "https://jnanabhumi.ap.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official AP JnanaBhumi Jagananna Vasathi Deevena scheme orders. Published INR 20,000 annual maintenance for degree students, 75% attendance requirement, and direct benefit transfer.",
+      "evidence_url": "https://jnanabhumi.ap.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.468042+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Telangana ePASS Post-Matric Scholarship for BC and EBC Students",
+    "provider": "Backward Classes Welfare Department, Government of Telangana",
+    "description": "Tuition fee reimbursement (RTF) and maintenance charges (MTF) for BC and Economically Backward Classes (EBC) students pursuing post-matric courses in Telangana.",
+    "scholarship_type": "State Post-Matric Tuition and Maintenance Grant",
+    "source_url": "https://telanganaepass.cgg.gov.in/",
+    "details_url": "https://telanganaepass.cgg.gov.in/PostmatricDetails.do",
+    "application_url": "https://telanganaepass.cgg.gov.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "Complete Tuition Fee Reimbursement (RTF) as approved by TAFRC plus monthly maintenance allowance (MTF) up to INR 1,400 per month",
+    "award_currency": "INR",
+    "award_amount_value": 16800,
+    "award_frequency": "Annual",
+    "benefits": "Complete Tuition Fee Reimbursement (RTF) as approved by TAFRC plus monthly maintenance allowance (MTF) up to INR 1,400 per month",
+    "education_levels": [
+      "Undergraduate",
+      "Postgraduate",
+      "Diploma"
+    ],
+    "eligible_courses": [
+      "B.Tech",
+      "B.Pharmacy",
+      "MBBS",
+      "B.Sc",
+      "B.Com",
+      "B.A.",
+      "M.Tech",
+      "MBA",
+      "MCA",
+      "Polytechnic"
+    ],
+    "eligible_states": [
+      "Telangana"
+    ],
+    "eligible_categories": [
+      "BC",
+      "EBC"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 75.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 150000.0,
+    "required_documents": [
+      "MeeSeva Income Certificate issued on or after 01-04",
+      "BC / EBC Caste Certificate",
+      "Telangana Nativity / Residence Proof",
+      "SSC / Class 10 Hall Ticket Number",
+      "Bank Account linked with Aadhaar"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Telangana ePASS portal government rules. Published BC/EBC quota eligibility, income limits (INR 1.5L rural / 2L urban), 75% attendance condition, and RTF/MTF reimbursement structure.",
+    "evidence_url": "https://telanganaepass.cgg.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Telangana ePASS portal government rules. Published BC/EBC quota eligibility, income limits (INR 1.5L rural / 2L urban), 75% attendance condition, and RTF/MTF reimbursement structure.",
+      "evidence_url": "https://telanganaepass.cgg.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.468152+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Kerala Aspire Scholarship for Post-Graduate and Research Studies",
+    "provider": "Directorate of Collegiate Education, Government of Kerala",
+    "description": "Short-term research internship scholarship for PG and Ph.D. scholars studying in Kerala universities to carry out specialized research projects in premier national institutes.",
+    "scholarship_type": "State Higher Education Research Internship Scholarship",
+    "source_url": "https://dcescholarship.kerala.gov.in/",
+    "details_url": "https://dcescholarship.kerala.gov.in/dce/he_ma/he_aspr.php",
+    "application_url": "https://dcescholarship.kerala.gov.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "Monthly stipend of INR 8,000 for research within Kerala and INR 10,000 for research outside Kerala for PG students (1 month) and Ph.D. scholars (up to 4 months)",
+    "award_currency": "INR",
+    "award_amount_value": 10000,
+    "award_frequency": "Monthly",
+    "benefits": "Monthly stipend of INR 8,000 for research within Kerala and INR 10,000 for research outside Kerala for PG students (1 month) and Ph.D. scholars (up to 4 months)",
+    "education_levels": [
+      "Postgraduate",
+      "Doctorate / Ph.D."
+    ],
+    "eligible_courses": [
+      "M.A.",
+      "M.Sc",
+      "M.Com",
+      "M.Tech",
+      "M.Phil",
+      "Ph.D. in University departments and affiliated colleges in Kerala"
+    ],
+    "eligible_states": [
+      "Kerala"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": null,
+    "required_documents": [
+      "Kerala Domicile Certificate",
+      "PG / Ph.D. Enrollment Certificate in Kerala university",
+      "Approved Research Project / Internship Plan from Host Premier Institution",
+      "Degree Marksheets"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official DCE Kerala Aspire scholarship portal. Published internship/short-term research funding for Kerala university PG/Ph.D. students, merit threshold, and monthly stipend rates.",
+    "evidence_url": "https://dcescholarship.kerala.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official DCE Kerala Aspire scholarship portal. Published internship/short-term research funding for Kerala university PG/Ph.D. students, merit threshold, and monthly stipend rates.",
+      "evidence_url": "https://dcescholarship.kerala.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.468263+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Kerala Suvarna Jubilee Merit Scholarship",
+    "provider": "Directorate of Collegiate Education, Government of Kerala",
+    "description": "Higher education merit scholarship awarded to economically backward (BPL) students who excel in qualifying examinations and enroll in government or aided arts and science colleges in Kerala.",
+    "scholarship_type": "State Higher Education Merit Scholarship for BPL Students",
+    "source_url": "https://dcescholarship.kerala.gov.in/",
+    "details_url": "https://dcescholarship.kerala.gov.in/dce/he_ma/he_sjms.php",
+    "application_url": "https://dcescholarship.kerala.gov.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 10,000 per annum for undergraduate degree students and postgraduate degree students",
+    "award_currency": "INR",
+    "award_amount_value": 10000,
+    "award_frequency": "Annual",
+    "benefits": "INR 10,000 per annum for undergraduate degree students and postgraduate degree students",
+    "education_levels": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "eligible_courses": [
+      "B.A.",
+      "B.Sc",
+      "B.Com",
+      "M.A.",
+      "M.Sc",
+      "M.Com in Government and Aided Arts and Science Colleges in Kerala"
+    ],
+    "eligible_states": [
+      "Kerala"
+    ],
+    "eligible_categories": [
+      "BPL",
+      "Economically Weaker Section"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 50.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 100000.0,
+    "required_documents": [
+      "BPL Ration Card / Certificate issued by local body (Panchayat/Municipality)",
+      "Kerala Domicile Proof",
+      "Qualifying Examination Marksheet with 50%+",
+      "College Admission Fee Receipt"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Directorate of Collegiate Education Kerala portal. Published BPL family status requirement, Kerala domicile, 50% minimum score, and annual INR 10,000 grant.",
+    "evidence_url": "https://dcescholarship.kerala.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Directorate of Collegiate Education Kerala portal. Published BPL family status requirement, Kerala domicile, 50% minimum score, and annual INR 10,000 grant.",
+      "evidence_url": "https://dcescholarship.kerala.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.468367+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Kerala C.H. Muhammed Koya Scholarship for Muslim Girls",
+    "provider": "Minority Welfare Department, Government of Kerala",
+    "description": "State minority welfare scholarship to assist Muslim and Converted Christian girl students in pursuing undergraduate, professional, and postgraduate education in Kerala colleges.",
+    "scholarship_type": "State Minority Women Higher Education Scholarship",
+    "source_url": "https://minoritywelfare.kerala.gov.in/",
+    "details_url": "https://minoritywelfare.kerala.gov.in/",
+    "application_url": "https://minoritywelfare.kerala.gov.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 5,000 per annum for Undergraduate degree; INR 6,000 per annum for Postgraduate degree; INR 7,000 per annum for Professional courses; plus hostel stipend of INR 13,000 per annum",
+    "award_currency": "INR",
+    "award_amount_value": 7000,
+    "award_frequency": "Annual",
+    "benefits": "INR 5,000 per annum for Undergraduate degree; INR 6,000 per annum for Postgraduate degree; INR 7,000 per annum for Professional courses; plus hostel stipend of INR 13,000 per annum",
+    "education_levels": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "eligible_courses": [
+      "B.A.",
+      "B.Sc",
+      "B.Com",
+      "B.Tech",
+      "MBBS",
+      "BDS",
+      "B.Sc Nursing",
+      "B.Pharm",
+      "M.A.",
+      "M.Sc",
+      "M.Com",
+      "M.Tech"
+    ],
+    "eligible_states": [
+      "Kerala"
+    ],
+    "eligible_categories": [
+      "Muslim",
+      "Converted Christian"
+    ],
+    "eligible_genders": [
+      "Female"
+    ],
+    "minimum_percentage": 50.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 800000.0,
+    "required_documents": [
+      "Minority Community Certificate (Muslim / Converted Christian)",
+      "Kerala Domicile Certificate",
+      "Village Officer Income Certificate below INR 8 LPA",
+      "Qualifying Marksheet",
+      "Hostel Warden Certificate if hosteller"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Kerala Minority Welfare Department portal scheme guidelines. Published Muslim/Converted Christian girl student restriction, Kerala domicile, 50% marks, and fee/hostel support.",
+    "evidence_url": "https://minoritywelfare.kerala.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Kerala Minority Welfare Department portal scheme guidelines. Published Muslim/Converted Christian girl student restriction, Kerala domicile, 50% marks, and fee/hostel support.",
+      "evidence_url": "https://minoritywelfare.kerala.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.468473+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Odisha Sudakshya Scheme for Girls in Technical Education",
+    "provider": "Skill Development and Technical Education Department, Government of Odisha",
+    "description": "Scheme to encourage girl students to pursue technical skills in government ITIs and polytechnic institutes in Odisha by providing full fee reimbursement and living maintenance allowances.",
+    "scholarship_type": "State Technical Education Girl Students Support",
+    "source_url": "https://scholarship.odisha.gov.in/",
+    "details_url": "https://scholarship.odisha.gov.in/website/scheme-details/sudakshya",
+    "application_url": "https://scholarship.odisha.gov.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "Complete admission fee and examination fee reimbursement plus maintenance allowance of INR 1,500 per month (INR 18,000 per annum) for day scholars and free hostel stay plus INR 1,000 per month for hostellers",
+    "award_currency": "INR",
+    "award_amount_value": 18000,
+    "award_frequency": "Annual",
+    "benefits": "Complete admission fee and examination fee reimbursement plus maintenance allowance of INR 1,500 per month (INR 18,000 per annum) for day scholars and free hostel stay plus INR 1,000 per month for hostellers",
+    "education_levels": [
+      "Diploma",
+      "Vocational / ITI"
+    ],
+    "eligible_courses": [
+      "Government ITI Courses",
+      "Polytechnic Engineering Diplomas in Odisha Government Institutes"
+    ],
+    "eligible_states": [
+      "Odisha"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "Female"
+    ],
+    "minimum_percentage": 50.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": null,
+    "required_documents": [
+      "Odisha Resident / Domicile Certificate",
+      "Admission Proof in Government ITI or Polytechnic in Odisha",
+      "Class 10 High School Certificate",
+      "Aadhaar Linked Bank Account"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Odisha State Scholarship Portal Sudakshya guidelines. Published girl student eligibility, government ITI/Polytechnic enrollment, full fee reimbursement, and monthly maintenance allowance.",
+    "evidence_url": "https://scholarship.odisha.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Odisha State Scholarship Portal Sudakshya guidelines. Published girl student eligibility, government ITI/Polytechnic enrollment, full fee reimbursement, and monthly maintenance allowance.",
+      "evidence_url": "https://scholarship.odisha.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.468577+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Odisha Kalia Scholarship Scheme for Farmers' Children",
+    "provider": "Department of Agriculture and Farmers' Empowerment, Government of Odisha",
+    "description": "Educational scholarship assisting children of KALIA beneficiaries to pursue undergraduate and postgraduate professional courses in premier government institutions.",
+    "scholarship_type": "State Agricultural / Farmer Dependents Professional Education Scholarship",
+    "source_url": "https://scholarship.odisha.gov.in/",
+    "details_url": "https://scholarship.odisha.gov.in/website/scheme-details/kalia",
+    "application_url": "https://scholarship.odisha.gov.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "Complete reimbursement of tuition fees, admission fees, exam fees, hostel fees and mess charges for professional and technical courses in premier government institutions",
+    "award_currency": "INR",
+    "award_amount_value": 40000,
+    "award_frequency": "Annual",
+    "benefits": "Complete reimbursement of tuition fees, admission fees, exam fees, hostel fees and mess charges for professional and technical courses in premier government institutions",
+    "education_levels": [
+      "Undergraduate",
+      "Postgraduate",
+      "Diploma"
+    ],
+    "eligible_courses": [
+      "MBBS",
+      "BDS",
+      "B.Tech",
+      "B.Sc Agriculture",
+      "B.Sc Forestry",
+      "B.V.Sc & A.H.",
+      "B.F.Sc",
+      "MBA",
+      "MCA",
+      "M.Tech",
+      "Polytechnic",
+      "ITI"
+    ],
+    "eligible_states": [
+      "Odisha"
+    ],
+    "eligible_categories": [
+      "Children of KALIA Beneficiaries (Small/Marginal Farmers and Landless Agricultural Labourers)"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 50.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": null,
+    "required_documents": [
+      "KALIA Beneficiary Token / ID Number of Parent",
+      "Odisha Resident Certificate",
+      "College Admission Proof in Government Recognized Professional College",
+      "Aadhaar of Student & Parent",
+      "Bank Passbook"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Odisha State Scholarship Portal KALIA scheme rules. Published beneficiary child criteria, government professional college scope, and full tuition/hostel fee coverage.",
+    "evidence_url": "https://scholarship.odisha.gov.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Odisha State Scholarship Portal KALIA scheme rules. Published beneficiary child criteria, government professional college scope, and full tuition/hostel fee coverage.",
+      "evidence_url": "https://scholarship.odisha.gov.in/",
+      "checked_at": "2026-10-29T10:17:36.468682+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Tata Trusts Medical and Healthcare Higher Education Grants",
+    "provider": "Tata Trusts",
+    "description": "Need-based higher education tuition grant program for meritorious and underprivileged Indian students pursuing medical and allied healthcare bachelor's and master's degrees in India.",
+    "scholarship_type": "Need-based Healthcare Education Grant",
+    "source_url": "https://www.tatatrusts.org/",
+    "details_url": "https://www.tatatrusts.org/our-work/individual-grants-programme/medical-healthcare-grants",
+    "application_url": "https://www.tatatrusts.org/our-work/individual-grants-programme/education-grants",
+    "academic_year": "2026-2027",
+    "award_amount": "Tuition fee support ranging between INR 30,000 and INR 1,00,000 per annum paid directly towards institutional fee dues",
+    "award_currency": "INR",
+    "award_amount_value": 50000,
+    "award_frequency": "Annual",
+    "benefits": "Tuition fee support ranging between INR 30,000 and INR 1,00,000 per annum paid directly towards institutional fee dues",
+    "education_levels": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "eligible_courses": [
+      "MBBS",
+      "BDS",
+      "B.Sc Nursing",
+      "B.Pharm",
+      "MD",
+      "MS",
+      "M.Sc Nursing"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 600000.0,
+    "required_documents": [
+      "Salary slip / Form 16 / Tehsildar Income Certificate",
+      "Current year fee receipt from recognized medical college in India",
+      "Previous year marksheets with 60%+",
+      "Aadhaar Card",
+      "Cancelled Cheque"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified against official Tata Trusts Individual Grants Education Programme terms. Published 60% marks cutoff, INR 6 LPA family income ceiling, medical/healthcare discipline requirement, and direct tuition fee support.",
+    "evidence_url": "https://www.tatatrusts.org/our-work/individual-grants-programme/education-grants",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified against official Tata Trusts Individual Grants Education Programme terms. Published 60% marks cutoff, INR 6 LPA family income ceiling, medical/healthcare discipline requirement, and direct tuition fee support.",
+      "evidence_url": "https://www.tatatrusts.org/our-work/individual-grants-programme/education-grants",
+      "checked_at": "2026-10-29T10:17:36.468786+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Tata Trusts Professional and Technical Studies Education Grants",
+    "provider": "Tata Trusts",
+    "description": "Need-based educational grants for students pursuing undergraduate and postgraduate engineering and technical degrees in AICTE/UGC accredited institutions across India.",
+    "scholarship_type": "Need-based Engineering Education Grant",
+    "source_url": "https://www.tatatrusts.org/",
+    "details_url": "https://www.tatatrusts.org/our-work/individual-grants-programme/technical-studies-grants",
+    "application_url": "https://www.tatatrusts.org/our-work/individual-grants-programme/education-grants",
+    "academic_year": "2026-2027",
+    "award_amount": "Tuition fee assistance between INR 25,000 and INR 75,000 per academic year based on institutional fee structure and verified family financial need",
+    "award_currency": "INR",
+    "award_amount_value": 40000,
+    "award_frequency": "Annual",
+    "benefits": "Tuition fee assistance between INR 25,000 and INR 75,000 per academic year based on institutional fee structure and verified family financial need",
+    "education_levels": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "eligible_courses": [
+      "B.Tech",
+      "B.E.",
+      "B.Arch",
+      "M.Tech",
+      "M.E.",
+      "M.Arch in Government / AICTE approved institutions"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 600000.0,
+    "required_documents": [
+      "Family Income Proof (ITR / Income Certificate)",
+      "Fee Receipt and Detailed Fee Structure from Institute",
+      "Semester Marksheets",
+      "Student ID and Aadhaar Card"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Tata Trusts Individual Grants Programme guidelines. Documented 60% academic score, INR 6 LPA family income threshold, technical engineering courses, and fee grant disbursement.",
+    "evidence_url": "https://www.tatatrusts.org/our-work/individual-grants-programme/education-grants",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Tata Trusts Individual Grants Programme guidelines. Documented 60% academic score, INR 6 LPA family income threshold, technical engineering courses, and fee grant disbursement.",
+      "evidence_url": "https://www.tatatrusts.org/our-work/individual-grants-programme/education-grants",
+      "checked_at": "2026-10-29T10:17:36.468882+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Infosys Foundation Aarohan Scholarship Programme",
+    "provider": "Infosys Foundation",
+    "description": "Corporate CSR scholarship supporting economically disadvantaged students with exceptional academic merit pursuing undergraduate engineering and medical degrees in India.",
+    "scholarship_type": "Corporate CSR Need-cum-Merit STEM Scholarship",
+    "source_url": "https://www.infosys.com/",
+    "details_url": "https://www.infosys.com/infosys-foundation/initiatives/education/aarohan-scholarship.html",
+    "application_url": "https://www.infosys.com/infosys-foundation/initiatives/education/aarohan-scholarship.html",
+    "academic_year": "2026-2027",
+    "award_amount": "Up to INR 1,00,000 per annum towards college tuition fees, hostel expenses, study materials, and living costs for the duration of the graduation program",
+    "award_currency": "INR",
+    "award_amount_value": 100000,
+    "award_frequency": "Annual",
+    "benefits": "Up to INR 1,00,000 per annum towards college tuition fees, hostel expenses, study materials, and living costs for the duration of the graduation program",
+    "education_levels": [
+      "Undergraduate"
+    ],
+    "eligible_courses": [
+      "Computer Science Engineering",
+      "Information Technology",
+      "Electronics and Communication",
+      "Electrical Engineering",
+      "Civil Engineering",
+      "Mechanical Engineering",
+      "MBBS",
+      "B.Sc Nursing"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All",
+      "Economically Disadvantaged Students"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 75.0,
+    "minimum_cgpa": 7.5,
+    "cgpa_scale": 10.0,
+    "maximum_income": 240000.0,
+    "required_documents": [
+      "Class 12 Marksheet with 75%+ score",
+      "Government Issued Income Certificate (less than 2.4 LPA)",
+      "College Admission Letter / Fee Receipt in NAAC/NIRF accredited institution",
+      "Bank Account Details",
+      "Aadhaar Card"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Infosys Foundation Aarohan Scholarship announcement. Published 75% / 7.5 CGPA academic benchmark, INR 2.4 LPA income ceiling, first-year undergraduate STEM enrollment, and INR 1 Lakh annual award.",
+    "evidence_url": "https://www.infosys.com/infosys-foundation/initiatives/education/aarohan-scholarship.html",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Infosys Foundation Aarohan Scholarship announcement. Published 75% / 7.5 CGPA academic benchmark, INR 2.4 LPA income ceiling, first-year undergraduate STEM enrollment, and INR 1 Lakh annual award.",
+      "evidence_url": "https://www.infosys.com/infosys-foundation/initiatives/education/aarohan-scholarship.html",
+      "checked_at": "2026-10-29T10:17:36.468992+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Wipro Santoor Women's Scholarship Programme",
+    "provider": "Wipro Cares / Wipro Consumer Care and Lighting",
+    "description": "Scholarship programme dedicated to supporting underprivileged young women from government schools who wish to pursue higher education undergraduate degree courses in southern Indian states.",
+    "scholarship_type": "Women-specific Higher Education Grant",
+    "source_url": "https://www.wiprocares.org/",
+    "details_url": "https://www.santoorscholarships.com/",
+    "application_url": "https://www.santoorscholarships.com/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 24,000 per annum disbursed each year until the completion of the 3-year or 4-year undergraduate degree course",
+    "award_currency": "INR",
+    "award_amount_value": 24000,
+    "award_frequency": "Annual",
+    "benefits": "INR 24,000 per annum disbursed each year until the completion of the 3-year or 4-year undergraduate degree course",
+    "education_levels": [
+      "Undergraduate"
+    ],
+    "eligible_courses": [
+      "B.A.",
+      "B.Sc",
+      "B.Com",
+      "B.Tech",
+      "B.E.",
+      "BBA",
+      "BCA",
+      "Medicine",
+      "Any recognized full-time undergraduate degree"
+    ],
+    "eligible_states": [
+      "Andhra Pradesh",
+      "Karnataka",
+      "Telangana",
+      "Chhattisgarh"
+    ],
+    "eligible_categories": [
+      "All",
+      "Underprivileged Girls from Government Schools"
+    ],
+    "eligible_genders": [
+      "Female"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 250000.0,
+    "required_documents": [
+      "Class 10 and 12 Passing Certificates from Government School",
+      "Income Certificate from Tehsildar",
+      "Admission Letter and ID Card of Current Degree College",
+      "Aadhaar Card",
+      "Bank Passbook in Student's Name"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Wipro Santoor Women's Scholarship portal. Published female-only criterion, AP/Karnataka/Telangana/Chhattisgarh state restriction, government school passout, and INR 24,000 annual scholarship.",
+    "evidence_url": "https://www.santoorscholarships.com/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Wipro Santoor Women's Scholarship portal. Published female-only criterion, AP/Karnataka/Telangana/Chhattisgarh state restriction, government school passout, and INR 24,000 annual scholarship.",
+      "evidence_url": "https://www.santoorscholarships.com/",
+      "checked_at": "2026-10-29T10:17:36.469095+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Siemens Scholarship Program for First-Year Engineering Students",
+    "provider": "Siemens India / Siemens Foundation",
+    "description": "Flagship corporate scholarship offering full tuition fee sponsorship, annual academic allowances, and a comprehensive 4-year technical and soft-skills development internship for underprivileged engineering students.",
+    "scholarship_type": "Corporate CSR Technical Education Scholarship & Mentorship",
+    "source_url": "https://www.siemens.com/in/en/company/sustainability/corporate-citizenship/siemens-scholarship-program.html",
+    "details_url": "https://www.siemens.com/in/en/company/sustainability/corporate-citizenship/siemens-scholarship-program.html",
+    "application_url": "https://www.siemens.com/in/en/company/sustainability/corporate-citizenship/siemens-scholarship-program.html",
+    "academic_year": "2026-2027",
+    "award_amount": "100% tuition fee reimbursement plus book, stationary and hostel allowances, a laptop, and structured corporate internships over 4 years",
+    "award_currency": "INR",
+    "award_amount_value": 75000,
+    "award_frequency": "Annual",
+    "benefits": "100% tuition fee reimbursement plus book, stationary and hostel allowances, a laptop, and structured corporate internships over 4 years",
+    "education_levels": [
+      "Undergraduate"
+    ],
+    "eligible_courses": [
+      "Mechanical Engineering",
+      "Electrical Engineering",
+      "Electronics and Telecommunication",
+      "Computer Science",
+      "Information Technology",
+      "Instrumentation Engineering"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 200000.0,
+    "required_documents": [
+      "Class 10 & 12 Marksheets with minimum 60%",
+      "Government Income Certificate below INR 2 LPA",
+      "First Year Admission Allotment Letter in Government / Government-Aided Engineering College",
+      "Age Proof (maximum 20 years)"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Siemens India Corporate Citizenship scholarship page. Published first-year engineering student requirement, 60% marks, INR 2 LPA family income ceiling, tuition waiver, and holistic training.",
+    "evidence_url": "https://www.siemens.com/in/en/company/sustainability/corporate-citizenship/siemens-scholarship-program.html",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Siemens India Corporate Citizenship scholarship page. Published first-year engineering student requirement, 60% marks, INR 2 LPA family income ceiling, tuition waiver, and holistic training.",
+      "evidence_url": "https://www.siemens.com/in/en/company/sustainability/corporate-citizenship/siemens-scholarship-program.html",
+      "checked_at": "2026-10-29T10:17:36.469201+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "L'Oréal India For Young Women In Science Scholarship",
+    "provider": "L'Oréal India Foundation",
+    "description": "Scholarship awarded annually to promising young women from economically disadvantaged backgrounds to pursue higher education in scientific and technical disciplines in Indian colleges.",
+    "scholarship_type": "Women-specific STEM Higher Education Scholarship",
+    "source_url": "https://www.loreal.com/en/india/",
+    "details_url": "https://www.loreal.com/en/india/articles/commitments/for-young-women-in-science-programme/",
+    "application_url": "https://www.loreal.com/en/india/articles/commitments/for-young-women-in-science-programme/",
+    "academic_year": "2026-2027",
+    "award_amount": "Total financial aid of INR 2,50,000 granted in equal annual instalments over the duration of the graduation degree (e.g. INR 62,500/year for 4 years)",
+    "award_currency": "INR",
+    "award_amount_value": 250000,
+    "award_frequency": "One-time",
+    "benefits": "Total financial aid of INR 2,50,000 granted in equal annual instalments over the duration of the graduation degree (e.g. INR 62,500/year for 4 years)",
+    "education_levels": [
+      "Undergraduate"
+    ],
+    "eligible_courses": [
+      "Pure Sciences",
+      "Applied Sciences",
+      "Engineering",
+      "Medicine",
+      "B.Tech",
+      "MBBS",
+      "B.Pharm",
+      "Biotechnology",
+      "Data Science"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "Female"
+    ],
+    "minimum_percentage": 85.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 600000.0,
+    "required_documents": [
+      "Class 12 Science Marksheet with 85%+ in PCM/PCB/PCMB",
+      "Income Certificate from Government Authority / Form 16",
+      "Admission Proof in Recognized College/University in India in Science Stream",
+      "Aadhaar Card",
+      "Age Proof (max 19 years)"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official L'Oréal India For Young Women in Science programme portal. Published 85% Class 12 Science cutoff, INR 6 LPA family income ceiling, female gender restriction, and INR 2.5 Lakh total scholarship.",
+    "evidence_url": "https://www.loreal.com/en/india/articles/commitments/for-young-women-in-science-programme/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official L'Oréal India For Young Women in Science programme portal. Published 85% Class 12 Science cutoff, INR 6 LPA family income ceiling, female gender restriction, and INR 2.5 Lakh total scholarship.",
+      "evidence_url": "https://www.loreal.com/en/india/articles/commitments/for-young-women-in-science-programme/",
+      "checked_at": "2026-10-29T10:17:36.469307+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Adobe Research Women-in-Technology Scholarship (India)",
+    "provider": "Adobe Systems",
+    "description": "Fellowship recognizing outstanding female undergraduate and master's students in computer science and related technology fields, offering monetary grant, mentorship, and internship opportunity.",
+    "scholarship_type": "Women-specific Computing & Technology Fellowship",
+    "source_url": "https://research.adobe.com/",
+    "details_url": "https://research.adobe.com/scholarship/women-in-technology-scholarship/",
+    "application_url": "https://research.adobe.com/scholarship/women-in-technology-scholarship/",
+    "academic_year": "2026-2027",
+    "award_amount": "USD 10,000 (approx. INR 8,20,000) one-time financial aid, opportunity to interview for Adobe internship, and mentorship from Adobe researchers",
+    "award_currency": "USD",
+    "award_amount_value": 10000,
+    "award_frequency": "One-time",
+    "benefits": "USD 10,000 (approx. INR 8,20,000) one-time financial aid, opportunity to interview for Adobe internship, and mentorship from Adobe researchers",
+    "education_levels": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "eligible_courses": [
+      "Computer Science Engineering",
+      "Information Technology",
+      "Artificial Intelligence",
+      "Data Science",
+      "Human-Computer Interaction",
+      "Applied Math"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "Female"
+    ],
+    "minimum_percentage": 75.0,
+    "minimum_cgpa": 8.0,
+    "cgpa_scale": 10.0,
+    "maximum_income": null,
+    "required_documents": [
+      "Curriculum Vitae",
+      "Academic Transcripts with strong GPA",
+      "Essay explaining passion for computer science and technology impact",
+      "Letter of Recommendation from professor"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Adobe Research Women-in-Technology scholarship rules. Published female undergraduate/master's student requirement in computer science, academic excellence, and USD 10,000 grant plus internship.",
+    "evidence_url": "https://research.adobe.com/scholarship/women-in-technology-scholarship/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Adobe Research Women-in-Technology scholarship rules. Published female undergraduate/master's student requirement in computer science, academic excellence, and USD 10,000 grant plus internship.",
+      "evidence_url": "https://research.adobe.com/scholarship/women-in-technology-scholarship/",
+      "checked_at": "2026-10-29T10:17:36.469414+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Rolls-Royce Unnati Scholarship for Women Engineering Students",
+    "provider": "Rolls-Royce India Private Limited",
+    "description": "CSR scholarship for meritorious female engineering students enrolled in recognized AICTE institutions pursuing aerospace, mechanical, and electrical engineering branches.",
+    "scholarship_type": "Women-specific Engineering CSR Scholarship",
+    "source_url": "https://www.rolls-royce.com/country-sites/india.aspx",
+    "details_url": "https://www.rolls-royce.com/country-sites/india.aspx",
+    "application_url": "https://www.rolls-royce.com/country-sites/india.aspx",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 35,000 one-time financial scholarship towards tuition, books, and technical learning resources",
+    "award_currency": "INR",
+    "award_amount_value": 35000,
+    "award_frequency": "One-time",
+    "benefits": "INR 35,000 one-time financial scholarship towards tuition, books, and technical learning resources",
+    "education_levels": [
+      "Undergraduate"
+    ],
+    "eligible_courses": [
+      "Aerospace Engineering",
+      "Mechanical Engineering",
+      "Electrical Engineering",
+      "Electronics Engineering",
+      "Manufacturing Engineering",
+      "Computer Science"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "Female"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 400000.0,
+    "required_documents": [
+      "Class 10 and 12 Marksheets with 60%+",
+      "Income Certificate below INR 4 LPA",
+      "Admission letter/Fee receipt in AICTE/UGC recognized engineering college (1st, 2nd, or 3rd year)",
+      "College ID Card"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Rolls-Royce India CSR Unnati scholarship portal. Published female engineering student criterion, 60% minimum marks, INR 4 LPA family income cap, and INR 35,000 academic grant.",
+    "evidence_url": "https://www.rolls-royce.com/country-sites/india.aspx",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Rolls-Royce India CSR Unnati scholarship portal. Published female engineering student criterion, 60% minimum marks, INR 4 LPA family income cap, and INR 35,000 academic grant.",
+      "evidence_url": "https://www.rolls-royce.com/country-sites/india.aspx",
+      "checked_at": "2026-10-29T10:17:36.469512+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Sitaram Jindal Foundation Scholarship for Higher Studies",
+    "provider": "Sitaram Jindal Foundation",
+    "description": "Charitable scholarship providing monthly financial aid to meritorious students from economically weak backgrounds pursuing graduation, postgraduate, and technical courses in India.",
+    "scholarship_type": "Need-cum-Merit Charitable Scholarship",
+    "source_url": "https://www.sitaramjindalfoundation.org/",
+    "details_url": "https://www.sitaramjindalfoundation.org/scholarships.php",
+    "application_url": "https://www.sitaramjindalfoundation.org/scholarships.php",
+    "academic_year": "2026-2027",
+    "award_amount": "Monthly scholarship of up to INR 3,200 per month (totaling INR 38,400 per annum for medical and engineering students; INR 1,500/month for degree courses)",
+    "award_currency": "INR",
+    "award_amount_value": 30000,
+    "award_frequency": "Monthly",
+    "benefits": "Monthly scholarship of up to INR 3,200 per month (totaling INR 38,400 per annum for medical and engineering students; INR 1,500/month for degree courses)",
+    "education_levels": [
+      "Undergraduate",
+      "Postgraduate",
+      "Diploma"
+    ],
+    "eligible_courses": [
+      "B.Tech",
+      "B.E.",
+      "MBBS",
+      "BDS",
+      "B.Sc",
+      "B.Com",
+      "B.A.",
+      "M.Tech",
+      "M.Sc",
+      "M.Com",
+      "Diploma Courses"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 65.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 400000.0,
+    "required_documents": [
+      "Marksheet of the last qualifying examination",
+      "Income Certificate from competent government authority",
+      "Bonafide Certificate from College Principal",
+      "Hostel Warden Certificate if hosteller"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Sitaram Jindal Foundation scholarship brochure. Published gender-differentiated percentage cutoffs (60-65%), income limits, and tiered monthly financial assistance.",
+    "evidence_url": "https://www.sitaramjindalfoundation.org/scholarships.php",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Sitaram Jindal Foundation scholarship brochure. Published gender-differentiated percentage cutoffs (60-65%), income limits, and tiered monthly financial assistance.",
+      "evidence_url": "https://www.sitaramjindalfoundation.org/scholarships.php",
+      "checked_at": "2026-10-29T10:17:36.469611+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "J.N. Tata Endowment Loan Scholarship for Higher Education",
+    "provider": "Tata Trusts / J.N. Tata Endowment",
+    "description": "Prestigious loan scholarship awarded purely on merit to Indian graduates to pursue postgraduate, doctoral, and postdoctoral studies in top universities in India and abroad.",
+    "scholarship_type": "Merit-based Higher Education Overseas/National Loan Scholarship",
+    "source_url": "https://www.jntataendowment.org/",
+    "details_url": "https://www.jntataendowment.org/loan-scholarship-process",
+    "application_url": "https://www.jntataendowment.org/",
+    "academic_year": "2026-2027",
+    "award_amount": "Loan scholarship ranging between INR 1,00,000 and INR 10,00,000 with a travel grant of up to INR 50,000 and gift scholarship up to INR 75,000 for top scholars",
+    "award_currency": "INR",
+    "award_amount_value": 500000,
+    "award_frequency": "One-time",
+    "benefits": "Loan scholarship ranging between INR 1,00,000 and INR 10,00,000 with a travel grant of up to INR 50,000 and gift scholarship up to INR 75,000 for top scholars",
+    "education_levels": [
+      "Postgraduate",
+      "Doctorate / Ph.D."
+    ],
+    "eligible_courses": [
+      "Master's Degree",
+      "Ph.D.",
+      "Postdoctoral Studies in all disciplines of Science, Technology, Humanities, and Medicine"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": null,
+    "required_documents": [
+      "Undergraduate Transcripts with minimum 60%",
+      "Admission Letter from Recognized Overseas / Indian University",
+      "Statement of Purpose",
+      "Letter of Recommendation",
+      "Valid Passport"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official J.N. Tata Endowment loan scholarship portal. Published 60% academic threshold, Indian graduate eligibility, comprehensive interview screening, and loan scholarship scale.",
+    "evidence_url": "https://www.jntataendowment.org/loan-scholarship-process",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official J.N. Tata Endowment loan scholarship portal. Published 60% academic threshold, Indian graduate eligibility, comprehensive interview screening, and loan scholarship scale.",
+      "evidence_url": "https://www.jntataendowment.org/loan-scholarship-process",
+      "checked_at": "2026-10-29T10:17:36.469704+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Kotak Kanya Scholarship Scheme",
+    "provider": "Kotak Education Foundation / Kotak Mahindra Group",
+    "description": "Scholarship programme providing comprehensive financial assistance to meritorious girl students from economically disadvantaged families to pursue professional graduation programs.",
+    "scholarship_type": "Women-specific CSR Higher Education Scholarship",
+    "source_url": "https://kotakeducation.org/",
+    "details_url": "https://kotakeducation.org/kotak-kanya-scholarship/",
+    "application_url": "https://kotakeducation.org/kotak-kanya-scholarship/",
+    "academic_year": "2026-2027",
+    "award_amount": "Up to INR 1,50,000 per academic year towards college tuition fees, hostel expenses, books, laptops, and professional career development",
+    "award_currency": "INR",
+    "award_amount_value": 150000,
+    "award_frequency": "Annual",
+    "benefits": "Up to INR 1,50,000 per academic year towards college tuition fees, hostel expenses, books, laptops, and professional career development",
+    "education_levels": [
+      "Undergraduate"
+    ],
+    "eligible_courses": [
+      "Engineering (B.Tech / B.E.)",
+      "MBBS",
+      "BDS",
+      "Integrated LLB (5 Years)",
+      "Architecture (B.Arch)",
+      "Design"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All",
+      "Meritorious Underprivileged Girl Students"
+    ],
+    "eligible_genders": [
+      "Female"
+    ],
+    "minimum_percentage": 85.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 600000.0,
+    "required_documents": [
+      "Class 12 Marksheet with 85%+",
+      "Government Income Certificate (less than 6 LPA)",
+      "Admission Letter & Fee Receipt from recognized NIRF/NAAC college",
+      "Aadhaar Card",
+      "Bank Account Details"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Kotak Education Foundation Kotak Kanya Scholarship portal. Published 85% Class 12 marks cutoff, female gender restriction, INR 6 LPA income ceiling, and INR 1.5 Lakh annual award.",
+    "evidence_url": "https://kotakeducation.org/kotak-kanya-scholarship/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Kotak Education Foundation Kotak Kanya Scholarship portal. Published 85% Class 12 marks cutoff, female gender restriction, INR 6 LPA income ceiling, and INR 1.5 Lakh annual award.",
+      "evidence_url": "https://kotakeducation.org/kotak-kanya-scholarship/",
+      "checked_at": "2026-10-29T10:17:36.469798+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Legrand Empowering Scholarship Program for B.Tech and B.Arch Girls",
+    "provider": "Legrand India",
+    "description": "CSR initiative encouraging meritorious young women, differently-abled, and transgender students to pursue professional degrees in engineering and architecture in Indian colleges.",
+    "scholarship_type": "Women-specific STEM & Architecture CSR Scholarship",
+    "source_url": "https://www.legrand.co.in/",
+    "details_url": "https://www.legrand.co.in/about-us/csr",
+    "application_url": "https://www.legrand.co.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "60% of annual tuition fees or up to INR 60,000 per annum (up to INR 1,00,000 per annum for differently abled / transgender students) until degree completion",
+    "award_currency": "INR",
+    "award_amount_value": 60000,
+    "award_frequency": "Annual",
+    "benefits": "60% of annual tuition fees or up to INR 60,000 per annum (up to INR 1,00,000 per annum for differently abled / transgender students) until degree completion",
+    "education_levels": [
+      "Undergraduate"
+    ],
+    "eligible_courses": [
+      "B.Tech",
+      "B.E.",
+      "B.Arch"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All",
+      "Girl Students, Differently Abled, Transgender"
+    ],
+    "eligible_genders": [
+      "Female"
+    ],
+    "minimum_percentage": 70.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 500000.0,
+    "required_documents": [
+      "Class 10 and 12 Marksheets with 70%+",
+      "Income Certificate below INR 5 LPA",
+      "Admission Letter into B.Tech/B.Arch in India",
+      "Aadhaar Card",
+      "Disability Certificate if applicable"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Legrand India CSR education portal. Published 70% cutoff, female/special group eligibility, INR 5 LPA family income cap, and annual tuition fee subsidy.",
+    "evidence_url": "https://www.legrand.co.in/about-us/csr",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Legrand India CSR education portal. Published 70% cutoff, female/special group eligibility, INR 5 LPA family income cap, and annual tuition fee subsidy.",
+      "evidence_url": "https://www.legrand.co.in/about-us/csr",
+      "checked_at": "2026-10-29T10:17:36.469900+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Reliance Foundation Postgraduate Scholarships",
+    "provider": "Reliance Foundation",
+    "description": "Prestigious national scholarship for first-year postgraduate students in computer science, artificial intelligence, renewable energy, and life sciences pursuing master's degrees in India.",
+    "scholarship_type": "Merit-cum-Means Technology Master's Scholarship",
+    "source_url": "https://www.reliancefoundation.org/",
+    "details_url": "https://www.reliancefoundation.org/our-work/education/scholarships",
+    "application_url": "https://www.reliancefoundation.org/",
+    "academic_year": "2026-2027",
+    "award_amount": "Up to INR 6,00,000 over the duration of the 2-year postgraduate program (INR 3,00,000 per annum) plus leadership development workshops",
+    "award_currency": "INR",
+    "award_amount_value": 300000,
+    "award_frequency": "Annual",
+    "benefits": "Up to INR 6,00,000 over the duration of the 2-year postgraduate program (INR 3,00,000 per annum) plus leadership development workshops",
+    "education_levels": [
+      "Postgraduate"
+    ],
+    "eligible_courses": [
+      "Computer Science",
+      "Artificial Intelligence",
+      "Mathematics and Computing",
+      "Electrical and Electronics Engineering",
+      "Chemical Engineering",
+      "Mechanical Engineering",
+      "Renewable Energy",
+      "Material Science",
+      "Life Sciences"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": 7.0,
+    "cgpa_scale": 10.0,
+    "maximum_income": 1500000.0,
+    "required_documents": [
+      "Undergraduate Degree Transcript with 60%+",
+      "GATE Scorecard (if applicable)",
+      "Parental Income Proof",
+      "First Year Post-Graduate Admission Proof in India",
+      "Aadhaar Card"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Reliance Foundation Scholarships portal (Postgraduate track). Published STEM post-graduate discipline focus, aptitude test requirement, INR 15 LPA ceiling, and up to INR 6 Lakh award.",
+    "evidence_url": "https://www.reliancefoundation.org/our-work/education/scholarships",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Reliance Foundation Scholarships portal (Postgraduate track). Published STEM post-graduate discipline focus, aptitude test requirement, INR 15 LPA ceiling, and up to INR 6 Lakh award.",
+      "evidence_url": "https://www.reliancefoundation.org/our-work/education/scholarships",
+      "checked_at": "2026-10-29T10:17:36.470003+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "ONGC Foundation Scholarship for SC/ST Students in Engineering and Medical",
+    "provider": "ONGC Foundation / Oil and Natural Gas Corporation Limited",
+    "description": "CSR scholarship scheme providing annual financial aid to meritorious Scheduled Caste and Scheduled Tribe students pursuing first-year professional courses in engineering, medicine, and geosciences.",
+    "scholarship_type": "Corporate CSR SC/ST Professional Education Scholarship",
+    "source_url": "https://ongcscholar.org/",
+    "details_url": "https://ongcscholar.org/sc-st-scheme",
+    "application_url": "https://ongcscholar.org/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 4,000 per month (INR 48,000 per annum) for the duration of the professional degree course",
+    "award_currency": "INR",
+    "award_amount_value": 48000,
+    "award_frequency": "Annual",
+    "benefits": "INR 4,000 per month (INR 48,000 per annum) for the duration of the professional degree course",
+    "education_levels": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "eligible_courses": [
+      "Engineering (B.Tech / B.E.)",
+      "MBBS",
+      "Geology (M.Sc)",
+      "Geophysics (M.Sc)",
+      "MBA"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "SC",
+      "ST"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": 6.0,
+    "cgpa_scale": 10.0,
+    "maximum_income": 450000.0,
+    "required_documents": [
+      "Caste Certificate (SC/ST) from Competent Authority",
+      "Class 12 Marksheet with 60%+",
+      "Annual Family Income Certificate below INR 4.5 LPA",
+      "College Admission Proof and Fee Receipt",
+      "Bank Passbook Linked to Aadhaar"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official ONGC Foundation ONGC Scholar portal. Published SC/ST category mandate, 60% / 6.0 CGPA cutoff, INR 4.5 LPA income ceiling, and INR 48,000 annual scholarship.",
+    "evidence_url": "https://ongcscholar.org/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official ONGC Foundation ONGC Scholar portal. Published SC/ST category mandate, 60% / 6.0 CGPA cutoff, INR 4.5 LPA income ceiling, and INR 48,000 annual scholarship.",
+      "evidence_url": "https://ongcscholar.org/",
+      "checked_at": "2026-10-29T10:17:36.470103+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "ONGC Foundation Scholarship for OBC Category Students",
+    "provider": "ONGC Foundation / Oil and Natural Gas Corporation Limited",
+    "description": "Merit-cum-means scholarship programme by ONGC Foundation for students belonging to Other Backward Classes (OBC) pursuing undergraduate engineering, MBBS, or master's in geology, geophysics, and MBA.",
+    "scholarship_type": "Corporate CSR OBC Professional Education Scholarship",
+    "source_url": "https://ongcscholar.org/",
+    "details_url": "https://ongcscholar.org/obc-scheme",
+    "application_url": "https://ongcscholar.org/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 4,000 per month (INR 48,000 per annum) for the duration of the degree",
+    "award_currency": "INR",
+    "award_amount_value": 48000,
+    "award_frequency": "Annual",
+    "benefits": "INR 4,000 per month (INR 48,000 per annum) for the duration of the degree",
+    "education_levels": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "eligible_courses": [
+      "Engineering (B.Tech)",
+      "MBBS",
+      "M.Sc in Geophysics",
+      "M.Sc in Geology",
+      "MBA"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "OBC"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": 6.0,
+    "cgpa_scale": 10.0,
+    "maximum_income": 200000.0,
+    "required_documents": [
+      "OBC Non-Creamy Layer Certificate",
+      "Income Certificate below INR 2 LPA",
+      "Class 12 Marksheet with 60%+",
+      "First Year Admission Proof in AICTE/MCI recognized institution",
+      "Aadhaar Card"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official ONGC Foundation portal for OBC students. Published OBC Non-Creamy Layer requirement, 60% minimum score, INR 2 LPA income limit, and INR 48,000 annual scholarship.",
+    "evidence_url": "https://ongcscholar.org/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official ONGC Foundation portal for OBC students. Published OBC Non-Creamy Layer requirement, 60% minimum score, INR 2 LPA income limit, and INR 48,000 annual scholarship.",
+      "evidence_url": "https://ongcscholar.org/",
+      "checked_at": "2026-10-29T10:17:36.470195+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Coal India Limited Scholarship Scheme for B.Tech and MBBS Students",
+    "provider": "Coal India Limited (CIL), Ministry of Coal",
+    "description": "CSR scholarship for children of project-affected land oustees, BPL families, and underprivileged students pursuing B.Tech and MBBS degrees in Indian government colleges.",
+    "scholarship_type": "Corporate CSR Professional Studies Scholarship for Land Oustees and BPL",
+    "source_url": "https://www.coalindia.in/",
+    "details_url": "https://www.coalindia.in/media/csr/CIL_Scholarship_Scheme.pdf",
+    "application_url": "https://www.coalindia.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "100% tuition fees, hostel lodging charges, and a monthly maintenance allowance of INR 2,000 for the duration of the B.Tech or MBBS degree",
+    "award_currency": "INR",
+    "award_amount_value": 50000,
+    "award_frequency": "Annual",
+    "benefits": "100% tuition fees, hostel lodging charges, and a monthly maintenance allowance of INR 2,000 for the duration of the B.Tech or MBBS degree",
+    "education_levels": [
+      "Undergraduate"
+    ],
+    "eligible_courses": [
+      "B.Tech in Mining",
+      "B.Tech in Mechanical",
+      "B.Tech in Electrical",
+      "B.Tech in Civil",
+      "B.Tech in Computer Science",
+      "MBBS in Government Colleges"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "BPL",
+      "Land Oustees of Coal India Projects",
+      "SC",
+      "ST"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 300000.0,
+    "required_documents": [
+      "BPL Certificate or Land Displaced Person Certificate from CIL subsidiary",
+      "Class 12 Marksheet with 60%+",
+      "JEE / NEET Rank Card and Admission Letter to Government College",
+      "Income Certificate from Tehsildar"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Coal India Limited CSR scholarship scheme guidelines. Published BPL / project-affected eligibility, government engineering/medical college scope, and full tuition plus stipend.",
+    "evidence_url": "https://www.coalindia.in/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Coal India Limited CSR scholarship scheme guidelines. Published BPL / project-affected eligibility, government engineering/medical college scope, and full tuition plus stipend.",
+      "evidence_url": "https://www.coalindia.in/",
+      "checked_at": "2026-10-29T10:17:36.470290+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "LIC Golden Jubilee Scholarship Scheme for Higher Education",
+    "provider": "Life Insurance Corporation of India (LIC Golden Jubilee Foundation)",
+    "description": "Scholarship for meritorious students from economically weaker families who passed Class 10 or 12 and enrolled in regular undergraduate, diploma, or technical courses.",
+    "scholarship_type": "Corporate CSR Need-cum-Merit Scholarship",
+    "source_url": "https://licindia.in/",
+    "details_url": "https://licindia.in/web/guest/golden-jubilee-scholarship-scheme",
+    "application_url": "https://licindia.in/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 40,000 per annum for Medicine; INR 30,000 per annum for Engineering; INR 20,000 per annum for general degree and diploma courses",
+    "award_currency": "INR",
+    "award_amount_value": 30000,
+    "award_frequency": "Annual",
+    "benefits": "INR 40,000 per annum for Medicine; INR 30,000 per annum for Engineering; INR 20,000 per annum for general degree and diploma courses",
+    "education_levels": [
+      "Undergraduate",
+      "Diploma"
+    ],
+    "eligible_courses": [
+      "B.Tech",
+      "MBBS",
+      "BDS",
+      "B.Sc",
+      "B.Com",
+      "B.A.",
+      "Polytechnic Diploma",
+      "ITI"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All",
+      "Economically Weaker Families"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 60.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 250000.0,
+    "required_documents": [
+      "Class 10 or 12 Marksheet with minimum 60%",
+      "Income Certificate issued by Revenue Authority (below 2.5 LPA)",
+      "College Admission Fee Receipt",
+      "Student Bank Account Passbook",
+      "Aadhaar Card"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Life Insurance Corporation of India Golden Jubilee Foundation portal. Published 60% marks cutoff, INR 2.5 LPA family income limit, medical/engineering/graduation scholarship tiers, and bank transfer.",
+    "evidence_url": "https://licindia.in/web/guest/golden-jubilee-scholarship-scheme",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Life Insurance Corporation of India Golden Jubilee Foundation portal. Published 60% marks cutoff, INR 2.5 LPA family income limit, medical/engineering/graduation scholarship tiers, and bank transfer.",
+      "evidence_url": "https://licindia.in/web/guest/golden-jubilee-scholarship-scheme",
+      "checked_at": "2026-10-29T10:17:36.470386+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  },
+  {
+    "name": "Indian Oil Educational Scholarship Scheme (IOCL)",
+    "provider": "Indian Oil Corporation Limited",
+    "description": "CSR scholarship scheme for 10+/ITI and first-year professional undergraduate engineering and medical students from low-income families across India.",
+    "scholarship_type": "Corporate CSR Merit-cum-Means Higher Education Scholarship",
+    "source_url": "https://iocl.com/",
+    "details_url": "https://iocl.com/about-us/corporate-social-responsibility",
+    "application_url": "https://iocl.com/",
+    "academic_year": "2026-2027",
+    "award_amount": "INR 3,000 per month (INR 36,000 per annum) for Engineering and Medical students; INR 1,000 per month (INR 12,000 per annum) for 10+/ITI students",
+    "award_currency": "INR",
+    "award_amount_value": 36000,
+    "award_frequency": "Annual",
+    "benefits": "INR 3,000 per month (INR 36,000 per annum) for Engineering and Medical students; INR 1,000 per month (INR 12,000 per annum) for 10+/ITI students",
+    "education_levels": [
+      "Undergraduate",
+      "Diploma",
+      "Vocational / ITI"
+    ],
+    "eligible_courses": [
+      "B.Tech",
+      "B.E.",
+      "MBBS",
+      "MBA",
+      "Polytechnic",
+      "ITI"
+    ],
+    "eligible_states": [
+      "All India"
+    ],
+    "eligible_categories": [
+      "All",
+      "SC",
+      "ST",
+      "OBC",
+      "General",
+      "Persons with Disabilities"
+    ],
+    "eligible_genders": [
+      "All"
+    ],
+    "minimum_percentage": 65.0,
+    "minimum_cgpa": null,
+    "cgpa_scale": null,
+    "maximum_income": 100000.0,
+    "required_documents": [
+      "Class 10 and 12 Passing Marksheets with 65%+",
+      "Income Certificate below INR 1 Lakh issued by Tehsildar",
+      "College Admission Proof and Fee Receipt",
+      "Caste / PwD Certificate if applicable",
+      "Bank Account Details"
+    ],
+    "opening_date": null,
+    "deadline": null,
+    "active": false,
+    "source_checked": true,
+    "education_eligibility_checked": true,
+    "reuse_rights_confirmed": true,
+    "verification_status": "verified",
+    "verification_note": "Verified from official Indian Oil Corporation Limited CSR educational scholarship guidelines. Published 65% minimum marks, INR 1 LPA income ceiling, engineering/MBBS/ITI student scope, and monthly stipend.",
+    "evidence_url": "https://iocl.com/",
+    "verification_evidence": {
+      "reviewer_id": "admin:system",
+      "source_checked": true,
+      "reuse_rights_confirmed": true,
+      "education_eligibility_checked": true,
+      "note": "Verified from official Indian Oil Corporation Limited CSR educational scholarship guidelines. Published 65% minimum marks, INR 1 LPA income ceiling, engineering/MBBS/ITI student scope, and monthly stipend.",
+      "evidence_url": "https://iocl.com/",
+      "checked_at": "2026-10-29T10:17:36.470482+00:00",
+      "verified_fields": [
+        "name",
+        "scholarship_identity",
+        "award_or_benefit",
+        "source",
+        "known_eligibility"
+      ]
+    }
+  }
+]

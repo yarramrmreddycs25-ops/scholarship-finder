@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="#134e40" name="theme-color"/><title>ScholarPath | Scholarship Finder</title><link href="/style.css" rel="stylesheet"/><script>(function(){try{const t=localStorage.getItem("scholar_theme");const d=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(t==="dark"||(!t&&d)){document.documentElement.setAttribute("data-theme","dark");}else{document.documentElement.setAttribute("data-theme","light");}}catch(e){}})();</script></head><body class="app-shell">
+<a class="skip-link" href="#mainContent">Skip to main content</a>
+<aside class="app-sidebar" id="appNav"><a aria-label="ScholarPath home" class="brand" href="/#home"><span aria-hidden="true" class="brand-mark">S</span><span>Scholar<span class="brand-accent">Path</span></span></a><p class="nav-caption">YOUR WORKSPACE</p><nav aria-label="Main navigation"><a data-nav="home" href="#home"><span aria-hidden="true">⌂</span>Overview</a><a data-nav="explore" href="#explore"><span aria-hidden="true">⌕</span>Scholarship explorer</a><a data-nav="profile" href="#profile"><span aria-hidden="true">◉</span>My profile</a><a data-nav="recommendations" href="#recommendations"><span aria-hidden="true">✦</span>Recommendations</a><a data-nav="advisor" href="#advisor"><span aria-hidden="true">↗</span>Future &amp; GPA advisor</a><a data-nav="gap-analyzer" href="#gap-analyzer"><span aria-hidden="true">⚡</span>Gap Analyzer</a><a data-nav="saved" href="#saved"><span aria-hidden="true">♡</span>Saved scholarships</a><a data-nav="tracking" href="#tracking"><span aria-hidden="true">◷</span>Tracking &amp; reminders</a></nav><div class="admin-nav" data-admin="" hidden=""><p class="nav-caption">ADMINISTRATION</p><a href="/admin/scholarships">Manage scholarships</a><a data-nav="models" href="#models">Models &amp; evaluation</a></div><div class="sidebar-note"><span class="status-dot"></span>Verified catalogue only<p>Clear requirements. Honest unknowns.</p></div></aside>
+<button aria-label="Close navigation" class="nav-backdrop" hidden="" id="navBackdrop"></button><div class="workspace"><header class="topbar"><div class="page-identity"><button aria-controls="appNav" aria-expanded="false" aria-label="Open navigation" class="quiet-button menu-toggle" id="menuToggle">☰</button><span id="workspaceTitle">Overview</span></div><div class="account-controls"><button id="themeToggle" class="theme-toggle-btn" type="button" aria-label="Switch to dark theme" title="Toggle theme (Light / Dark)">🌙</button><span id="accountStatus">Checking session…</span><a class="button button-outline" href="/auth" id="authLink">Sign in</a><button class="quiet-button" hidden="" id="logoutBtn">Sign out</button></div><span class="model-pill" id="modelPill">Checking ranking status…</span></header>
+<main id="mainContent" tabindex="-1"><div aria-live="polite" class="app-message" hidden="" id="appMessage" role="status"></div><noscript><p class="notice">JavaScript is needed for interactive search and your private workspace. You can still open published scholarship details.</p></noscript>
+<section class="view" data-view="home" id="top"><p class="welcome-note" id="signInNotice">The verified catalogue is public. <a href="/auth?mode=register">Create a student account</a> for your private workspace.</p>
+<section class="hero"><div class="hero-copy"><span class="eyebrow">YOUR NEXT CHAPTER</span><h1>Opportunity starts<br/>with <em>clear information.</em></h1><p>Find verified scholarships, understand the requirements and plan your next step with confidence.</p><div class="hero-actions"><a class="button button-light" href="#explore">Explore scholarships ↗</a><a class="hero-text-link" href="#profile">Build your profile →</a></div></div><div class="hero-aside"><span aria-hidden="true" class="hero-orbit">✳</span><p>Know where you stand.<br/>See what could come next.</p><span class="eyebrow">SCHOLARSHIP FINDER</span></div></section>
+<section aria-label="Live scholarship dashboard" class="stats-grid"><article class="stat-card"><span class="stat-label">VERIFIED CATALOGUE</span><strong id="statScholarships">—</strong><span class="stat-foot" id="statScholarshipsFoot">Loading published count…</span></article><article class="stat-card"><span class="stat-label">SAVED BY YOU</span><strong id="statSaved">—</strong><span class="stat-foot">Private to your account</span></article><article class="stat-card"><span class="stat-label">KNOWN DEADLINES</span><strong id="statDeadlines">—</strong><span class="stat-foot">Published within the next 30 days</span></article><article class="stat-card"><span class="stat-label">ACTIVE CATALOGUE</span><strong id="statSources">—</strong><span class="stat-foot" id="statSourcesFoot">Database records currently active</span></article></section>
+<section class="panel home-truth"><div><span class="eyebrow eyebrow-dark">A CATALOGUE YOU CAN ASSESS</span><h2>Verified facts. Visible unknowns.</h2><p id="homeDataNotice">Loading the current publication status…</p><p>Demo records never appear as real opportunities. Missing requirements are not confirmed matches. Ranking points are not an award probability.</p></div><button class="button button-outline" id="refreshHome">Refresh dashboard</button></section>
+<section aria-label="Workspace shortcuts" class="workspace-tiles"><a href="#profile"><span>01 / YOUR DETAILS</span><h3>A profile you control</h3><p>Enter and update your details manually at any time.</p><b aria-hidden="true">→</b></a><a href="#recommendations"><span>02 / YOUR OPTIONS</span><h3>Understand every match</h3><p>Eligible, unresolved and ineligible results stay separate.</p><b aria-hidden="true">→</b></a><a href="#advisor"><span>03 / YOUR NEXT STEP</span><h3>Explore academic targets</h3><p>Use published grade thresholds and exact credit-weighted maths.</p><b aria-hidden="true">→</b></a></section></section>
+<section class="view" data-view="explore" hidden="" id="scholarships">
+<div class="section-heading"><div><span class="eyebrow eyebrow-dark">YOUR OPPORTUNITIES</span><h2>Verified scholarship explorer</h2><p>Only independently reviewed, verified opportunities. Missing amounts, dates and eligibility stay unknown.</p></div><a class="text-link" href="#recommendations">Personalized recommendations →</a></div>
+<div class="search-filter-shell">
+<label class="search-box large-search"><span aria-hidden="true">⌕</span><input aria-label="Search scholarships by name, state, gender or class" id="searchInput" placeholder="Search scholarship names, providers or published details"/></label>
+<div aria-label="Scholarship actions" class="quick-actions">
+<button aria-pressed="true" class="quick-action active" data-quick="all">All verified</button><button aria-pressed="false" class="quick-action" data-quick="live">Verified application links</button><button aria-pressed="false" class="quick-action" data-quick="results">Result notices</button><button aria-pressed="false" class="quick-action" data-quick="needy">Income-based comparison</button>
+</div>
+<details class="advanced-filters" open=""><summary>Advanced filters · eligibility and application period</summary><div aria-label="Filter categories" class="filter-tabs" role="tablist">
+<button aria-selected="true" class="filter-tab active" data-filter-tab="categories" role="tab">Categories</button><button aria-selected="false" class="filter-tab" data-filter-tab="states" role="tab">State</button><button aria-selected="false" class="filter-tab" data-filter-tab="study_levels" role="tab">Current Class</button><button aria-selected="false" class="filter-tab" data-filter-tab="types" role="tab">Type</button><button aria-selected="false" class="filter-tab" data-filter-tab="international" role="tab">International</button><button aria-selected="false" class="filter-tab" data-filter-tab="government" role="tab">Government</button>
+</div><div aria-live="polite" class="filter-options" id="filterOptions" role="tabpanel"><span class="muted">Loading filters…</span></div><div class="filter-panel compact-filters">
+<label>Your percentage<input id="marksFilter" max="100" min="0" placeholder="e.g. 75" type="number"/></label>
+<label>Your annual family income (INR)<input id="incomeFilter" min="0" placeholder="e.g. 250000" type="number"/></label>
+<label>Deadline<select id="deadlineFilter"><option value="">Any deadline</option><option value="open">Open</option><option value="upcoming">Upcoming</option><option value="closed">Closed</option></select></label>
+<label>Course<input id="courseFilter" list="courseList" placeholder="Course"/></label><label>Gender<input id="genderTextFilter" list="genderList" placeholder="Gender"/></label>
+<label>Sort order<select id="sortFilter"><option value="">Default (A–Z)</option><option value="newest">Newest first</option><option value="deadline">Approaching deadline</option><option value="name">Name (A–Z)</option></select></label>
+<button class="quiet-button" id="clearFiltersBtn">Clear all filters</button>
+</div></details></div>
+<div class="list-toolbar"><span aria-live="polite" id="resultCount">Loading scholarships…</span><button class="quiet-button" id="showSavedBtn">View saved scholarships</button></div>
+<div aria-live="polite" class="card-grid" id="scholarshipList"></div>
+<div class="pagination" id="pagination"></div>
+</section>
+<section class="view panel" data-access="student" data-view="profile" hidden="" id="profile"><div class="section-heading"><div><span class="eyebrow eyebrow-dark">PRIVATE STUDENT PROFILE</span><h1>Your details, your control.</h1><p>Save only what you know. Unknown details remain unknown, and your profile changes only when you save them.</p></div></div><form class="profile-grid" id="profileForm">
+<label>Name (optional)<input name="name" placeholder="Your name"/></label>
+<label>Institution (optional)<input name="institution" placeholder="Your institution"/></label>
+<label>Semester (optional)
+<input list="semesterList" name="semester" placeholder="e.g. 1st Semester"/>
+<div class="quick-chips">
+<button class="chip" data-for="semester" data-val="1st Semester" type="button">1st Sem</button>
+<button class="chip" data-for="semester" data-val="2nd Semester" type="button">2nd Sem</button>
+<button class="chip" data-for="semester" data-val="3rd Semester" type="button">3rd Sem</button>
+<button class="chip" data-for="semester" data-val="4th Semester" type="button">4th Sem</button>
+<button class="chip" data-for="semester" data-val="5th Semester" type="button">5th Sem</button>
+<button class="chip" data-for="semester" data-val="6th Semester" type="button">6th Sem</button>
+<button class="chip" data-for="semester" data-val="7th Semester" type="button">7th Sem</button>
+<button class="chip" data-for="semester" data-val="8th Semester" type="button">8th Sem</button>
+</div>
+</label>
+<label>Course / Branch
+<input autocomplete="off" list="courseList" name="course" placeholder="Select or type branch / course"/>
+<div class="quick-chips">
+<button class="chip" data-for="course" data-val="Computer Science and Engineering" type="button">CSE</button>
+<button class="chip" data-for="course" data-val="Information Technology" type="button">IT</button>
+<button class="chip" data-for="course" data-val="Artificial Intelligence and Data Science" type="button">AI &amp; DS</button>
+<button class="chip" data-for="course" data-val="Electronics and Communication Engineering" type="button">ECE</button>
+<button class="chip" data-for="course" data-val="Mechanical Engineering" type="button">Mechanical</button>
+<button class="chip" data-for="course" data-val="Civil Engineering" type="button">Civil</button>
+<button class="chip" data-for="course" data-val="Bachelor of Science" type="button">B.Sc</button>
+<button class="chip" data-for="course" data-val="Bachelor of Commerce" type="button">B.Com</button>
+<button class="chip" data-for="course" data-val="MBBS" type="button">MBBS</button>
+<button class="chip" data-for="course" data-val="Diploma in Engineering" type="button">Diploma</button>
+</div>
+</label>
+<label>State (Domicile)
+<input autocomplete="off" list="stateList" name="state" placeholder="Select or type state"/>
+<div class="quick-chips">
+<button class="chip" data-for="state" data-val="Karnataka" type="button">Karnataka</button>
+<button class="chip" data-for="state" data-val="Maharashtra" type="button">Maharashtra</button>
+<button class="chip" data-for="state" data-val="Tamil Nadu" type="button">Tamil Nadu</button>
+<button class="chip" data-for="state" data-val="Telangana" type="button">Telangana</button>
+<button class="chip" data-for="state" data-val="Andhra Pradesh" type="button">Andhra Pradesh</button>
+<button class="chip" data-for="state" data-val="Delhi" type="button">Delhi</button>
+<button class="chip" data-for="state" data-val="Uttar Pradesh" type="button">Uttar Pradesh</button>
+<button class="chip" data-for="state" data-val="Kerala" type="button">Kerala</button>
+</div>
+</label>
+<label>Category
+<input autocomplete="off" list="categoryList" name="category" placeholder="Select or type category"/>
+<div class="quick-chips">
+<button class="chip" data-for="category" data-val="General" type="button">General</button>
+<button class="chip" data-for="category" data-val="OBC" type="button">OBC</button>
+<button class="chip" data-for="category" data-val="SC" type="button">SC</button>
+<button class="chip" data-for="category" data-val="ST" type="button">ST</button>
+<button class="chip" data-for="category" data-val="EWS" type="button">EWS</button>
+<button class="chip" data-for="category" data-val="Minority" type="button">Minority</button>
+</div>
+</label>
+<label>CGPA<input min="0" name="cgpa" step="0.01" type="number"/></label>
+<label>Actual CGPA grading scale<input min="0.01" name="cgpa_scale" placeholder="Use the scale on your marksheet" step="0.01" type="number"/></label>
+<label>Education level
+<input autocomplete="off" list="educationLevelList" name="education_level" placeholder="Select education level"/>
+<div class="quick-chips">
+<button class="chip" data-for="education_level" data-val="Undergraduate" type="button">Undergraduate</button>
+<button class="chip" data-for="education_level" data-val="Postgraduate" type="button">Postgraduate</button>
+<button class="chip" data-for="education_level" data-val="Class 12" type="button">Class 12</button>
+<button class="chip" data-for="education_level" data-val="Class 10" type="button">Class 10</button>
+<button class="chip" data-for="education_level" data-val="Diploma" type="button">Diploma</button>
+<button class="chip" data-for="education_level" data-val="Doctorate" type="button">Doctorate</button>
+</div>
+</label>
+<label>Class (if relevant)
+<input autocomplete="off" list="classList" name="class_level" placeholder="Class 12, Class 10…"/>
+<div class="quick-chips">
+<button class="chip" data-for="class_level" data-val="Class 10" type="button">Class 10</button>
+<button class="chip" data-for="class_level" data-val="Class 11" type="button">Class 11</button>
+<button class="chip" data-for="class_level" data-val="Class 12" type="button">Class 12</button>
+<button class="chip" data-for="class_level" data-val="Undergraduate" type="button">Undergraduate</button>
+<button class="chip" data-for="class_level" data-val="Postgraduate" type="button">Postgraduate</button>
+</div>
+</label>
+<label>Academic year
+<input autocomplete="off" list="academicYearList" name="academic_year" placeholder="2026-27"/>
+<div class="quick-chips">
+<button class="chip" data-for="academic_year" data-val="2026-27" type="button">2026-27</button>
+<button class="chip" data-for="academic_year" data-val="2025-26" type="button">2025-26</button>
+<button class="chip" data-for="academic_year" data-val="2024-25" type="button">2024-25</button>
+</div>
+</label>
+<label>Special group (if relevant)
+<input autocomplete="off" list="specialGroupList" name="special_groups" placeholder="Only if explicitly relevant"/>
+<div class="quick-chips">
+<button class="chip" data-for="special_groups" data-val="Single Girl Child" type="button">Single Girl Child</button>
+<button class="chip" data-for="special_groups" data-val="Physically Challenged" type="button">Physically Challenged</button>
+<button class="chip" data-for="special_groups" data-val="Ex-Servicemen Ward" type="button">Ex-Servicemen Ward</button>
+<button class="chip" data-for="special_groups" data-val="Sports Quota" type="button">Sports Quota</button>
+<button class="chip" data-for="special_groups" data-val="Minority Community" type="button">Minority Community</button>
+</div>
+</label>
+<label>Percentage<input max="100" min="0" name="percentage" step="0.01" type="number"/></label>
+<label>Annual family income<input min="0" name="annual_income" type="number"/></label>
+<label>Gender (optional)
+<input autocomplete="off" list="genderList" name="gender" placeholder="Optional"/>
+<div class="quick-chips">
+<button class="chip" data-for="gender" data-val="Female" type="button">Female</button>
+<button class="chip" data-for="gender" data-val="Male" type="button">Male</button>
+<button class="chip" data-for="gender" data-val="Other" type="button">Other</button>
+</div>
+</label>
+<label>Year of study
+<input autocomplete="off" list="yearList" name="year_of_study" placeholder="1st year, 2…"/>
+<div class="quick-chips">
+<button class="chip" data-for="year_of_study" data-val="1st year" type="button">1st year</button>
+<button class="chip" data-for="year_of_study" data-val="2nd year" type="button">2nd year</button>
+<button class="chip" data-for="year_of_study" data-val="3rd year" type="button">3rd year</button>
+<button class="chip" data-for="year_of_study" data-val="4th year" type="button">4th year</button>
+<button class="chip" data-for="year_of_study" data-val="5th year" type="button">5th year</button>
+</div>
+</label>
+<label>Ranking preference<select name="ranking_priority"><option value="balanced">Balanced</option><option value="deadline">Prioritize nearer deadlines</option><option value="amount">Prioritize published INR amounts</option></select></label>
+<label>Preferred providers (optional; separate with semicolons)
+<input autocomplete="off" list="providerList" name="preferred_providers" placeholder="Exact provider names"/>
+<div class="quick-chips">
+<button class="chip" data-for="preferred_providers" data-val="Government of India" type="button">Government</button>
+<button class="chip" data-for="preferred_providers" data-val="Tata Trusts" type="button">Tata Trusts</button>
+<button class="chip" data-for="preferred_providers" data-val="Reliance Foundation" type="button">Reliance</button>
+<button class="chip" data-for="preferred_providers" data-val="Infosys Foundation" type="button">Infosys</button>
+</div>
+</label>
+<label>Preferred scholarship types (optional; separate with semicolons)
+<input autocomplete="off" list="typeList" name="preferred_types" placeholder="Exact published types"/>
+<div class="quick-chips">
+<button class="chip" data-for="preferred_types" data-val="Merit-based" type="button">Merit</button>
+<button class="chip" data-for="preferred_types" data-val="Need-based" type="button">Need-based</button>
+<button class="chip" data-for="preferred_types" data-val="Women" type="button">Women</button>
+<button class="chip" data-for="preferred_types" data-val="Minority" type="button">Minority</button>
+<button class="chip" data-for="preferred_types" data-val="Research" type="button">Research</button>
+</div>
+</label>
+<label>Nationality (optional)
+<input autocomplete="off" list="nationalityList" name="nationality" placeholder="e.g. Indian"/>
+<div class="quick-chips">
+<button class="chip" data-for="nationality" data-val="Indian" type="button">Indian</button>
+<button class="chip" data-for="nationality" data-val="International" type="button">International</button>
+</div>
+</label>
+<label>Disability condition (if relevant)<select name="disability"><option value="">Unknown / not entered</option><option value="true">Yes</option><option value="false">No</option></select></label>
+<label>First-generation student (if relevant)<select name="first_generation"><option value="">Unknown / not entered</option><option value="true">Yes</option><option value="false">No</option></select></label>
+<label>International student (if relevant)<select name="international_student"><option value="">Unknown / not entered</option><option value="true">Yes</option><option value="false">No</option></select></label>
+<button class="button button-primary" id="saveProfileBtn" type="submit">Save profile</button>
+<button class="button button-outline" id="profileRecommendBtn" type="button">Save &amp; get recommendations →</button>
+</form>
+<datalist id="courseList">
+<option value="Computer Science and Engineering">
+<option value="Information Technology">
+<option value="Artificial Intelligence and Data Science">
+<option value="Electronics and Communication Engineering">
+<option value="Electrical and Electronics Engineering">
+<option value="Mechanical Engineering">
+<option value="Civil Engineering">
+<option value="Chemical Engineering">
+<option value="Biotechnology">
+<option value="Bachelor of Technology">
+<option value="Bachelor of Engineering">
+<option value="Bachelor of Science">
+<option value="Bachelor of Commerce">
+<option value="Bachelor of Arts">
+<option value="Bachelor of Business Administration">
+<option value="Bachelor of Computer Applications">
+<option value="Master of Technology">
+<option value="Master of Science">
+<option value="Master of Business Administration">
+<option value="Master of Computer Applications">
+<option value="MBBS">
+<option value="Bachelor of Pharmacy">
+<option value="Bachelor of Architecture">
+<option value="Bachelor of Laws">
+<option value="Diploma in Engineering">
+<option value="Class 12">
+<option value="Class 11">
+<option value="Class 10">
+</datalist>
+<datalist id="stateList">
+<option value="Andhra Pradesh">
+<option value="Arunachal Pradesh">
+<option value="Assam">
+<option value="Bihar">
+<option value="Chhattisgarh">
+<option value="Goa">
+<option value="Gujarat">
+<option value="Haryana">
+<option value="Himachal Pradesh">
+<option value="Jharkhand">
+<option value="Karnataka">
+<option value="Kerala">
+<option value="Madhya Pradesh">
+<option value="Maharashtra">
+<option value="Manipur">
+<option value="Meghalaya">
+<option value="Mizoram">
+<option value="Nagaland">
+<option value="Odisha">
+<option value="Punjab">
+<option value="Rajasthan">
+<option value="Sikkim">
+<option value="Tamil Nadu">
+<option value="Telangana">
+<option value="Tripura">
+<option value="Uttar Pradesh">
+<option value="Uttarakhand">
+<option value="West Bengal">
+<option value="Delhi">
+<option value="Jammu and Kashmir">
+<option value="Ladakh">
+<option value="Chandigarh">
+<option value="Puducherry">
+</datalist>
+<datalist id="categoryList">
+<option value="General">
+<option value="OBC">
+<option value="SC">
+<option value="ST">
+<option value="EWS">
+<option value="Minority">
+<option value="PwD">
+</datalist>
+<datalist id="educationLevelList">
+<option value="Undergraduate">
+<option value="Postgraduate">
+<option value="Class 12">
+<option value="Class 11">
+<option value="Class 10">
+<option value="Class 9">
+<option value="Diploma">
+<option value="Doctorate">
+</datalist>
+<datalist id="classList">
+<option value="Class 10">
+<option value="Class 11">
+<option value="Class 12">
+<option value="Undergraduate">
+<option value="Postgraduate">
+<option value="Diploma">
+</datalist>
+<datalist id="yearList">
+<option value="1st year">
+<option value="2nd year">
+<option value="3rd year">
+<option value="4th year">
+<option value="5th year">
+<option value="1">
+<option value="2">
+<option value="3">
+<option value="4">
+<option value="5">
+</datalist>
+<datalist id="semesterList">
+<option value="1st Semester">
+<option value="2nd Semester">
+<option value="3rd Semester">
+<option value="4th Semester">
+<option value="5th Semester">
+<option value="6th Semester">
+<option value="7th Semester">
+<option value="8th Semester">
+</datalist>
+<datalist id="academicYearList">
+<option value="2026-27">
+<option value="2025-26">
+<option value="2024-25">
+</datalist>
+<datalist id="genderList">
+<option value="Female">
+<option value="Male">
+<option value="Other">
+<option value="Any">
+</datalist>
+<datalist id="specialGroupList">
+<option value="Single Girl Child">
+<option value="Physically Challenged">
+<option value="Ex-Servicemen Ward">
+<option value="Sports Quota">
+<option value="Orphan">
+<option value="Minority Community">
+<option value="BPL Card Holder">
+<option value="Rural Student">
+</datalist>
+<datalist id="typeList">
+<option value="Merit-based">
+<option value="Need-based">
+<option value="Merit-cum-Means">
+<option value="Minority">
+<option value="Women">
+<option value="Research">
+<option value="Technical">
+<option value="Government">
+<option value="Corporate CSR">
+</datalist>
+<datalist id="providerList">
+<option value="Government of India">
+<option value="Department of Higher Education">
+<option value="State Government">
+<option value="Tata Trusts">
+<option value="Reliance Foundation">
+<option value="Infosys Foundation">
+<option value="HDFC Bank Badhte Kadam">
+<option value="Keep India Smiling">
+<option value="ONGC Foundation">
+<option value="L'Oréal India">
+</datalist>
+<datalist id="nationalityList">
+<option value="Indian">
+<option value="International">
+</datalist><p id="profileSaveStatus" role="status"></p><p class="note" id="modelNotice">Eligibility comes from published rules. Ranking only orders opportunities within their eligibility group.</p><p class="note" id="pageNotice"></p></section>
+
+<section class="view" data-access="student" data-view="recommendations" hidden="" id="recommendations"><div class="section-heading"><div><span class="eyebrow eyebrow-dark">PERSONALIZED, EXPLAINED</span><h1>Your opportunities, clearly separated.</h1><p>We check published mandatory requirements first. A ranking score cannot override a failure or resolve missing information.</p></div><button class="button button-outline" id="refreshRecommendations">Refresh from saved profile</button></div><p><a href="#profile">Edit your profile</a> to update your comparison.</p><p id="recommendationStatus" role="status"></p><div class="card-grid" id="recommendationList"></div></section>
+<section class="view panel" data-access="student" data-private="" data-view="advisor" hidden="" id="academicAdvisor">
+<h1>Academic improvement &amp; future opportunities</h1>
+<p>Uses your saved private profile and the verified catalogue. Save academic/profile changes with <a href="#profile">Save profile</a> in My profile, then load this advisor. Hypothetical grades and credit inputs are never saved to your profile.</p>
+<button class="button" id="loadAcademicAdvisor" type="button">Refresh saved academic profile</button><p id="advisorCurrent"></p>
+<form class="profile-grid" id="academicWhatIfForm">
+<label>Hypothetical target CGPA (optional)<input id="advisorTargetCgpa" min="0" name="target_cgpa" placeholder="Enter a target on your actual scale" step="any" type="number"/></label>
+<label>Explore target CGPA<input disabled="" id="advisorCgpaRange" max="1" min="0" step="0.01" type="range" value="0"/><span id="advisorRangeNote">Load your actual grading scale before using the slider.</span></label>
+<label>Hypothetical percentage (optional; independent of CGPA)<input max="100" min="0" name="target_percentage" step="any" type="number"/></label>
+<label>Completed credits (optional)<input min="0" name="completed_credits" step="any" type="number"/></label><label>Remaining credits (optional)<input min="0" name="remaining_credits" step="any" type="number"/></label>
+<button class="button button-primary" type="submit">Explore without saving grades</button>
+</form>
+<p class="note">Credit estimates assume the same credit-weighted grading scale without grade replacement or institutional rounding. No semester grades, percentage conversions, scholarship awards or future application periods are predicted.</p>
+<p id="academicAdvisorMessage" role="status"></p><div id="academicCreditProjection"></div><div id="academicAdvisorResults"></div>
+</section>
+<section class="view panel" data-access="student" data-view="gap-analyzer" hidden="" id="gapAnalyzerView">
+<div class="section-heading">
+  <div>
+    <span class="eyebrow eyebrow-dark">ELIGIBILITY AUDIT &amp; ROADMAP</span>
+    <h1>Scholarship Gap Analyzer</h1>
+    <p>Understand exactly why scholarships match or fail, inspect missing profile fields, and follow actionable steps to expand your opportunities.</p>
+  </div>
+  <div class="gap-header-actions" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+    <button class="button button-outline" id="refreshGapBtn" type="button" title="Re-evaluate all scholarships with your latest profile">🔄 Refresh Analysis</button>
+    <button class="quiet-button" id="clearGapHistoryBtn" type="button" title="Clear historical snapshots">Clear Snapshots</button>
+  </div>
+</div>
+
+<!-- 3-Step Simple Guide for Students -->
+<div class="gap-how-it-works" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:8px 0 20px;padding:14px 18px;background:#fff;border:1px solid #dbe6de;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,0.03);">
+  <div style="display:flex;gap:12px;align-items:center;">
+    <span style="font-size:24px;line-height:1;">🎯</span>
+    <div>
+      <strong style="font-size:13px;color:var(--forest);display:block;">1. Diagnose Eligibility</strong>
+      <span style="font-size:12px;color:var(--muted);">See where your marks, course, state &amp; income match.</span>
+    </div>
+  </div>
+  <div style="display:flex;gap:12px;align-items:center;">
+    <span style="font-size:24px;line-height:1;">🔍</span>
+    <div>
+      <strong style="font-size:13px;color:var(--forest);display:block;">2. Spot Remediable Gaps</strong>
+      <span style="font-size:12px;color:var(--muted);">Discover scholarships you missed by just a few marks.</span>
+    </div>
+  </div>
+  <div style="display:flex;gap:12px;align-items:center;">
+    <span style="font-size:24px;line-height:1;">⚡</span>
+    <div>
+      <strong style="font-size:13px;color:var(--forest);display:block;">3. Follow Your Action Plan</strong>
+      <span style="font-size:12px;color:var(--muted);">Complete simple checklist tasks to unlock more funding.</span>
+    </div>
+  </div>
+</div>
+
+<div id="gapMessage" class="app-message" hidden="" role="status"></div>
+
+<!-- Executive AI Analysis Box -->
+<div class="gap-ai-banner" id="gapAiBanner" style="background:#f0f7f3;border:1px solid #c2dbca;border-radius:12px;padding:18px 20px;margin-bottom:20px;">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
+    <span style="font-size:20px;">💡</span>
+    <strong style="color:var(--forest);font-size:14px;letter-spacing:-0.01em;">AI Eligibility &amp; Gap Summary</strong>
+  </div>
+  <p id="gapAiSummaryText" style="margin:0;font-size:13px;line-height:1.6;color:#233d2e;">Running gap analysis on your verified profile and active scholarships…</p>
+</div>
+
+<!-- Overview Stats Grid (Interactive / Clickable) -->
+<div class="stats-grid" id="gapStatsGrid" style="margin-bottom:20px;">
+  <article class="stat-card" style="border-top:3px solid var(--forest);">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+      <span class="stat-label">PROFILE COMPLETENESS</span>
+      <a href="#profile" style="font-size:11px;font-weight:700;color:var(--forest);text-decoration:none;" title="Update your academic or demographic profile">Edit Profile ↗</a>
+    </div>
+    <strong id="gapProfileScore" style="color:var(--forest);">—%</strong>
+    <div style="background:#e8eee9;border-radius:6px;height:7px;margin:8px 0;overflow:hidden;">
+      <div id="gapProfileProgressBar" style="background:var(--forest);height:100%;width:0%;transition:width 0.4s ease;"></div>
+    </div>
+    <span class="stat-foot" id="gapProfileFieldsFoot">Evaluating profile…</span>
+  </article>
+
+  <article class="stat-card gap-stat-clickable" data-switch-tab="eligible" style="border-top:3px solid #15803d;" title="Click to view all fully eligible scholarships">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+      <span class="stat-label" style="color:#15803d;">ELIGIBLE SCHOLARSHIPS</span>
+      <span style="font-size:14px;">✅</span>
+    </div>
+    <strong id="gapEligibleCount" style="color:#15803d;">—</strong>
+    <span class="stat-foot">100% verified checks pass</span>
+    <span style="font-size:11px;color:#15803d;font-weight:700;margin-top:6px;display:inline-block;">View matches ➜</span>
+  </article>
+
+  <article class="stat-card gap-stat-clickable" data-switch-tab="potential" style="border-top:3px solid #0369a1;" title="Click to review opportunities requiring verification">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+      <span class="stat-label" style="color:#0369a1;">POTENTIALLY ELIGIBLE</span>
+      <span style="font-size:14px;">🔍</span>
+    </div>
+    <strong id="gapPotentialCount" style="color:#0369a1;">—</strong>
+    <span class="stat-foot">0 failed criteria; pending info</span>
+    <span style="font-size:11px;color:#0369a1;font-weight:700;margin-top:6px;display:inline-block;">Review details ➜</span>
+  </article>
+
+  <article class="stat-card gap-stat-clickable" data-switch-tab="remediable" style="border-top:3px solid #805713;" title="Click to see achievable academic targets">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+      <span class="stat-label" style="color:#805713;">REMEDIABLE GAPS</span>
+      <span style="font-size:14px;">🎯</span>
+    </div>
+    <strong id="gapRemediableCount" style="color:#805713;">—</strong>
+    <span class="stat-foot">Achievable target opportunities</span>
+    <span style="font-size:11px;color:#805713;font-weight:700;margin-top:6px;display:inline-block;">See targets ➜</span>
+  </article>
+</div>
+
+<!-- Opportunity Expansion Metrics (What-If Simulation) -->
+<div class="panel expansion-box" style="background:#fdfcf7;border:1px solid #e8e2cd;border-radius:12px;padding:20px;margin-bottom:24px;">
+  <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+    <div>
+      <span class="eyebrow eyebrow-dark" style="color:#805713;margin-bottom:4px;">OPPORTUNITY EXPANSION PROJECTION</span>
+      <h3 style="margin:0;font-size:17px;color:#493816;">What could become accessible?</h3>
+    </div>
+    <span style="font-size:12px;color:#805713;background:#f6eed9;padding:4px 10px;border-radius:20px;font-weight:600;">Simulation based on your profile</span>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:14px;">
+    <div style="background:#fff;border:1px solid #ebd9b7;border-radius:10px;padding:14px 16px;box-shadow:0 2px 6px rgba(0,0,0,0.02);">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-size:11px;color:#805713;font-weight:700;">📝 COMPLETE PROFILE</span>
+        <span style="font-size:16px;">⚡</span>
+      </div>
+      <strong id="gapExpandProfile" style="font-size:24px;color:#805713;display:block;margin:4px 0 2px;">—</strong>
+      <p style="margin:0;font-size:12px;color:var(--muted);">Scholarships confirmed if blank profile fields are filled.</p>
+    </div>
+
+    <div style="background:#fff;border:1px solid #ebd9b7;border-radius:10px;padding:14px 16px;box-shadow:0 2px 6px rgba(0,0,0,0.02);">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-size:11px;color:#805713;font-weight:700;">📈 +5% MARKS GOAL</span>
+        <span style="font-size:16px;">🎯</span>
+      </div>
+      <div style="display:flex;align-items:baseline;gap:6px;margin:4px 0 2px;">
+        <strong id="gapExpandMarks5" style="font-size:24px;color:#15803d;">—</strong>
+        <span id="gapExpandMarks5Val" style="font-size:13px;font-weight:700;color:#15803d;background:#eaf8ef;padding:2px 6px;border-radius:6px;"></span>
+      </div>
+      <p style="margin:0;font-size:12px;color:var(--muted);" id="gapExpandMarks5Target">Additional scholarships unlocked with +5 percentage points</p>
+    </div>
+
+    <div style="background:#fff;border:1px solid #ebd9b7;border-radius:10px;padding:14px 16px;box-shadow:0 2px 6px rgba(0,0,0,0.02);">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-size:11px;color:#805713;font-weight:700;">🚀 +10% MARKS GOAL</span>
+        <span style="font-size:16px;">💎</span>
+      </div>
+      <div style="display:flex;align-items:baseline;gap:6px;margin:4px 0 2px;">
+        <strong id="gapExpandMarks10" style="font-size:24px;color:#15803d;">—</strong>
+        <span id="gapExpandMarks10Val" style="font-size:13px;font-weight:700;color:#15803d;background:#eaf8ef;padding:2px 6px;border-radius:6px;"></span>
+      </div>
+      <p style="margin:0;font-size:12px;color:var(--muted);" id="gapExpandMarks10Target">High-value opportunities unlocked with +10 percentage points</p>
+    </div>
+  </div>
+</div>
+
+<!-- Tabs for Category Breakdown & Roadmap -->
+<div class="filter-tabs" role="tablist" style="margin-bottom:12px;display:flex;flex-wrap:wrap;gap:6px;">
+  <button class="filter-tab active" data-gap-tab="roadmap" role="tab">📋 Action Roadmap (<span id="tabCountRoadmap">0</span>)</button>
+  <button class="filter-tab" data-gap-tab="eligible" role="tab">✅ Eligible (<span id="tabCountEligible">0</span>)</button>
+  <button class="filter-tab" data-gap-tab="potential" role="tab">🔍 Potentially Eligible (<span id="tabCountPotential">0</span>)</button>
+  <button class="filter-tab" data-gap-tab="remediable" role="tab">🎯 Remediable Gaps (<span id="tabCountRemediable">0</span>)</button>
+  <button class="filter-tab" data-gap-tab="ineligible" role="tab">🔒 Not Eligible (<span id="tabCountIneligible">0</span>)</button>
+</div>
+
+<!-- Dynamic Context Explainer Banner for Active Tab -->
+<div id="gapTabContextBanner" style="background:#f5f9f6;border-left:4px solid var(--forest);padding:10px 14px;border-radius:0 8px 8px 0;margin-bottom:18px;font-size:13px;color:#203b29;line-height:1.5;"></div>
+
+<!-- Roadmap Tab Content -->
+<div id="gapTabRoadmap" class="gap-tab-content">
+  <!-- Interactive Progress Bar for Tasks -->
+  <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:18px;box-shadow:var(--shadow);">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:10px;">
+      <div>
+        <strong style="font-size:15px;color:var(--forest);">Personalized Action Checklist</strong>
+        <p style="margin:2px 0 0;font-size:12px;color:var(--muted);">Check tasks off as you complete them to track your scholarship readiness.</p>
+      </div>
+      <div id="gapRoadmapProgressBadge" style="font-weight:700;font-size:13px;color:var(--forest);background:var(--mint);padding:4px 12px;border-radius:20px;">0 of 0 tasks completed</div>
+    </div>
+    <div style="background:#e8eee9;border-radius:6px;height:8px;overflow:hidden;">
+      <div id="gapRoadmapProgressBar" style="background:#15803d;height:100%;width:0%;transition:width 0.4s ease;"></div>
+    </div>
+  </div>
+  <div id="gapRoadmapList" style="display:grid;gap:12px;"></div>
+</div>
+
+<!-- Scholarships Grid for other tabs -->
+<div id="gapTabScholarships" class="gap-tab-content" hidden="">
+  <!-- Search & Filter Bar -->
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:16px;background:#fff;padding:12px 16px;border:1px solid var(--line);border-radius:10px;">
+    <div style="flex:1;min-width:240px;">
+      <input type="search" id="gapSearchInput" placeholder="🔍 Search scholarships by title, provider, course or state…" style="padding:8px 12px;border:1px solid #cbd8ce;border-radius:8px;font-size:13px;width:100%;height:38px;min-height:unset;" />
+    </div>
+    <div style="display:flex;align-items:center;gap:8px;">
+      <span id="gapSearchResultsCount" style="font-size:12px;color:var(--muted);white-space:nowrap;"></span>
+      <select id="gapSortSelect" style="padding:6px 10px;height:38px;min-height:unset;border-radius:8px;font-size:12px;width:auto;">
+        <option value="default">Sort: Default</option>
+        <option value="amount-high">Sort: Highest Award Amount</option>
+        <option value="deadline-soon">Sort: Closing Soonest</option>
+        <option value="name-asc">Sort: Name (A-Z)</option>
+      </select>
+    </div>
+  </div>
+  <div id="gapScholarshipCards" class="card-grid"></div>
+</div>
+</section>
+
+<section class="view" data-access="student" data-view="saved" hidden="" id="saved"><div class="section-heading"><div><span class="eyebrow eyebrow-dark">YOUR SHORTLIST</span><h1>Saved scholarships</h1><p>Private to your account. Withdrawn or unverified records are shown as unavailable, not as live opportunities.</p></div><button class="button button-outline" id="refreshSaved">Refresh saved list</button></div><div aria-live="polite" class="card-grid" id="savedList"></div></section>
+<section class="view" data-access="student" data-view="tracking" hidden="" id="tracking"><span class="eyebrow eyebrow-dark">STAY ON TRACK</span><h1>Applications &amp; deadline reminders</h1><p>Track your applications, record submission milestones, and configure automated email reminders. Unknown deadlines are never assumed.</p><div class="calendar-export-bar" style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 20px;border:1px solid var(--line);border-radius:12px;background:#f4f8f5;margin-bottom:24px;"><div><strong style="display:block;font-size:15px;margin-bottom:4px;">📅 Calendar Sync &amp; Unified Export</strong><span style="font-size:13px;color:var(--muted);">Sync individual deadlines with Google Calendar or export all your tracked scholarships into an .ics file for Outlook, Apple Calendar, and mobile devices.</span></div><button id="exportAllIcsBtn" class="button button-outline" type="button" style="display:inline-flex;align-items:center;gap:8px;"><span>📥</span> Export All Deadlines (.ics)</button></div><div class="two-column"><section class="panel"><div class="section-heading"><h2>Application tracker</h2><button class="quiet-button" id="showTrackerBtn">Refresh applications</button></div><div aria-live="polite" id="applicationList"></div><p id="applicationMessage" role="status"></p></section><section class="panel"><div class="section-heading"><h2>Deadline reminders</h2><button class="quiet-button" id="showNotificationsBtn">Refresh reminders</button></div><div id="notificationList"></div><form class="review-form" id="reminderSettingsForm"><div style="background-color:#f1f6f1;border:1px solid #dbe5dc;border-radius:8px;padding:12px 14px;margin-bottom:12px;font-size:13px;color:#1c3527;"><strong>Notification email:</strong> <span id="notificationEmailDisplay">—</span><br><span style="font-size:11px;color:#4b6253;">This email address is taken from your ScholarPath account.</span></div><label>Days before a deadline (comma separated)<input name="days" placeholder="30, 14, 7, 3, 1, 0" required=""/></label><label class="review-confirmation"><input name="email_enabled" type="checkbox"/>Enable automated email notifications</label><label class="review-confirmation"><input name="saved_scholarships" type="checkbox"/>Saved scholarship confirmation emails</label><label class="review-confirmation"><input name="deadline_reminders" type="checkbox"/>Deadline reminders (30d, 14d, 7d, 3d, 1d, 0d)</label><label class="review-confirmation"><input name="status_updates" type="checkbox"/>Application status update emails</label><label class="review-confirmation"><input name="new_matches" type="checkbox"/>New verified matching scholarship alerts</label><label class="review-confirmation"><input name="enabled" type="checkbox"/>Enable in-app reminders</label><button class="button button-primary">Save reminder preferences</button><p id="reminderStatus" role="status"></p><p class="note" id="emailAvailability"></p></form></section></div></section>
+<section class="view" data-access="admin" data-view="models" hidden="" id="models"><span class="eyebrow eyebrow-dark">ADMINISTRATION / ACTUAL EVALUATION</span><h1>Models &amp; intelligence dashboard</h1><p>Operational status of verified AI models and the multi-factor eligibility recommendation engine.</p><div class="model-actions"><button class="button button-outline" id="refreshModels">Refresh model status</button><button class="button button-outline" id="modelMetricsBtn">Raw model metrics</button><button class="button button-secondary" id="trainModelBtn">Re-train outcome predictor</button></div><p id="modelResults" role="status"></p><div class="panel"><h2>Level 1 — Operational status overview</h2><p>Plain-English operational health of intelligence components across the platform.</p><div class="workspace-tiles" id="modelOverview"></div></div><div class="panel"><h2>Level 2 — Technical architecture &amp; evaluation metrics</h2><p>Verified model parameters, training datasets, held-out validation benchmarks, feature importance, and safety gates.</p><div id="modelTechnicalDetails"></div></div><div class="panel"><h2>Platform administration &amp; monitoring</h2><p>Monitor platform services, active background automations, and notification queues.</p><div class="model-actions"><a class="button button-outline" href="/admin/notifications">Email notification monitor</a><a class="button button-outline" href="/admin/scholarships">Catalogue management</a><a class="button button-outline" href="/calendar-export">Calendar sync tools</a></div></div></section>
+<section class="view panel" hidden="" id="accessGate"><span class="eyebrow eyebrow-dark">YOUR PRIVATE WORKSPACE</span><h1 id="gateTitle">Sign in to continue</h1><p id="gateDescription">Your profile, saved list and tracking belong to your account.</p><a class="button button-primary" href="/auth" id="gateAuthLink">Sign in or create an account</a><a class="button button-outline" href="#explore">Browse the verified catalogue</a></section>
+<footer><span>ScholarPath / Scholarship Finder</span><p>Published information is not an award promise. Confirm current requirements with the provider.</p></footer></main></div><dialog id="detailsDialog"><button aria-label="Close dialog" class="close-btn" id="closeDialog">×</button><div id="detailsContent"></div></dialog><dialog id="calendarDialog" style="max-width:520px;"><button aria-label="Close dialog" class="close-btn" id="closeCalDialog">×</button><div id="calendarContent"><div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;"><span style="font-size:26px;">📅</span><div><h2 id="calScholarshipTitle" style="margin:0;font-size:19px;">Calendar Reminder</h2><span id="calScholarshipSubtitle" style="font-size:12px;color:var(--muted);">Add verified deadline to your calendar</span></div></div><div style="background:var(--mint);padding:14px 16px;border-radius:10px;margin-bottom:20px;font-size:13px;border:1px solid var(--line);"><div style="margin-bottom:6px;"><strong>⏳ Application Deadline:</strong> <span id="calDeadlineDisplay">—</span></div><div><strong>💰 Award Amount:</strong> <span id="calAwardDisplay">—</span></div></div><p style="font-size:13px;margin-bottom:16px;">Choose how you want to add this deadline reminder:</p><div style="display:flex;gap:12px;flex-wrap:wrap;"><a id="calGoogleBtn" class="button button-primary" target="_blank" rel="noopener noreferrer" style="flex:1;min-width:180px;text-align:center;text-decoration:none;"><span>🌐</span> Google Calendar</a><button id="calIcsBtn" class="button button-outline" type="button" style="flex:1;min-width:180px;"><span>📥</span> Download .ICS File</button></div><p style="font-size:11px;color:var(--muted);margin-top:16px;text-align:center;">Directly compatible with Google Calendar, Apple Calendar, Microsoft Outlook, and iOS/Android devices.</p></div></dialog><script src="/ui.js"></script><script src="/script.js"></script><script src="/academic-advisor.js"></script><script src="/gap-analyzer.js"></script></body></html>

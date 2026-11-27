@@ -1,0 +1,74 @@
+{
+  "timestamp": "2026-11-27T08:12:24.256646+00:00",
+  "today_kolkata": "2026-11-27",
+  "dry_run": true,
+  "actor_id": "test:dry_run",
+  "evaluated": 131,
+  "expired_count": 9,
+  "deleted_count": 0,
+  "items": [
+    {
+      "id": 35,
+      "name": "ZZ Academic Rule Award expired 5732e041bbb3496d9e02262250acfedc",
+      "provider": "Offline Rules Board",
+      "deadline": "2026-11-26",
+      "days_expired": 1
+    },
+    {
+      "id": 46,
+      "name": "ZZ Academic Rule Award expired 3b03a0750b7343029c488f8259e67d31",
+      "provider": "Offline Rules Board",
+      "deadline": "2026-11-26",
+      "days_expired": 1
+    },
+    {
+      "id": 57,
+      "name": "ZZ Academic Rule Award expired ed3f3ed752884ad6a051a5a46f86c186",
+      "provider": "Offline Rules Board",
+      "deadline": "2026-11-26",
+      "days_expired": 1
+    },
+    {
+      "id": 69,
+      "name": "ZZ Academic Rule Award expired 3b497582bb6b4db2a6165c84e5521886",
+      "provider": "Offline Rules Board",
+      "deadline": "2026-11-26",
+      "days_expired": 1
+    },
+    {
+      "id": 80,
+      "name": "ZZ Academic Rule Award expired 25dc8cdaed9f47679dd6ce2dab1f9c67",
+      "provider": "Offline Rules Board",
+      "deadline": "2026-11-26",
+      "days_expired": 1
+    },
+    {
+      "id": 91,
+      "name": "ZZ Academic Rule Award expired 3902b2947be94533a9cddc726b032dfc",
+      "provider": "Offline Rules Board",
+      "deadline": "2026-11-26",
+      "days_expired": 1
+    },
+    {
+      "id": 103,
+      "name": "Closed but verified scholarship",
+      "provider": "Synthetic test provider",
+      "deadline": "2020-01-01",
+      "days_expired": 2522
+    },
+    {
+      "id": 106,
+      "name": "Expired software regression scholarship",
+      "provider": "Synthetic test provider",
+      "deadline": "2020-01-01",
+      "days_expired": 2522
+    },
+    {
+      "id": 155,
+      "name": "Temporary Test Expired Award for Dry-Run",
+      "provider": "Test Provider",
+      "deadline": "2026-11-25",
+      "days_expired": 2
+    }
+  ]
+}

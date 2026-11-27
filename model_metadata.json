@@ -1,0 +1,202 @@
+{
+  "model": "random_forest",
+  "model_version": 1,
+  "sklearn_version": "1.6.1",
+  "probability_calibrated": true,
+  "probability_calibration": "sigmoid cross-validation on train+validation subset",
+  "split_strategy": "group-disjoint by student_group",
+  "dataset": "user-provided labeled CSV",
+  "dataset_sha256": "75b5258ed9f8e43956b057d0137d56b2088d840cceb0d09f04c88bd2244cb395",
+  "rows": 30788,
+  "class_balance": {
+    "0": 30514,
+    "1": 274
+  },
+  "feature_schema": [
+    "course",
+    "state",
+    "category",
+    "cgpa",
+    "percentage",
+    "annual_income",
+    "gender",
+    "year_of_study",
+    "scholarship_provider",
+    "eligible_courses",
+    "eligible_states",
+    "eligible_categories",
+    "minimum_cgpa",
+    "minimum_percentage",
+    "maximum_income"
+  ],
+  "selection_metric": "validation ROC-AUC",
+  "evaluated_at": "2026-11-26T13:55:47.713538+00:00",
+  "metrics": {
+    "random_forest": {
+      "validation": {
+        "precision_recall_f1": {
+          "0": {
+            "precision": 0.9967141292442497,
+            "recall": 1.0,
+            "f1-score": 0.9983543609434997,
+            "support": 4550.0
+          },
+          "1": {
+            "precision": 1.0,
+            "recall": 0.6590909090909091,
+            "f1-score": 0.7945205479452054,
+            "support": 44.0
+          },
+          "accuracy": 0.9967348715716151,
+          "macro avg": {
+            "precision": 0.9983570646221249,
+            "recall": 0.8295454545454546,
+            "f1-score": 0.8964374544443525,
+            "support": 4594.0
+          },
+          "weighted avg": {
+            "precision": 0.9967456003616318,
+            "recall": 0.9967348715716151,
+            "f1-score": 0.9964020997828716,
+            "support": 4594.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            4550,
+            0
+          ],
+          [
+            15,
+            29
+          ]
+        ],
+        "roc_auc": 0.999955044955045
+      },
+      "heldout_test": {
+        "precision_recall_f1": {
+          "0": {
+            "precision": 0.9986928104575163,
+            "recall": 1.0,
+            "f1-score": 0.999345977763244,
+            "support": 6112.0
+          },
+          "1": {
+            "precision": 1.0,
+            "recall": 0.8596491228070176,
+            "f1-score": 0.9245283018867925,
+            "support": 57.0
+          },
+          "accuracy": 0.9987031933862863,
+          "macro avg": {
+            "precision": 0.9993464052287582,
+            "recall": 0.9298245614035088,
+            "f1-score": 0.9619371398250183,
+            "support": 6169.0
+          },
+          "weighted avg": {
+            "precision": 0.9987048885583303,
+            "recall": 0.9987031933862863,
+            "f1-score": 0.9986546813578366,
+            "support": 6169.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            6112,
+            0
+          ],
+          [
+            8,
+            49
+          ]
+        ],
+        "roc_auc": 0.99963258932672
+      }
+    },
+    "hist_gradient_boosting": {
+      "validation": {
+        "precision_recall_f1": {
+          "0": {
+            "precision": 0.9991216512955643,
+            "recall": 1.0,
+            "f1-score": 0.9995606326889279,
+            "support": 4550.0
+          },
+          "1": {
+            "precision": 1.0,
+            "recall": 0.9090909090909091,
+            "f1-score": 0.9523809523809523,
+            "support": 44.0
+          },
+          "accuracy": 0.9991292990857641,
+          "macro avg": {
+            "precision": 0.9995608256477821,
+            "recall": 0.9545454545454546,
+            "f1-score": 0.9759707925349401,
+            "support": 4594.0
+          },
+          "weighted avg": {
+            "precision": 0.999130063864784,
+            "recall": 0.9991292990857641,
+            "f1-score": 0.9991087593903752,
+            "support": 4594.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            4550,
+            0
+          ],
+          [
+            4,
+            40
+          ]
+        ],
+        "roc_auc": 0.99994005994006
+      }
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "num__maximum_income",
+      "importance": 0.19529235751091875
+    },
+    {
+      "feature": "num__minimum_percentage",
+      "importance": 0.13281697868060044
+    },
+    {
+      "feature": "cat__scholarship_provider_Synthetic Provider A",
+      "importance": 0.0698701458194438
+    },
+    {
+      "feature": "cat__eligible_states_all india",
+      "importance": 0.05674406110687476
+    },
+    {
+      "feature": "num__percentage",
+      "importance": 0.048650969745141985
+    },
+    {
+      "feature": "cat__eligible_categories_all categories",
+      "importance": 0.0349416700739754
+    },
+    {
+      "feature": "cat__year_of_study_1st year",
+      "importance": 0.033093280188628095
+    },
+    {
+      "feature": "num__annual_income",
+      "importance": 0.031189568012452238
+    },
+    {
+      "feature": "cat__course_M.Tech Computer Science",
+      "importance": 0.024691974149974504
+    },
+    {
+      "feature": "cat__eligible_courses_stem-related fields",
+      "importance": 0.02466758532466845
+    }
+  ]
+}

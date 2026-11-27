@@ -1,0 +1,21 @@
+services:
+  web:
+    build: .
+    env_file: .env.deployment
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - scholarship-data:/data
+    restart: unless-stopped
+    stop_grace_period: 30s
+  migrate:
+    build: .
+    env_file: .env.deployment
+    command: ["python", "tools/db.py", "upgrade", "head"]
+    volumes:
+      - scholarship-data:/data
+    profiles: ["maintenance"]
+    healthcheck:
+      disable: true
+volumes:
+  scholarship-data:

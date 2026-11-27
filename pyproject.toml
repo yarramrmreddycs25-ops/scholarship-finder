@@ -1,0 +1,12 @@
+[tool.pytest.ini_options]
+python_files = ["tests.py", "test_*.py"]
+testpaths = ["."]
+addopts = "-ra"
+norecursedirs = [".venv", "private_backups", ".git", "e2e"]
+
+[tool.ruff]
+exclude = [".venv", "private_backups"]
+
+[tool.ruff.lint]
+# Begin with correctness; legacy formatting and unused imports are deferred.
+select = ["E9", "F63", "F7", "F82"]

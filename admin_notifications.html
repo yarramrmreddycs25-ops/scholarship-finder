@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#134e40">
+  <title>Email Notification Management | ScholarPath Administration</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="app-shell">
+<main class="app-shell-main" id="mainContent">
+  <div style="display:flex;gap:12px;align-items:center;margin-bottom:20px;flex-wrap:wrap;">
+    <a class="button button-outline" href="/#home">← Return to ScholarPath</a>
+    <a class="button button-outline" href="/admin/scholarships">Manage scholarships</a>
+    <a class="button button-outline" href="/#models">Models &amp; evaluation</a>
+  </div>
+
+  <section class="panel">
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow eyebrow-dark">ADMINISTRATION / AUTOMATION</span>
+        <h1>Email delivery &amp; tracking monitor</h1>
+        <p>Monitor automated scholarship tracking emails, upcoming scheduled reminders, delivery logs, and email provider health.</p>
+      </div>
+      <div class="model-actions" style="gap:8px;flex-wrap:wrap;">
+        <button class="button button-outline" id="refreshBtn" type="button">Refresh monitor</button>
+        <button class="button button-outline" id="diagBtn" type="button">Run SMTP diagnostic</button>
+        <button class="button button-outline" id="testMailBtn" type="button">Send admin test email</button>
+        <button class="button button-outline" id="previewBtn" type="button">Run dry-run preview</button>
+        <button class="button button-outline" id="toggleMailBtn" type="button">Toggle live sending</button>
+        <button class="button button-outline danger" id="retryBtn" type="button">Retry failed</button>
+      </div>
+    </div>
+    <p id="actionStatus" role="status" aria-live="polite" class="note"></p>
+
+    <!-- SMTP Diagnostic Result Banner (Hidden until run) -->
+    <div id="diagnosticPanel" style="display:none;background:#f8faf8;border:1px solid #c2e0cd;border-radius:8px;padding:16px 20px;margin-top:16px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <h3 style="margin:0;font-size:15px;color:#134e40;" id="diagTitle">SMTP Diagnostic Results</h3>
+        <button class="quiet-button" id="closeDiagBtn" type="button">Close</button>
+      </div>
+      <div id="diagContent" style="margin-top:10px;font-size:13px;line-height:1.6;"></div>
+    </div>
+
+    <!-- User Account Metrics -->
+    <h3 style="margin-top:20px;margin-bottom:8px;font-size:14px;color:#134e40;text-transform:uppercase;letter-spacing:0.04em;">User &amp; Recipient Base</h3>
+    <div class="stats-grid">
+      <article class="stat-card">
+        <span class="stat-label">TOTAL REGISTERED USERS</span>
+        <strong id="mTotalUsers">—</strong>
+        <span class="stat-foot" id="mStudentsFoot">All accounts</span>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">VALID EMAIL ADDRESSES</span>
+        <strong id="mValidEmails">—</strong>
+        <span class="stat-foot">RFC-valid syntax</span>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">ACTIVE ACCOUNTS</span>
+        <strong id="mActiveAccounts">—</strong>
+        <span class="stat-foot">Eligible for delivery</span>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">NOTIFICATIONS ENABLED</span>
+        <strong id="mEnabledUsers">—</strong>
+        <span class="stat-foot">Active opt-in</span>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">USERS OPTED OUT</span>
+        <strong id="mOptedOut">—</strong>
+        <span class="stat-foot">Global or category opt-out</span>
+      </article>
+    </div>
+
+    <!-- Email Queue & Delivery Metrics -->
+    <h3 style="margin-top:20px;margin-bottom:8px;font-size:14px;color:#134e40;text-transform:uppercase;letter-spacing:0.04em;">Queue &amp; Delivery Lifecycle</h3>
+    <div class="stats-grid">
+      <article class="stat-card">
+        <span class="stat-label">PENDING QUEUE</span>
+        <strong id="mPending">—</strong>
+        <span class="stat-foot">Waiting for worker</span>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">PROCESSING</span>
+        <strong id="mProcessing">—</strong>
+        <span class="stat-foot">Claimed with lease</span>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">SMTP ACCEPTED</span>
+        <strong id="mSent" style="color:#059669;">—</strong>
+        <span class="stat-foot">Handed off to provider</span>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">RETRY SCHEDULED</span>
+        <strong id="mRetryScheduled" style="color:#d97706;">—</strong>
+        <span class="stat-foot">Temporary backoff</span>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">FAILED (PERMANENT)</span>
+        <strong id="mFailed" style="color:#b91c1c;">—</strong>
+        <span class="stat-foot">Rejected / max retries</span>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">DUPLICATES PREVENTED</span>
+        <strong id="mDups">—</strong>
+        <span class="stat-foot">Idempotency keys</span>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">LIVE SENDING STATUS</span>
+        <strong id="mMailEnabled" style="font-size:20px;">—</strong>
+        <span class="stat-foot" id="mProviderFoot">Provider mode</span>
+      </article>
+    </div>
+
+    <!-- Master Notification Category Switches -->
+    <div style="margin-top:24px;border-top:1px solid #dbe5dc;padding-top:18px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:12px;">
+        <div>
+          <h3 style="margin:0;font-size:16px;color:#134e40;">Master notification category switches</h3>
+          <p style="margin:4px 0 0;font-size:13px;color:#627668;">Control active notification categories platform-wide. Student opt-outs are strictly respected.</p>
+        </div>
+        <button class="button button-primary" id="saveCategoriesBtn" type="button">Save category switches</button>
+      </div>
+      <div style="display:flex;gap:18px;flex-wrap:wrap;font-size:13px;">
+        <label class="review-confirmation"><input id="catSaved" type="checkbox"/>Saved scholarship confirmations</label>
+        <label class="review-confirmation"><input id="catReminders" type="checkbox"/>Deadline reminders</label>
+        <label class="review-confirmation"><input id="catStatus" type="checkbox"/>Application status updates</label>
+        <label class="review-confirmation"><input id="catMatches" type="checkbox"/>New verified matching alerts</label>
+        <label class="review-confirmation"><input id="catDeadlineChanges" type="checkbox"/>Scholarship deadline changes</label>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pending & Retry Queue Inspector (Collapsible) -->
+  <section class="panel" style="margin-bottom:24px;">
+    <details>
+      <summary style="cursor:pointer;font-weight:700;font-size:16px;color:#134e40;">
+        Pending &amp; Retry Queue Inspector (<span id="pendingJobsCount">0</span> jobs)
+      </summary>
+      <p style="font-size:13px;color:#627668;margin-top:6px;">View queued jobs waiting for worker pickup or scheduled for exponential retry.</p>
+      <div id="pendingJobsList" style="margin-top:12px;" aria-live="polite">Loading queue…</div>
+    </details>
+  </section>
+
+  <!-- Administrator Audit Trail (Collapsible) -->
+  <section class="panel" style="margin-bottom:24px;">
+    <details>
+      <summary style="cursor:pointer;font-weight:700;font-size:16px;color:#134e40;">
+        Administrator Notification Audit Log
+      </summary>
+      <p style="font-size:13px;color:#627668;margin-top:6px;">Persistent audit trail of all administrative toggles, retries, diagnostics, and test dispatches.</p>
+      <div id="auditLogList" style="margin-top:12px;" aria-live="polite">Loading audit log…</div>
+    </details>
+  </section>
+
+  <!-- Student Recipient Audit & Category Preview -->
+  <section class="panel" style="margin-bottom:24px;">
+    <div class="section-heading">
+      <div>
+        <h2>Registered students eligibility preview</h2>
+        <p>Audit breakdown of eligible student recipients vs excluded invalid/test accounts.</p>
+      </div>
+      <button class="quiet-button" id="refreshRecipientsBtn" type="button">Refresh audit</button>
+    </div>
+    <div id="recipientsAuditSummary" style="margin-bottom:15px;font-size:14px;">Loading student eligibility audit…</div>
+    <div id="recipientsList" aria-live="polite"></div>
+  </section>
+
+  <div class="two-column">
+    <!-- Upcoming Reminders -->
+    <section class="panel">
+      <div class="section-heading">
+        <div>
+          <h2>Upcoming deadline reminders (30 days)</h2>
+          <p>Followed active opportunities approaching application deadlines.</p>
+        </div>
+      </div>
+      <div id="upcomingRemindersList" aria-live="polite">Loading upcoming reminders…</div>
+    </section>
+
+    <!-- Delivery Activity Logs -->
+    <section class="panel">
+      <div class="section-heading">
+        <div>
+          <h2>Recent delivery logs</h2>
+          <p>Masked recipient email log. Failure reasons and personal data sanitized.</p>
+        </div>
+      </div>
+      <div id="deliveryLogsList" aria-live="polite">Loading delivery logs…</div>
+    </section>
+  </div>
+</main>
+<script src="/admin/notifications.js"></script>
+</body>
+</html>

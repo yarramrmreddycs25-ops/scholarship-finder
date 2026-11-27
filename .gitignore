@@ -1,0 +1,55 @@
+__pycache__/
+*.py[cod]
+.venv/
+scholarships.sqlite3
+scholarships.sqlite3.backup*
+scholarships.sqlite3-*
+scholarships.sqlite3-*.backup
+*.sqlite3-wal
+*.sqlite3-shm
+eligibility_model.joblib
+model_metadata.json
+training.csv
+uploads/
+.env
+
+# Private data and local baseline artifacts
+private_backups/
+.env.*
+!.env.example
+*.sqlite*
+*.db
+*.db-*
+*.joblib
+*.pkl
+*.pickle
+*.zip
+*.csv
+!training_template.csv
+scholarships.json
+.DS_Store
+.pytest_cache/
+.ruff_cache/
+reports/*
+!reports/task1-baseline.md
+
+# Local signing secret; never commit sessions or credentials
+instance/
+*.session-secret
+private_data/
+*.jsonl
+
+# Browser traces/results can contain private fields and session state.
+test-results/
+playwright-report/
+*-jobs/
+
+# Generated source releases and checksum manifests
+dist/
+
+# Required application machine-learning assets
+!eligibility_model.joblib
+!model_metadata.json
+
+# Exclude local test database backup metadata
+.test-database-backups/

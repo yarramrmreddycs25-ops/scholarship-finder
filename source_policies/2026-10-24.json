@@ -1,0 +1,126 @@
+{
+  "version": "task5-policy-review-v1",
+  "checked_at": "2026-10-24",
+  "method": "Official-page research using web tool; tool-unavailable is unknown, not a site HTTP status or permission grant. No scholarship scraping was performed.",
+  "sources": [
+    {
+      "url": "https://scholarships.gov.in/Students",
+      "policy_status": "unknown",
+      "approved_domains": [
+        "scholarships.gov.in"
+      ],
+      "terms": {
+        "status": "unknown",
+        "url": "https://scholarships.gov.in/Students",
+        "note": "No applicable automation permission was located on the official Students page; a guessed terms endpoint returned 404. Permission remains unknown."
+      },
+      "robots": {
+        "status": "unknown",
+        "url": "https://scholarships.gov.in/robots.txt",
+        "note": "Official robots URL was checked separately but was not accessible through the research tool. Rules remain unknown; no permissive assumption."
+      }
+    },
+    {
+      "url": "https://www.buddy4study.com/",
+      "policy_status": "unknown",
+      "approved_domains": [
+        "www.buddy4study.com"
+      ],
+      "terms": {
+        "status": "unknown",
+        "url": "https://www.buddy4study.com/terms-and-conditions",
+        "note": "The official terms page exposed only a heading through the research tool; applicable automation/reuse permission could not be verified."
+      },
+      "robots": {
+        "status": "allowed",
+        "url": "https://www.buddy4study.com/robots.txt",
+        "note": "Official robots text has a wildcard user agent and disallows /media-url/* and /UID/*; the configured root path is not excluded. This does not grant terms permission."
+      }
+    },
+    {
+      "url": "https://www.vidyasaarathi.co.in/",
+      "policy_status": "permission_required",
+      "approved_domains": [
+        "www.vidyasaarathi.co.in"
+      ],
+      "terms": {
+        "status": "restricted",
+        "url": "https://www.vidyasaarathi.co.in/Vidyasaarathi/TermsOfUse",
+        "note": "Official terms limit the site/content to personal noncommercial use. Permission for this automated catalogue use has not been established."
+      },
+      "robots": {
+        "status": "unknown",
+        "url": "https://www.vidyasaarathi.co.in/robots.txt",
+        "note": "Official robots URL was checked separately but was not accessible through the research tool. Rules remain unknown; no permissive assumption."
+      }
+    },
+    {
+      "url": "https://www.myscheme.gov.in/",
+      "policy_status": "prohibited",
+      "approved_domains": [
+        "www.myscheme.gov.in"
+      ],
+      "terms": {
+        "status": "prohibited",
+        "url": "https://www.myscheme.gov.in/terms-of-use",
+        "note": "Official terms prohibit bots/scraper tools unless expressly authorized in writing. No written authorization is available."
+      },
+      "robots": {
+        "status": "unknown",
+        "url": "https://www.myscheme.gov.in/robots.txt",
+        "note": "Official robots URL was checked separately but was not accessible through the research tool. Rules remain unknown; no permissive assumption."
+      }
+    },
+    {
+      "url": "https://www.aicte-india.org/",
+      "policy_status": "unknown",
+      "approved_domains": [
+        "www.aicte-india.org"
+      ],
+      "terms": {
+        "status": "unknown",
+        "url": "https://www.aicte-india.org/terms-and-conditions",
+        "note": "Official site/terms attempts were unavailable or timed out. No applicable automation permission was verified."
+      },
+      "robots": {
+        "status": "unknown",
+        "url": "https://www.aicte-india.org/robots.txt",
+        "note": "Official robots URL was checked separately but was not accessible through the research tool. Rules remain unknown; no permissive assumption."
+      }
+    },
+    {
+      "url": "https://www.ugc.gov.in/Home/student_Corner",
+      "policy_status": "unknown",
+      "approved_domains": [
+        "www.ugc.gov.in"
+      ],
+      "terms": {
+        "status": "unknown",
+        "url": "https://www.ugc.gov.in/",
+        "note": "Official home page was inspected; applicable automation terms were not established. An attempted terms endpoint was unavailable."
+      },
+      "robots": {
+        "status": "unknown",
+        "url": "https://www.ugc.gov.in/robots.txt",
+        "note": "Official robots URL was checked separately but was not accessible through the research tool. Rules remain unknown; no permissive assumption."
+      }
+    },
+    {
+      "url": "https://scholarships.reliancefoundation.org/",
+      "policy_status": "permission_required",
+      "approved_domains": [
+        "scholarships.reliancefoundation.org"
+      ],
+      "terms": {
+        "status": "restricted",
+        "url": "https://www.reliancefoundation.org/terms-conditions",
+        "note": "Foundation terms restrict copying/reuse beyond personal use without consent. Applicability to the scholarship subdomain and authorization for catalogue automation remain unverified."
+      },
+      "robots": {
+        "status": "unknown",
+        "url": "https://scholarships.reliancefoundation.org/robots.txt",
+        "note": "Official robots URL was checked separately but was not accessible through the research tool. Rules remain unknown; no permissive assumption."
+      }
+    }
+  ]
+}

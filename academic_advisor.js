@@ -1,0 +1,42 @@
+"use strict";
+(()=>{
+ const form=document.getElementById("academicWhatIfForm"),message=document.getElementById("academicAdvisorMessage"),root=document.getElementById("academicAdvisorResults"),range=document.getElementById("advisorCgpaRange"),target=document.getElementById("advisorTargetCgpa");
+ const el=(tag,text)=>{const node=document.createElement(tag);if(text!==undefined)node.textContent=text;return node;};
+ async function request(body){const options={credentials:"same-origin",cache:"no-store"};if(body!==undefined){const response=await fetch("/api/auth/csrf",{credentials:"same-origin",cache:"no-store"}),csrf=await response.json();options.method="POST";options.headers={"Content-Type":"application/json","X-CSRFToken":csrf.csrf_token};options.body=JSON.stringify(body);}const response=await fetch("/api/academic-advisor",options),data=await response.json();if(!response.ok)throw new Error(data.error||"Academic advisor unavailable");return data;}
+ function credit(result,title="Credit-weighted GPA calculation"){const box=el("div");box.className="advisor-credit";box.append(el("h4",title),el("p",`${result.status.replaceAll("_"," ")}: ${result.reason}`));
+  if(result.target_cgpa!==undefined)box.append(el("p",`Current CGPA ${result.current_cgpa} → target ${result.target_cgpa}, on the ${result.grading_scale}-point scale; ${result.completed_credits} completed + ${result.remaining_credits} remaining credits.`));
+  if(result.required_future_gpa!==undefined&&result.required_future_gpa!==null)box.append(el("p",`Required average over all remaining credits: ${result.required_future_gpa} / ${result.grading_scale}. Exact value: ${result.required_future_gpa_fraction}.`));
+  if(result.maximum_final_cgpa_display!==undefined)box.append(el("p",`Maximum final CGPA with highest grades on the stated scale: ${result.maximum_final_cgpa_display} (exact: ${result.maximum_final_cgpa_fraction}).`));
+  if(result.display_rounding)box.append(el("p",result.display_rounding));if(result.maximum_display_rounding)box.append(el("p",result.maximum_display_rounding));
+  if(result.missing?.length)box.append(el("p",`Missing history/input: ${result.missing.join(", ")}`));box.append(el("p",result.notice));return box;
+ }
+ function checks(section,title,requirements){if(!requirements?.length)return;section.append(el("h4",title));for(const requirement of requirements)section.append(el("p",`${requirement.criterion}: ${requirement.explanation}`));}
+ function card(item,future=false){const box=el("article");box.className="scholarship-card advisor-card";box.append(el("h3",item.name),el("p",item.provider||"Provider unavailable"));
+  box.append(el("strong",future?"Future academic possibility — conditional":`Current eligibility: ${item.current_eligibility.status.replaceAll("_"," ")}`));
+  if(future){for(const gap of item.academic_gaps){box.append(el("p",`Current ${gap.metric.toUpperCase()}: ${gap.current}; published minimum: ${gap.published_minimum}; academic gap: ${gap.signed_gap} ${gap.metric==="percentage"?"percentage points":"CGPA"} (scale ${gap.grading_scale}).`),el("p",gap.explanation));}
+   box.append(el("p",item.academic_operator==="any"?"Published academic alternatives apply; passing one branch may satisfy the academic condition.":"All published academic requirements apply; improving only one metric may leave another unresolved or failed."));
+   box.append(el("p",`At the listed published thresholds, represented requirements would be: ${item.eligibility_at_published_thresholds.status.replaceAll("_"," ")}.`));
+   checks(box,"Unresolved non-academic requirements",item.unresolved_non_academic_requirements);checks(box,"Unresolved academic requirements",item.unresolved_academic_requirements);
+   if(item.what_if_eligibility){box.append(el("h4","Your selected what-if scenario"),el("p",`Rules at the selected target, if reached: ${item.what_if_eligibility.status.replaceAll("_"," ")}`));checks(box,"Still failed",item.what_if_eligibility.checks.filter(c=>c.met===false));checks(box,"Still unknown",item.what_if_eligibility.checks.filter(c=>c.met===null));}
+   if(item.what_if_credit_feasibility){const plan=item.what_if_credit_feasibility;box.append(el("strong",`Selected target ${plan.target_cgpa} CGPA — credit feasibility: ${plan.status.replaceAll("_"," ")}`),el("p",plan.reason));}
+   if(item.credit_projection)box.append(credit(item.credit_projection,"Credit plan for the published CGPA threshold"));box.append(el("p",item.notice));
+  }else{checks(box,"Unknown requirements",item.current_eligibility.checks.filter(c=>c.met===null));checks(box,"Known failures",item.failed_requirements||item.current_eligibility.checks.filter(c=>c.met===false));if(item.reason)box.append(el("p",item.reason));}
+  for(const warning of item.academic_source_warnings||[])box.append(el("p",warning));
+  const details=el("a","View verified scholarship details");details.href=`/scholarships/${encodeURIComponent(item.id)}`;box.append(details);return box;
+ }
+ function group(title,items,future=false){const section=el("section");section.className="advisor-group";section.append(el("h3",`${title} (${items.length})`));const grid=el("div");grid.className="card-grid";if(!items.length)grid.append(el("p","No verified catalogue entries in this group."));for(const item of items)grid.append(card(item,future));section.append(grid);root.append(section);}
+ function render(data){root.replaceChildren();document.getElementById("advisorCurrent").textContent=`Saved current CGPA: ${data.current_academics.cgpa??"unknown"}; actual scale: ${data.current_academics.cgpa_scale??"unknown"}; percentage: ${data.current_academics.percentage??"unknown"}. Profile unchanged.`;
+  const scale=Number(data.current_academics.cgpa_scale);if(Number.isFinite(scale)&&scale>0){range.disabled=false;range.max=String(scale);range.value=target.value||String(data.current_academics.cgpa??0);target.max=String(scale);document.getElementById("advisorRangeNote").textContent=`Hypothetical target on your saved ${scale}-point scale; no percentage conversion.`;}else{range.disabled=true;target.removeAttribute("max");document.getElementById("advisorRangeNote").textContent="Actual CGPA scale is unknown; enter it manually in your profile first.";}
+  document.getElementById("academicCreditProjection").replaceChildren(credit(data.credit_projection));
+  group("Currently eligible opportunities",data.current_eligible_opportunities);group("Current requirements needing verification",data.current_needs_verification);group("Future academic opportunities",data.future_academic_opportunities,true);
+  group("Improvement cannot resolve other known failures",data.excluded_by_other_requirements);group("Academic thresholds or scales need review — no invented targets",data.academic_review_required);
+  const count=data.what_if.eligible_opportunities.length+data.what_if.needs_verification.length+data.what_if.ineligible.length;
+  if(Object.keys(data.hypothetical_targets).length){const summary=el("section");summary.append(el("h3","Selected what-if summary"),el("p",`If the selected grades were reached, among ${count} verified opportunities: ${data.what_if.eligible_opportunities.length} would pass represented checks, ${data.what_if.needs_verification.length} still need verification, ${data.what_if.ineligible.length} still fail. This does not change your current eligibility or grades.`));if(data.hypothetical_targets.cgpa!==undefined)summary.append(el("p",`Selected CGPA target credit feasibility: ${data.credit_projection.status.replaceAll("_"," ")}. ${data.credit_projection.reason}`));root.prepend(summary);}
+  message.textContent=data.notice;
+ }
+ async function load(body){message.textContent="Comparing published thresholds without saving profile changes…";try{render(await request(body));}catch(error){message.textContent=`${error.message} Manual profile entry remains available.`;}}
+ document.getElementById("loadAcademicAdvisor").addEventListener("click",()=>load());
+ range.addEventListener("input",()=>{target.value=range.value;document.getElementById("advisorRangeNote").textContent=`Selected hypothetical CGPA: ${range.value} / ${range.max}. Click Explore to calculate.`;});
+ target.addEventListener("input",()=>{if(!range.disabled&&target.value!=="")range.value=target.value;});
+ form.addEventListener("submit",event=>{event.preventDefault();const body={};for(const [key,value] of new FormData(form))if(String(value).trim()!=="")body[key]=String(value).trim();load(body);});
+})();

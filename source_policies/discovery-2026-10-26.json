@@ -1,0 +1,2503 @@
+{
+  "version": "source-discovery-v1",
+  "researched_at": "2026-10-26",
+  "notice": "Search-discovered potential sources only, not approved collection or verified scholarship records. Policy and identity review remains necessary.",
+  "sources": [
+    {
+      "name": "ONGC | Form",
+      "url": "https://www.ongcscholar.org/",
+      "discovery_evidence": {
+        "url": "https://www.ongcscholar.org/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarship - Vellore Institute of Technology",
+      "url": "https://vit.ac.in/scholarship",
+      "discovery_evidence": {
+        "url": "https://vit.ac.in/scholarship",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "IIITDMK",
+      "url": "https://scholarship.iiitk.ac.in/",
+      "discovery_evidence": {
+        "url": "https://scholarship.iiitk.ac.in/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Financial Aid | Official Website of Jawaharlal Nehru University, New Delhi, India",
+      "url": "https://www.jnu.ac.in/financial-aid",
+      "discovery_evidence": {
+        "url": "https://www.jnu.ac.in/financial-aid",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarships | NITK Surathkal",
+      "url": "https://www.nitk.ac.in/Scholarships",
+      "discovery_evidence": {
+        "url": "https://www.nitk.ac.in/Scholarships",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Private University in Chhattisgarh | OP Jindal University Scholarships",
+      "url": "https://www.opju.ac.in/scholarships",
+      "discovery_evidence": {
+        "url": "https://www.opju.ac.in/scholarships",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarship Services - Sikkim",
+      "url": "https://scholarships.sikkim.gov.in/",
+      "discovery_evidence": {
+        "url": "https://scholarships.sikkim.gov.in/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Common Scholarship Portal | Nagaland",
+      "url": "https://scholarship.nagaland.gov.in/",
+      "discovery_evidence": {
+        "url": "https://scholarship.nagaland.gov.in/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarships 2026 | Manipal Academy of Higher Education",
+      "url": "https://www.manipal.edu/scholarships",
+      "discovery_evidence": {
+        "url": "https://www.manipal.edu/scholarships",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "NCERC",
+      "url": "https://ncerc.ac.in/scholarships.php",
+      "discovery_evidence": {
+        "url": "https://ncerc.ac.in/scholarships.php",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "छत्तीसगढ़ छात्रवृत्ति पोर्टल",
+      "url": "https://schoolscholarship.cg.nic.in/",
+      "discovery_evidence": {
+        "url": "https://schoolscholarship.cg.nic.in/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "State Scholarship Portal",
+      "url": "https://www.scholarship.odisha.gov.in/",
+      "discovery_evidence": {
+        "url": "https://www.scholarship.odisha.gov.in/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarship Program – Foundation For Excellence US",
+      "url": "https://ffeus.org/scholarship-program/",
+      "discovery_evidence": {
+        "url": "https://ffeus.org/scholarship-program/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "UG-Scholarships | Academic Office",
+      "url": "https://acad.iitb.ac.in/ug-scholarships",
+      "discovery_evidence": {
+        "url": "https://acad.iitb.ac.in/ug-scholarships",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarships - JNGEC",
+      "url": "https://www.jngec.ac.in/scholarship.php",
+      "discovery_evidence": {
+        "url": "https://www.jngec.ac.in/scholarship.php",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarship Portal | Higher Education Uttarakhand | India",
+      "url": "https://he.uk.gov.in/scholarship-portal/",
+      "discovery_evidence": {
+        "url": "https://he.uk.gov.in/scholarship-portal/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "IISER Bhopal",
+      "url": "https://www.iiserb.ac.in/doaa/scholarship",
+      "discovery_evidence": {
+        "url": "https://www.iiserb.ac.in/doaa/scholarship",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarship | Ashoka Institute in Varanasi",
+      "url": "https://ashokainstitute.ac.in/scholarship",
+      "discovery_evidence": {
+        "url": "https://ashokainstitute.ac.in/scholarship",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarships – Pondicherry University",
+      "url": "https://www.pondiuni.edu.in/scholarships/",
+      "discovery_evidence": {
+        "url": "https://www.pondiuni.edu.in/scholarships/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarships - National Institute of Technology Mizoram",
+      "url": "https://nitmz.ac.in/academics/scholarships/",
+      "discovery_evidence": {
+        "url": "https://nitmz.ac.in/academics/scholarships/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "DUSU — Delhi University Students' Union",
+      "url": "https://dusu.du.ac.in/services/scholarships",
+      "discovery_evidence": {
+        "url": "https://dusu.du.ac.in/services/scholarships",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarships | IIT Hyderabad",
+      "url": "https://iith.ac.in/academics/scholarshipFAQ/",
+      "discovery_evidence": {
+        "url": "https://iith.ac.in/academics/scholarshipFAQ/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarships",
+      "url": "https://www.iiti.ac.in/academics/scholarships",
+      "discovery_evidence": {
+        "url": "https://www.iiti.ac.in/academics/scholarships",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarships and Fellowship | IIIT-Delhi",
+      "url": "https://www.iiitd.ac.in/admission/scholarships",
+      "discovery_evidence": {
+        "url": "https://www.iiitd.ac.in/admission/scholarships",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarships | Admissions | FLAME University",
+      "url": "https://www.flame.edu.in/admissions/scholarships",
+      "discovery_evidence": {
+        "url": "https://www.flame.edu.in/admissions/scholarships",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarships & Financial Aid — NIT Admissions 2026",
+      "url": "https://www.nit.ac.in/admission/scholarships.php",
+      "discovery_evidence": {
+        "url": "https://www.nit.ac.in/admission/scholarships.php",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarship & Financial Aid — Students' Affairs Office, IISER Kolkata",
+      "url": "https://sa.iiserkol.ac.in/pages/scholarships.php",
+      "discovery_evidence": {
+        "url": "https://sa.iiserkol.ac.in/pages/scholarships.php",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarships & Fellowships | University of Hyderabad",
+      "url": "https://uohyd.ac.in/students/scholarships-updates",
+      "discovery_evidence": {
+        "url": "https://uohyd.ac.in/students/scholarships-updates",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Merit and Need-Based Scholarships at Ashoka",
+      "url": "https://www.ashoka.edu.in/admissions/scholarships/",
+      "discovery_evidence": {
+        "url": "https://www.ashoka.edu.in/admissions/scholarships/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Merit-based scholarships for students up to 50% - Bennett University",
+      "url": "https://www.bennett.edu.in/admission/scholarships/",
+      "discovery_evidence": {
+        "url": "https://www.bennett.edu.in/admission/scholarships/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarships – School of Postgraduate Studies",
+      "url": "https://tnau.ac.in/site/pgschooltnau/scholarships/",
+      "discovery_evidence": {
+        "url": "https://tnau.ac.in/site/pgschooltnau/scholarships/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarship | DEPARTMENT OF UNIVERSITY & HIGHER EDUCATION",
+      "url": "https://highereducationmanipur.gov.in/scholarship/",
+      "discovery_evidence": {
+        "url": "https://highereducationmanipur.gov.in/scholarship/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Financial Assistance – Academics – Indian Institute of Technology Delhi",
+      "url": "https://academics.iitd.ac.in/financial-assistance/",
+      "discovery_evidence": {
+        "url": "https://academics.iitd.ac.in/financial-assistance/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarships,Tezpur University,INDIA",
+      "url": "https://www.tezu.ernet.in/academic/scholarship.html",
+      "discovery_evidence": {
+        "url": "https://www.tezu.ernet.in/academic/scholarship.html",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "scholarship | Gujarat Campus, NFSU",
+      "url": "https://gujarat.nfsu.ac.in/department/scholarship/1",
+      "discovery_evidence": {
+        "url": "https://gujarat.nfsu.ac.in/department/scholarship/1",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Institute Scholarship/Financial Assistance",
+      "url": "https://iitr.ac.in/SCSP/Scholarships/Scholarship.html",
+      "discovery_evidence": {
+        "url": "https://iitr.ac.in/SCSP/Scholarships/Scholarship.html",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Home - NorthSouth Foundation",
+      "url": "https://www.northsouth.org/public/IndiaScholarships/FAQ",
+      "discovery_evidence": {
+        "url": "https://www.northsouth.org/public/IndiaScholarships/FAQ",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarships | St Joseph's University, Bengaluru",
+      "url": "https://www.sju.edu.in/student-support/scholarships_page",
+      "discovery_evidence": {
+        "url": "https://www.sju.edu.in/student-support/scholarships_page",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Vasanta College for Women | Banaras Hindu University",
+      "url": "https://www.vasantakfi.ac.in/students-corner/scholarship",
+      "discovery_evidence": {
+        "url": "https://www.vasantakfi.ac.in/students-corner/scholarship",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "ग्रंथालय संचालनालय",
+      "url": "https://dol.maharashtra.gov.in/UpcomingStudentScholarship",
+      "discovery_evidence": {
+        "url": "https://dol.maharashtra.gov.in/UpcomingStudentScholarship",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Need-based Scholarships - Azim Premji University",
+      "url": "https://azimpremjiuniversity.edu.in/need-based-scholarships",
+      "discovery_evidence": {
+        "url": "https://azimpremjiuniversity.edu.in/need-based-scholarships",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarship Schemes – Department of Higher Education",
+      "url": "https://highereducation.nagaland.gov.in/scholarship-schemes/",
+      "discovery_evidence": {
+        "url": "https://highereducation.nagaland.gov.in/scholarship-schemes/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Career Prayanam Web Portal",
+      "url": "https://careerprayanam.education.kerala.gov.in/home/Scholarships",
+      "discovery_evidence": {
+        "url": "https://careerprayanam.education.kerala.gov.in/home/Scholarships",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "NIT Rourkela Scholarships and Financial Assistance",
+      "url": "https://www.nitrkl.ac.in/Student/Scholarships_Financial_Assistance/",
+      "discovery_evidence": {
+        "url": "https://www.nitrkl.ac.in/Student/Scholarships_Financial_Assistance/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarships",
+      "url": "https://highereducation.kerala.gov.in/index.php/academic/scholarships",
+      "discovery_evidence": {
+        "url": "https://highereducation.kerala.gov.in/index.php/academic/scholarships",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarships / Fellowships | Haryana State Higher Education Council | India",
+      "url": "https://s35531a5834816222280f20d1ef9e95f69.s3waas.gov.in/scholarships/",
+      "discovery_evidence": {
+        "url": "https://s35531a5834816222280f20d1ef9e95f69.s3waas.gov.in/scholarships/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarship Free-Ships Available In The University - Jamia Millia Islamia",
+      "url": "https://www.jmi.ac.in/ADMINISTRATION/Dean-Students-Welfare/Scholarships",
+      "discovery_evidence": {
+        "url": "https://www.jmi.ac.in/ADMINISTRATION/Dean-Students-Welfare/Scholarships",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "PM-Yashasvi Scholarship Scheme | Social Welfare Department | India",
+      "url": "https://socialwelfare.uk.gov.in/service/pm-yashasvi-scholarship-scheme/",
+      "discovery_evidence": {
+        "url": "https://socialwelfare.uk.gov.in/service/pm-yashasvi-scholarship-scheme/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "- SITARAM JINDAL FOUNDATION",
+      "url": "https://app.sitaramjindalfoundation.org/Student/ApplyStudentScholarship/0",
+      "discovery_evidence": {
+        "url": "https://app.sitaramjindalfoundation.org/Student/ApplyStudentScholarship/0",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "SCHOLARSHIP SCHEMES APPLICATIONS THROUGH ONLINE MODE – Department of Information and Publicity",
+      "url": "https://dip.goa.gov.in/scholarship-schemes-applications-through-online-mode/",
+      "discovery_evidence": {
+        "url": "https://dip.goa.gov.in/scholarship-schemes-applications-through-online-mode/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Azim Premji Scholarship - Azim Premji Foundation",
+      "url": "https://azimpremjifoundation.org/what-we-do/education/azim-premji-scholarship/",
+      "discovery_evidence": {
+        "url": "https://azimpremjifoundation.org/what-we-do/education/azim-premji-scholarship/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Government of Sikkim, India",
+      "url": "https://www.sikkim.gov.in/departments/education-department/scholarships-section",
+      "discovery_evidence": {
+        "url": "https://www.sikkim.gov.in/departments/education-department/scholarships-section",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarships and Grants for College Students, Overseas Education and Studies, Post Graduates – KCMET",
+      "url": "https://www.kcmet.org/what-we-do-Scholarship-Grants.aspx?trk=public_post_comment-text",
+      "discovery_evidence": {
+        "url": "https://www.kcmet.org/what-we-do-Scholarship-Grants.aspx?trk=public_post_comment-text",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarships and Financial Assistance | IIT Madras",
+      "url": "https://www.iitm.ac.in/academics/academic-services/scholarships-and-financial-assistance",
+      "discovery_evidence": {
+        "url": "https://www.iitm.ac.in/academics/academic-services/scholarships-and-financial-assistance",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Apply for Post Matric Scholarship SC and ST, Bihar | National Government Services Portal",
+      "url": "https://services.india.gov.in/service/detail/apply-for-post-matric-scholarship-sc-and-st-bihar-1",
+      "discovery_evidence": {
+        "url": "https://services.india.gov.in/service/detail/apply-for-post-matric-scholarship-sc-and-st-bihar-1",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Masters and Doctoral Programmes Financial Aid and Fee Structure",
+      "url": "https://ahduni.edu.in/admission/fees-financial-aid/masters-and-doctoral-programmes-financial-aid/",
+      "discovery_evidence": {
+        "url": "https://ahduni.edu.in/admission/fees-financial-aid/masters-and-doctoral-programmes-financial-aid/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "ONGC Merit Scholarship 2025-26 | MYBharat",
+      "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=ONGC-Merit+Scholarship+2025-26&key=114157858114",
+      "discovery_evidence": {
+        "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=ONGC-Merit+Scholarship+2025-26&key=114157858114",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Sacred Heart College, Thevara",
+      "url": "https://www.shcollege.ac.in/news/applications-are-invited-for-the-golden-jubilee-scholarship-2026-by-lic/",
+      "discovery_evidence": {
+        "url": "https://www.shcollege.ac.in/news/applications-are-invited-for-the-golden-jubilee-scholarship-2026-by-lic/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Post Metric Scholarships and Fee Reimbursement - Status Check in Andhra Pradesh | National Portal of India",
+      "url": "https://www.india.gov.in/services/details/post-metric-scholarships-and-fee-reimbursement-status-check-in-andhra-pradesh",
+      "discovery_evidence": {
+        "url": "https://www.india.gov.in/services/details/post-metric-scholarships-and-fee-reimbursement-status-check-in-andhra-pradesh",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Vidyadhan Scholarship Program from Sarojini Damodaran Foundation – Career Pathways",
+      "url": "https://cg.rajasthan.gov.in/careerguidance/scholarship/vidyadhan-scholarship-program-from-sarojini-damodaran-foundation/",
+      "discovery_evidence": {
+        "url": "https://cg.rajasthan.gov.in/careerguidance/scholarship/vidyadhan-scholarship-program-from-sarojini-damodaran-foundation/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "UG Scholarships",
+      "url": "https://erp.iitkgp.ac.in/UG_SCHOLARSHIPS.pdf",
+      "discovery_evidence": {
+        "url": "https://erp.iitkgp.ac.in/UG_SCHOLARSHIPS.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "<table id=\"e1\">",
+      "url": "https://www.brainwareuniversity.ac.in/pdfs/scholarship-2024-25.pdf",
+      "discovery_evidence": {
+        "url": "https://www.brainwareuniversity.ac.in/pdfs/scholarship-2024-25.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Detail of Scholarships for the students of NIT, Sikkim.",
+      "url": "https://nitsikkim.ac.in/documents/scholarships/scholarhip%20details.pdf",
+      "discovery_evidence": {
+        "url": "https://nitsikkim.ac.in/documents/scholarships/scholarhip%20details.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Government of India",
+      "url": "https://www.iisertirupati.ac.in/wp-content/uploads/2025/06/Scholarships_2526_ST.pdf",
+      "discovery_evidence": {
+        "url": "https://www.iisertirupati.ac.in/wp-content/uploads/2025/06/Scholarships_2526_ST.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "State, Central Government and NGO's Scholarship Schemes",
+      "url": "https://www.walchandsangli.ac.in/docs/students/mar23/Website%20Scholarship%20list.pdf",
+      "discovery_evidence": {
+        "url": "https://www.walchandsangli.ac.in/docs/students/mar23/Website%20Scholarship%20list.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "FOUNDATION FOR EXCELLENCE INDIA TRUST",
+      "url": "https://gec.ac.in/academic/Foundation_For_Excellence_Scholarship_Program_FY_2024_25.pdf",
+      "discovery_evidence": {
+        "url": "https://gec.ac.in/academic/Foundation_For_Excellence_Scholarship_Program_FY_2024_25.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Link of Scholarship sites for :-",
+      "url": "https://sliet.ac.in/wp-content/uploads/2022/09/Information-of-all-type-SCHOLARSHIP-Schemes.pdf",
+      "discovery_evidence": {
+        "url": "https://sliet.ac.in/wp-content/uploads/2022/09/Information-of-all-type-SCHOLARSHIP-Schemes.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "SRMJEEE UG Phase I scholarships - 2026",
+      "url": "https://webstor.srmist.edu.in/web_assets/downloads/2026/srmjeee-ug-phase-II-scholarships-2026-final.pdf",
+      "discovery_evidence": {
+        "url": "https://webstor.srmist.edu.in/web_assets/downloads/2026/srmjeee-ug-phase-II-scholarships-2026-final.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scanned Image",
+      "url": "https://www.dituniversity.edu.in/uploads/events/press/notice-azim-premji-foundation-scholarship-for-girl-students.pdf",
+      "discovery_evidence": {
+        "url": "https://www.dituniversity.edu.in/uploads/events/press/notice-azim-premji-foundation-scholarship-for-girl-students.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Government of India",
+      "url": "https://iiitmanipur.ac.in/pages/center/scholarships/20240416_OM_ST_RevisedGuidelinesScholarship_2022PartB_and_265_InstituteList_TopClass2023-24.pdf",
+      "discovery_evidence": {
+        "url": "https://iiitmanipur.ac.in/pages/center/scholarships/20240416_OM_ST_RevisedGuidelinesScholarship_2022PartB_and_265_InstituteList_TopClass2023-24.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Directorate of Higher & Technical Education, Itanagar, Arunachal Pradesh",
+      "url": "https://apdhte.nic.in/",
+      "discovery_evidence": {
+        "url": "https://apdhte.nic.in/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "The Inlaks Shivdasani Foundation",
+      "url": "https://inlaksfoundation.org/",
+      "discovery_evidence": {
+        "url": "https://inlaksfoundation.org/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "JnanaBhumi",
+      "url": "https://jnanabhumi.ap.gov.in/",
+      "discovery_evidence": {
+        "url": "https://jnanabhumi.ap.gov.in/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Home | Narotam Sekhsaria Foundation PG Scholarship Programme",
+      "url": "https://pg.nsfoundation.co.in/",
+      "discovery_evidence": {
+        "url": "https://pg.nsfoundation.co.in/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Admissions 2026 | Shiv Nadar University (SNU)",
+      "url": "https://www.snu.ac.in/admissions/",
+      "discovery_evidence": {
+        "url": "https://www.snu.ac.in/admissions/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Welcome",
+      "url": "https://telanganaepass.cgg.gov.in/",
+      "discovery_evidence": {
+        "url": "https://telanganaepass.cgg.gov.in/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Online Scholarship",
+      "url": "https://hte.rajasthan.gov.in/HTE/30992",
+      "discovery_evidence": {
+        "url": "https://hte.rajasthan.gov.in/HTE/30992",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "The Central University of Jharkhand",
+      "url": "https://cuj.ac.in/welfare%20schemes.php",
+      "discovery_evidence": {
+        "url": "https://cuj.ac.in/welfare%20schemes.php",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Mizoram Scholarship Board, Government of Mizoram, India",
+      "url": "https://msb.mizoram.gov.in/page/dashboard",
+      "discovery_evidence": {
+        "url": "https://msb.mizoram.gov.in/page/dashboard",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Schemes/Programmes | Directorate of Technical Education Uttarakhand | India",
+      "url": "https://dte.uk.gov.in/schemes-programmes/",
+      "discovery_evidence": {
+        "url": "https://dte.uk.gov.in/schemes-programmes/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "MOU SIGNED BETWEEN SCHOOL EDUCATION DEPARTMENT AND SAROJINI DAMODARAN FOUNDATION | DIPR Nagaland-Department of Information & Public Relations, Nagaland",
+      "url": "https://ipr.nagaland.gov.in/index.php/node/20444",
+      "discovery_evidence": {
+        "url": "https://ipr.nagaland.gov.in/index.php/node/20444",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Eligibility Criteria – THE J N TATA ENDOWMENT",
+      "url": "https://jntataendowment.org/eligibility-criteria/",
+      "discovery_evidence": {
+        "url": "https://jntataendowment.org/eligibility-criteria/",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "For Students | Department of Education | Government of Meghalaya",
+      "url": "https://www.megeducation.gov.in/personas/student.html",
+      "discovery_evidence": {
+        "url": "https://www.megeducation.gov.in/personas/student.html",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "BITSAT 2026",
+      "url": "https://admissions.bits-pilani.ac.in/BITSAT_LP/index.html",
+      "discovery_evidence": {
+        "url": "https://admissions.bits-pilani.ac.in/BITSAT_LP/index.html",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "National Institute of Technology Agartala",
+      "url": "https://nita.ac.in/Userpanel/DisplayPage.aspx?ItemID=kg&page=qs",
+      "discovery_evidence": {
+        "url": "https://nita.ac.in/Userpanel/DisplayPage.aspx?ItemID=kg&page=qs",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "SchemeData",
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ABF4E10E281A07733",
+      "discovery_evidence": {
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ABF4E10E281A07733",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Automatically generated PDF from existing images.",
+      "url": "https://www.gndec.ac.in/sites/default/files/sjf.pdf",
+      "discovery_evidence": {
+        "url": "https://www.gndec.ac.in/sites/default/files/sjf.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "BANARAS HINDU UNIVERSITY",
+      "url": "https://www.bhu.ac.in/Images/files/Manual-13%20%282024-2025%29.pdf",
+      "discovery_evidence": {
+        "url": "https://www.bhu.ac.in/Images/files/Manual-13%20%282024-2025%29.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "CENTRAL SECTOR SCHOLARSHIP SCHEME OF",
+      "url": "https://tcs.dosje.gov.in/Writereaddata/TCS-%20Final%20approved.pdf",
+      "discovery_evidence": {
+        "url": "https://tcs.dosje.gov.in/Writereaddata/TCS-%20Final%20approved.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "PM YOUNG ACHIEVERS SCHOLARSHIP",
+      "url": "https://education.hp.gov.in/sites/default/files/Centre%20Schemes.pdf",
+      "discovery_evidence": {
+        "url": "https://education.hp.gov.in/sites/default/files/Centre%20Schemes.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "5. Scholarships",
+      "url": "https://www.iiserpune.ac.in/userfiles/files/BSMSGuidelines_2019July.pdf",
+      "discovery_evidence": {
+        "url": "https://www.iiserpune.ac.in/userfiles/files/BSMSGuidelines_2019July.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "CENTRALLY SPONSORED SCHEMES AND STATE SCHOLARSHIP",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2025/10/CENTRALLY-SPONSORED-SCHEMES.pdf",
+      "discovery_evidence": {
+        "url": "https://www.goa.gov.in/wp-content/uploads/2025/10/CENTRALLY-SPONSORED-SCHEMES.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "DSE-17011/3/2025-DSE-DIRECTORATE OF SECONDARY EDUCATION                                                                 I/373801/2025",
+      "url": "https://arunachalpradesh.gov.in/uploads/notices/notice_68bea1b6d57b21.79161327.pdf",
+      "discovery_evidence": {
+        "url": "https://arunachalpradesh.gov.in/uploads/notices/notice_68bea1b6d57b21.79161327.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "2.8 SCHOLARSHIPS AND AWARDS",
+      "url": "https://nitc.ac.in/imgserver/uploads/attachments/ug-students-handbook---2019_10_0.pdf",
+      "discovery_evidence": {
+        "url": "https://nitc.ac.in/imgserver/uploads/attachments/ug-students-handbook---2019_10_0.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "7 Scholarships and Fellowships",
+      "url": "https://iisc.ac.in/wp-content/uploads/2019/11/student-information-handbook-2019-20.pdf",
+      "discovery_evidence": {
+        "url": "https://iisc.ac.in/wp-content/uploads/2019/11/student-information-handbook-2019-20.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Admission Booklet AY 2024 – 2025",
+      "url": "https://www.srmap.edu.in/wp-content/uploads/2025/05/schloarship-booklet-ay-2025-2026.pdf",
+      "discovery_evidence": {
+        "url": "https://www.srmap.edu.in/wp-content/uploads/2025/05/schloarship-booklet-ay-2025-2026.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "National Scholarships Portal",
+      "url": "https://www.nitap.ac.in/storage/pdf/a382cc23d514dfd725978e06726d8096-07-39-56Aug%281%29.pdf",
+      "discovery_evidence": {
+        "url": "https://www.nitap.ac.in/storage/pdf/a382cc23d514dfd725978e06726d8096-07-39-56Aug%281%29.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Indian Institute of Technology Banaras Hindu University",
+      "url": "https://www.iitbhu.ac.in/contents/institute/dean/dora/doc/dora_endowment_sch_award_medal.pdf",
+      "discovery_evidence": {
+        "url": "https://www.iitbhu.ac.in/contents/institute/dean/dora/doc/dora_endowment_sch_award_medal.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "official-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review individual scholarship scope, terms, robots and reuse rights before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Siemens Scholarship Program | Siemens",
+      "url": "https://www.siemens.com/en-gb/company/sustainability/corporate-citizenship-india/scholarship-program/",
+      "discovery_evidence": {
+        "url": "https://www.siemens.com/en-gb/company/sustainability/corporate-citizenship-india/scholarship-program/",
+        "discovered_at": "2026-10-26",
+        "method": "provider-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review provider identity, scholarship scope, terms, robots and licence before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Education - Corporate Sustainability | Tata Capital",
+      "url": "https://www.tatacapital.com/sustainability/education.html",
+      "discovery_evidence": {
+        "url": "https://www.tatacapital.com/sustainability/education.html",
+        "discovered_at": "2026-10-26",
+        "method": "provider-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review provider identity, scholarship scope, terms, robots and licence before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Scholarship Program | Cummins Inc.",
+      "url": "https://www.social.cummins.com/en/in/company/corporate-responsibility/global-impact/projects/higher-education/india-scholarship-program",
+      "discovery_evidence": {
+        "url": "https://www.social.cummins.com/en/in/company/corporate-responsibility/global-impact/projects/higher-education/india-scholarship-program",
+        "discovered_at": "2026-10-26",
+        "method": "provider-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review provider identity, scholarship scope, terms, robots and licence before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "Cummins Nurturing Brilliance Scholarship",
+      "url": "https://cumminscollege.edu.in/UserData/uploads/pages/595/cumminsscholarship.pdf",
+      "discovery_evidence": {
+        "url": "https://cumminscollege.edu.in/UserData/uploads/pages/595/cumminsscholarship.pdf",
+        "discovered_at": "2026-10-26",
+        "method": "provider-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review provider identity, scholarship scope, terms, robots and licence before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "HDFC Bank Parivartan's ECSS Programme 2024-25",
+      "url": "https://www.hdfcbankecss.com/",
+      "discovery_evidence": {
+        "url": "https://www.hdfcbankecss.com/",
+        "discovered_at": "2026-10-26",
+        "method": "provider-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review provider identity, scholarship scope, terms, robots and licence before activation."
+      },
+      "source_type": "html"
+    },
+    {
+      "name": "HDFC BANK - CSR - Education",
+      "url": "https://v.hdfc.bank.in/csr/initiatives/education.html",
+      "discovery_evidence": {
+        "url": "https://v.hdfc.bank.in/csr/initiatives/education.html",
+        "discovered_at": "2026-10-26",
+        "method": "provider-page search result",
+        "classification": "Not yet verified",
+        "terms": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "robots": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "licence": {
+          "status": "not_reviewed",
+          "url": null
+        },
+        "scope": "No fetching authorized. Review provider identity, scholarship scope, terms, robots and licence before activation."
+      },
+      "source_type": "html"
+    }
+  ]
+}

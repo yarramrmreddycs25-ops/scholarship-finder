@@ -1,0 +1,112 @@
+# Researched source candidates — 26 October 2026
+
+104 potential source scopes discovered through official/provider search results. These are not 104 verified institutions, licences or operational scrapers. Some are historical official PDF documents; they need current scope/identity review before use. No scholarship data was automatically collected from this list.
+
+Each candidate is classified **Not yet verified**. Terms, robots and licence remain explicitly not reviewed; null evidence URLs are not fabricated permissions. Current operator review is required before enabling any source. The separate licensed GOV.UK endpoint is documented in the upgrade report.
+
+| # | Discovered page / document | Evidence URL | Terms / robots / licence | Classification |
+|---:|---|---|---|---|
+| 1 | ONGC  /  Form | [Provider/source result](https://www.ongcscholar.org/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 2 | Scholarship - Vellore Institute of Technology | [Provider/source result](https://vit.ac.in/scholarship) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 3 | IIITDMK | [Provider/source result](https://scholarship.iiitk.ac.in/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 4 | Financial Aid  /  Official Website of Jawaharlal Nehru University, New Delhi, India | [Provider/source result](https://www.jnu.ac.in/financial-aid) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 5 | Scholarships  /  NITK Surathkal | [Provider/source result](https://www.nitk.ac.in/Scholarships) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 6 | Private University in Chhattisgarh  /  OP Jindal University Scholarships | [Provider/source result](https://www.opju.ac.in/scholarships) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 7 | Scholarship Services - Sikkim | [Provider/source result](https://scholarships.sikkim.gov.in/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 8 | Common Scholarship Portal  /  Nagaland | [Provider/source result](https://scholarship.nagaland.gov.in/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 9 | Scholarships 2026  /  Manipal Academy of Higher Education | [Provider/source result](https://www.manipal.edu/scholarships) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 10 | NCERC | [Provider/source result](https://ncerc.ac.in/scholarships.php) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 11 | छत्तीसगढ़ छात्रवृत्ति पोर्टल | [Provider/source result](https://schoolscholarship.cg.nic.in/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 12 | State Scholarship Portal | [Provider/source result](https://www.scholarship.odisha.gov.in/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 13 | Scholarship Program – Foundation For Excellence US | [Provider/source result](https://ffeus.org/scholarship-program/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 14 | UG-Scholarships  /  Academic Office | [Provider/source result](https://acad.iitb.ac.in/ug-scholarships) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 15 | Scholarships - JNGEC | [Provider/source result](https://www.jngec.ac.in/scholarship.php) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 16 | Scholarship Portal  /  Higher Education Uttarakhand  /  India | [Provider/source result](https://he.uk.gov.in/scholarship-portal/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 17 | IISER Bhopal | [Provider/source result](https://www.iiserb.ac.in/doaa/scholarship) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 18 | Scholarship  /  Ashoka Institute in Varanasi | [Provider/source result](https://ashokainstitute.ac.in/scholarship) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 19 | Scholarships – Pondicherry University | [Provider/source result](https://www.pondiuni.edu.in/scholarships/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 20 | Scholarships - National Institute of Technology Mizoram | [Provider/source result](https://nitmz.ac.in/academics/scholarships/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 21 | DUSU — Delhi University Students' Union | [Provider/source result](https://dusu.du.ac.in/services/scholarships) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 22 | Scholarships  /  IIT Hyderabad | [Provider/source result](https://iith.ac.in/academics/scholarshipFAQ/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 23 | Scholarships | [Provider/source result](https://www.iiti.ac.in/academics/scholarships) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 24 | Scholarships and Fellowship  /  IIIT-Delhi | [Provider/source result](https://www.iiitd.ac.in/admission/scholarships) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 25 | Scholarships  /  Admissions  /  FLAME University | [Provider/source result](https://www.flame.edu.in/admissions/scholarships) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 26 | Scholarships & Financial Aid — NIT Admissions 2026 | [Provider/source result](https://www.nit.ac.in/admission/scholarships.php) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 27 | Scholarship & Financial Aid — Students' Affairs Office, IISER Kolkata | [Provider/source result](https://sa.iiserkol.ac.in/pages/scholarships.php) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 28 | Scholarships & Fellowships  /  University of Hyderabad | [Provider/source result](https://uohyd.ac.in/students/scholarships-updates) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 29 | Merit and Need-Based Scholarships at Ashoka | [Provider/source result](https://www.ashoka.edu.in/admissions/scholarships/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 30 | Merit-based scholarships for students up to 50% - Bennett University | [Provider/source result](https://www.bennett.edu.in/admission/scholarships/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 31 | Scholarships – School of Postgraduate Studies | [Provider/source result](https://tnau.ac.in/site/pgschooltnau/scholarships/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 32 | Scholarship  /  DEPARTMENT OF UNIVERSITY & HIGHER EDUCATION | [Provider/source result](https://highereducationmanipur.gov.in/scholarship/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 33 | Financial Assistance – Academics – Indian Institute of Technology Delhi | [Provider/source result](https://academics.iitd.ac.in/financial-assistance/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 34 | Scholarships,Tezpur University,INDIA | [Provider/source result](https://www.tezu.ernet.in/academic/scholarship.html) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 35 | scholarship  /  Gujarat Campus, NFSU | [Provider/source result](https://gujarat.nfsu.ac.in/department/scholarship/1) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 36 | Institute Scholarship/Financial Assistance | [Provider/source result](https://iitr.ac.in/SCSP/Scholarships/Scholarship.html) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 37 | Home - NorthSouth Foundation | [Provider/source result](https://www.northsouth.org/public/IndiaScholarships/FAQ) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 38 | Scholarships  /  St Joseph's University, Bengaluru | [Provider/source result](https://www.sju.edu.in/student-support/scholarships_page) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 39 | Vasanta College for Women  /  Banaras Hindu University | [Provider/source result](https://www.vasantakfi.ac.in/students-corner/scholarship) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 40 | ग्रंथालय संचालनालय | [Provider/source result](https://dol.maharashtra.gov.in/UpcomingStudentScholarship) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 41 | Need-based Scholarships - Azim Premji University | [Provider/source result](https://azimpremjiuniversity.edu.in/need-based-scholarships) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 42 | Scholarship Schemes – Department of Higher Education | [Provider/source result](https://highereducation.nagaland.gov.in/scholarship-schemes/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 43 | Career Prayanam Web Portal | [Provider/source result](https://careerprayanam.education.kerala.gov.in/home/Scholarships) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 44 | NIT Rourkela Scholarships and Financial Assistance | [Provider/source result](https://www.nitrkl.ac.in/Student/Scholarships_Financial_Assistance/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 45 | Scholarships | [Provider/source result](https://highereducation.kerala.gov.in/index.php/academic/scholarships) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 46 | Scholarships / Fellowships  /  Haryana State Higher Education Council  /  India | [Provider/source result](https://s35531a5834816222280f20d1ef9e95f69.s3waas.gov.in/scholarships/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 47 | Scholarship Free-Ships Available In The University - Jamia Millia Islamia | [Provider/source result](https://www.jmi.ac.in/ADMINISTRATION/Dean-Students-Welfare/Scholarships) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 48 | PM-Yashasvi Scholarship Scheme  /  Social Welfare Department  /  India | [Provider/source result](https://socialwelfare.uk.gov.in/service/pm-yashasvi-scholarship-scheme/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 49 | - SITARAM JINDAL FOUNDATION | [Provider/source result](https://app.sitaramjindalfoundation.org/Student/ApplyStudentScholarship/0) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 50 | SCHOLARSHIP SCHEMES APPLICATIONS THROUGH ONLINE MODE – Department of Information and Publicity | [Provider/source result](https://dip.goa.gov.in/scholarship-schemes-applications-through-online-mode/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 51 | Azim Premji Scholarship - Azim Premji Foundation | [Provider/source result](https://azimpremjifoundation.org/what-we-do/education/azim-premji-scholarship/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 52 | Government of Sikkim, India | [Provider/source result](https://www.sikkim.gov.in/departments/education-department/scholarships-section) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 53 | Scholarships and Grants for College Students, Overseas Education and Studies, Post Graduates – KCMET | [Provider/source result](https://www.kcmet.org/what-we-do-Scholarship-Grants.aspx?trk=public_post_comment-text) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 54 | Scholarships and Financial Assistance  /  IIT Madras | [Provider/source result](https://www.iitm.ac.in/academics/academic-services/scholarships-and-financial-assistance) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 55 | Apply for Post Matric Scholarship SC and ST, Bihar  /  National Government Services Portal | [Provider/source result](https://services.india.gov.in/service/detail/apply-for-post-matric-scholarship-sc-and-st-bihar-1) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 56 | Masters and Doctoral Programmes Financial Aid and Fee Structure | [Provider/source result](https://ahduni.edu.in/admission/fees-financial-aid/masters-and-doctoral-programmes-financial-aid/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 57 | ONGC Merit Scholarship 2025-26  /  MYBharat | [Provider/source result](https://mybharat.gov.in/vo/pages/event_detail?event_name=ONGC-Merit+Scholarship+2025-26&key=114157858114) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 58 | Sacred Heart College, Thevara | [Provider/source result](https://www.shcollege.ac.in/news/applications-are-invited-for-the-golden-jubilee-scholarship-2026-by-lic/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 59 | Post Metric Scholarships and Fee Reimbursement - Status Check in Andhra Pradesh  /  National Portal of India | [Provider/source result](https://www.india.gov.in/services/details/post-metric-scholarships-and-fee-reimbursement-status-check-in-andhra-pradesh) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 60 | Vidyadhan Scholarship Program from Sarojini Damodaran Foundation – Career Pathways | [Provider/source result](https://cg.rajasthan.gov.in/careerguidance/scholarship/vidyadhan-scholarship-program-from-sarojini-damodaran-foundation/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 61 | UG Scholarships | [Provider/source result](https://erp.iitkgp.ac.in/UG_SCHOLARSHIPS.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 62 | <table id="e1"> | [Provider/source result](https://www.brainwareuniversity.ac.in/pdfs/scholarship-2024-25.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 63 | Detail of Scholarships for the students of NIT, Sikkim. | [Provider/source result](https://nitsikkim.ac.in/documents/scholarships/scholarhip%20details.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 64 | Government of India | [Provider/source result](https://www.iisertirupati.ac.in/wp-content/uploads/2025/06/Scholarships_2526_ST.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 65 | State, Central Government and NGO's Scholarship Schemes | [Provider/source result](https://www.walchandsangli.ac.in/docs/students/mar23/Website%20Scholarship%20list.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 66 | FOUNDATION FOR EXCELLENCE INDIA TRUST | [Provider/source result](https://gec.ac.in/academic/Foundation_For_Excellence_Scholarship_Program_FY_2024_25.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 67 | Link of Scholarship sites for :- | [Provider/source result](https://sliet.ac.in/wp-content/uploads/2022/09/Information-of-all-type-SCHOLARSHIP-Schemes.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 68 | SRMJEEE UG Phase I scholarships - 2026 | [Provider/source result](https://webstor.srmist.edu.in/web_assets/downloads/2026/srmjeee-ug-phase-II-scholarships-2026-final.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 69 | Scanned Image | [Provider/source result](https://www.dituniversity.edu.in/uploads/events/press/notice-azim-premji-foundation-scholarship-for-girl-students.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 70 | Government of India | [Provider/source result](https://iiitmanipur.ac.in/pages/center/scholarships/20240416_OM_ST_RevisedGuidelinesScholarship_2022PartB_and_265_InstituteList_TopClass2023-24.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 71 | Directorate of Higher & Technical Education, Itanagar, Arunachal Pradesh | [Provider/source result](https://apdhte.nic.in/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 72 | The Inlaks Shivdasani Foundation | [Provider/source result](https://inlaksfoundation.org/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 73 | JnanaBhumi | [Provider/source result](https://jnanabhumi.ap.gov.in/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 74 | Home  /  Narotam Sekhsaria Foundation PG Scholarship Programme | [Provider/source result](https://pg.nsfoundation.co.in/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 75 | Admissions 2026  /  Shiv Nadar University (SNU) | [Provider/source result](https://www.snu.ac.in/admissions/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 76 | Welcome | [Provider/source result](https://telanganaepass.cgg.gov.in/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 77 | Online Scholarship | [Provider/source result](https://hte.rajasthan.gov.in/HTE/30992) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 78 | The Central University of Jharkhand | [Provider/source result](https://cuj.ac.in/welfare%20schemes.php) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 79 | Mizoram Scholarship Board, Government of Mizoram, India | [Provider/source result](https://msb.mizoram.gov.in/page/dashboard) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 80 | Schemes/Programmes  /  Directorate of Technical Education Uttarakhand  /  India | [Provider/source result](https://dte.uk.gov.in/schemes-programmes/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 81 | MOU SIGNED BETWEEN SCHOOL EDUCATION DEPARTMENT AND SAROJINI DAMODARAN FOUNDATION  /  DIPR Nagaland-Department of Information & Public Relations, Nagaland | [Provider/source result](https://ipr.nagaland.gov.in/index.php/node/20444) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 82 | Eligibility Criteria – THE J N TATA ENDOWMENT | [Provider/source result](https://jntataendowment.org/eligibility-criteria/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 83 | For Students  /  Department of Education  /  Government of Meghalaya | [Provider/source result](https://www.megeducation.gov.in/personas/student.html) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 84 | BITSAT 2026 | [Provider/source result](https://admissions.bits-pilani.ac.in/BITSAT_LP/index.html) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 85 | National Institute of Technology Agartala | [Provider/source result](https://nita.ac.in/Userpanel/DisplayPage.aspx?ItemID=kg&page=qs) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 86 | SchemeData | [Provider/source result](https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ABF4E10E281A07733) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 87 | Automatically generated PDF from existing images. | [Provider/source result](https://www.gndec.ac.in/sites/default/files/sjf.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 88 | BANARAS HINDU UNIVERSITY | [Provider/source result](https://www.bhu.ac.in/Images/files/Manual-13%20%282024-2025%29.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 89 | CENTRAL SECTOR SCHOLARSHIP SCHEME OF | [Provider/source result](https://tcs.dosje.gov.in/Writereaddata/TCS-%20Final%20approved.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 90 | PM YOUNG ACHIEVERS SCHOLARSHIP | [Provider/source result](https://education.hp.gov.in/sites/default/files/Centre%20Schemes.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 91 | 5. Scholarships | [Provider/source result](https://www.iiserpune.ac.in/userfiles/files/BSMSGuidelines_2019July.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 92 | CENTRALLY SPONSORED SCHEMES AND STATE SCHOLARSHIP | [Provider/source result](https://www.goa.gov.in/wp-content/uploads/2025/10/CENTRALLY-SPONSORED-SCHEMES.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 93 | DSE-17011/3/2025-DSE-DIRECTORATE OF SECONDARY EDUCATION                                                                 I/373801/2025 | [Provider/source result](https://arunachalpradesh.gov.in/uploads/notices/notice_68bea1b6d57b21.79161327.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 94 | 2.8 SCHOLARSHIPS AND AWARDS | [Provider/source result](https://nitc.ac.in/imgserver/uploads/attachments/ug-students-handbook---2019_10_0.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 95 | 7 Scholarships and Fellowships | [Provider/source result](https://iisc.ac.in/wp-content/uploads/2019/11/student-information-handbook-2019-20.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 96 | Admission Booklet AY 2024 – 2025 | [Provider/source result](https://www.srmap.edu.in/wp-content/uploads/2025/05/schloarship-booklet-ay-2025-2026.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 97 | National Scholarships Portal | [Provider/source result](https://www.nitap.ac.in/storage/pdf/a382cc23d514dfd725978e06726d8096-07-39-56Aug%281%29.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 98 | Indian Institute of Technology Banaras Hindu University | [Provider/source result](https://www.iitbhu.ac.in/contents/institute/dean/dora/doc/dora_endowment_sch_award_medal.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 99 | Siemens Scholarship Program  /  Siemens | [Provider/source result](https://www.siemens.com/en-gb/company/sustainability/corporate-citizenship-india/scholarship-program/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 100 | Education - Corporate Sustainability  /  Tata Capital | [Provider/source result](https://www.tatacapital.com/sustainability/education.html) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 101 | Scholarship Program  /  Cummins Inc. | [Provider/source result](https://www.social.cummins.com/en/in/company/corporate-responsibility/global-impact/projects/higher-education/india-scholarship-program) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 102 | Cummins Nurturing Brilliance Scholarship | [Provider/source result](https://cumminscollege.edu.in/UserData/uploads/pages/595/cumminsscholarship.pdf) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 103 | HDFC Bank Parivartan's ECSS Programme 2024-25 | [Provider/source result](https://www.hdfcbankecss.com/) | Not reviewed / not reviewed / not reviewed | Not yet verified |
+| 104 | HDFC BANK - CSR - Education | [Provider/source result](https://v.hdfc.bank.in/csr/initiatives/education.html) | Not reviewed / not reviewed / not reviewed | Not yet verified |

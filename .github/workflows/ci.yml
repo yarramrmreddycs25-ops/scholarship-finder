@@ -1,0 +1,48 @@
+name: Scholarship validation
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: python -m pip install -r requirements-e2e.txt -r requirements-production.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: python -m ruff check .
+      - name: JavaScript syntax
+        run: for file in *.js; do node --check "$file"; done
+      - name: Unit, integration and disposable migration tests
+        run: python -m pytest -q --ignore=e2e
+      - name: Real browser journeys
+        run: python -m pytest -q e2e
+      - name: Source-only release manifest and extracted checks
+        run: |
+          python tools/build_release.py dist/ci-source.zip
+          python tools/validate_release.py dist/ci-source.zip
+      # Screenshots/reports stay local: do not publish documents, session tokens or traces.
+  docker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t scholarship-ci .
+      - name: Disposable migrated Docker startup and health
+        run: |
+          docker volume create scholarship-ci-data
+          secret=$(python3 -c 'import secrets; print(secrets.token_urlsafe(64))')
+          echo "::add-mask::$secret"
+          docker run --rm -v scholarship-ci-data:/data scholarship-ci python tools/db.py upgrade head
+          docker run -d --name scholarship-ci-web -e SECRET_KEY="$secret" -p 127.0.0.1:8000:8000 -v scholarship-ci-data:/data scholarship-ci
+          for attempt in $(seq 1 60); do if curl -fsS http://127.0.0.1:8000/health/ready; then exit 0; fi; sleep 1; done
+          exit 1
+      - if: always()
+        run: |
+          docker rm -f scholarship-ci-web || true
+          docker volume rm scholarship-ci-data || true

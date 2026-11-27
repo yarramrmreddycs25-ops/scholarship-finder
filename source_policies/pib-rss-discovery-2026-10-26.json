@@ -1,0 +1,19 @@
+{
+  "sources": [
+    {
+      "name": "Press Information Bureau Press Release RSS",
+      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1",
+      "source_type": "rss",
+      "discovery_evidence": {
+        "url": "https://www.pib.gov.in/ViewRss.aspx?lang=1&reg=1",
+        "classification": "Not yet verified",
+        "reviewed_at": "2026-10-26",
+        "feed_observation": "The official RSS index lists this press-release feed. A bounded live request returned an RSS channel with zero items (243 bytes). This establishes neither a working scholarship feed nor ongoing permission.",
+        "robots_observation": "https://www.pib.gov.in/robots.txt returned an HTML error page rather than usable robots rules. Treat automated access as unverified and disabled.",
+        "reuse_observation": "PIB's copyright policy permits accurate reproduction of PIB featured material with prominent attribution and excludes third-party material. This supports administrator-reviewed manual use of PIB-authored material, but does not itself authorize automated collection.",
+        "terms_observation": "Applicable automated collection terms and scope were not established. No parser contract or permission approval has been recorded.",
+        "copyright_policy_url": "https://www.pib.gov.in/content/3622_2_CopyrightPolicy.aspx?lang=6&reg=17"
+      }
+    }
+  ]
+}

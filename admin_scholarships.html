@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#134e40"><title>Admin Scholarships | ScholarPath</title><link rel="stylesheet" href="/style.css"></head>
+<body class="app-shell">
+<main class="app-shell-main" id="mainContent">
+  <p><a class="button button-outline" href="/#home">← Return to ScholarPath</a> <a class="button button-outline" href="/admin/notifications">Email notification monitor</a></p>
+  <section class="panel">
+    <div class="section-heading"><div><span class="eyebrow eyebrow-dark">ADMINISTRATION / DATABASE CATALOGUE</span><h1>Scholarship management</h1><p>Add and maintain records in the existing catalogue. Saved records are available to students immediately only when active and supported by source, reuse-rights and verification evidence. Unknown details stay blank.</p></div><button class="button button-outline" id="refreshButton" type="button">Refresh</button></div>
+    <p class="note">This form does not fetch websites. Administrators are responsible for checking official information and its reuse terms. Official link buttons still require current published-destination evidence. Delete uses safe deactivation so saved lists and applications remain intact.</p>
+    <p id="status" role="status" aria-live="polite"></p>
+    <p id="catalogueCounts" role="status" aria-live="polite"></p>
+  </section>
+  <section class="panel">
+    <div class="section-heading"><div><h2 id="formTitle">Add scholarship</h2><p>Name, official source, documented award or benefit, and independent administrator review are required for publication. Provider details, application links, eligibility restrictions, and dates may remain unknown.</p></div><button class="quiet-button" id="clearButton" type="button">Clear form</button></div>
+    <form id="scholarshipForm" class="profile-grid">
+      <label>Scholarship name<input name="name" required minlength="4" maxlength="300"></label>
+      <label>Provider (if stated)<input name="provider" maxlength="300"></label>
+      <label class="full-width">Description<textarea name="description" maxlength="5000" rows="3"></textarea></label>
+      <label>Award amount as published<input name="award_amount" maxlength="500" placeholder="Leave blank if unpublished"></label>
+      <label>Award amount numeric value<input name="award_amount_value" type="number" min="0" step="any"></label>
+      <label>Currency<input name="award_currency" maxlength="20" placeholder="INR, if published"></label>
+      <label>Scholarship category/type<input name="scholarship_type" maxlength="120"></label>
+      <label>Education levels (separate with semicolons)<input name="education_levels"></label>
+      <label>Eligible courses<input name="eligible_courses" placeholder="Separate with semicolons"></label>
+      <label>Eligible academic years<input name="eligible_years" placeholder="Separate with semicolons"></label>
+      <label>Eligible states<input name="eligible_states" placeholder="Separate with semicolons"></label>
+      <label>Eligible categories<input name="eligible_categories" placeholder="Separate with semicolons"></label>
+      <label>Minimum percentage<input name="minimum_percentage" type="number" min="0" max="100" step="any"></label>
+      <label>Minimum CGPA<input name="minimum_cgpa" type="number" min="0" step="any"></label>
+      <label>CGPA grading scale<input name="cgpa_scale" type="number" min="0.000001" step="any" placeholder="Required with minimum CGPA"></label>
+      <label>Maximum annual family income<input name="maximum_income" type="number" min="0" step="any"></label>
+      <label>Required documents<input name="required_documents" placeholder="Separate with semicolons"></label>
+      <label>Additional published eligibility<textarea name="eligibility_requirements" maxlength="5000" rows="2"></textarea></label>
+      <label>Academic year<input name="academic_year" maxlength="80"></label>
+      <label>Opening date<input name="opening_date" type="date"></label>
+      <label>Application deadline<input name="deadline" type="date"></label>
+      <label>Source URL<input name="source_url" type="url" required maxlength="2000" placeholder="Where the details were found"></label>
+      <label>Official scholarship details URL<input name="details_url" type="url" maxlength="2000"></label>
+      <label>Official application URL<input name="application_url" type="url" maxlength="2000" placeholder="Leave blank when not published"></label>
+      <fieldset class="full-width"><legend>Active catalogue status</legend><label class="review-confirmation"><input name="active" type="checkbox"> Publish after independent verification</label><label class="review-confirmation"><input name="source_checked" type="checkbox"> I checked the scholarship identity and documented award/benefit against this official source</label><label class="review-confirmation"><input name="education_eligibility_checked" type="checkbox"> I checked known eligibility details; missing criteria remain unknown</label><label class="review-confirmation"><input name="reuse_rights_confirmed" type="checkbox"> I checked that reuse of the entered details is permitted</label><label>Evidence URL<input name="evidence_url" type="url" maxlength="2000" placeholder="Official source page used for review"></label><label>Verification note<textarea name="verification_note" minlength="20" maxlength="4000" rows="2" placeholder="What published facts and reuse basis did you check? Required for publication"></textarea></label></fieldset>
+      <button class="button button-primary" type="submit">Save scholarship</button>
+    </form>
+  </section>
+  <section class="panel">
+    <div class="section-heading"><div><h2>Bulk import</h2><p>JSON or CSV; up to 1,000 rows. Duplicate rows are skipped and each rejected row reports its reason.</p></div></div>
+    <form id="importForm"><label>Choose a .json or .csv file<input name="file" type="file" accept=".json,.csv,application/json,text/csv" required></label><button class="button button-outline" type="submit">Import rows</button></form><div id="importResult" aria-live="polite"></div>
+  </section>
+  <section class="panel">
+    <div class="section-heading"><div><h2>Stored scholarships</h2><p>Inactive, incomplete and historic rows remain visible to administrators. Student views exclude inactive and unverified records.</p></div><div class="model-actions"><label>Status<select id="statusFilter"><option value="all">All statuses</option><option value="verified">Verified</option><option value="needs_review">Under Review</option><option value="rejected">Rejected</option></select></label><label>Active<select id="activeFilter"><option value="all">All records</option><option value="1">Active</option><option value="0">Inactive</option></select></label></div></div>
+    <label>Search stored records<input id="searchInput" type="search" placeholder="Scholarship or provider"></label>
+    <div class="source-list" id="scholarshipRows" aria-live="polite"></div>
+  </section>
+</main>
+<script src="/admin/scholarships.js"></script>
+</body></html>
